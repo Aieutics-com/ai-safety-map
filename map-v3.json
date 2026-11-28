@@ -43,8 +43,8 @@
    "genre": "research-preprint",
    "coverage": "full-copy",
    "year": "2024",
-   "geo": "unverified",
-   "kind": "organisation"
+   "geo": "US",
+   "kind": "team"
   },
   "2025-04-10-iea-energy-and-ai-executive-summary": {
    "short": "IEA, 2025",
@@ -113,7 +113,7 @@
    "genre": "research-peer-reviewed",
    "coverage": "summary-note",
    "year": "2019",
-   "geo": "North America",
+   "geo": "unverified",
    "kind": "team"
   },
   "2026-11-10-q3-5-timelines-update-intelligence-explosion-2027": {
@@ -224,7 +224,7 @@
    "coverage": "summary-note",
    "year": "2025",
    "geo": "UK",
-   "kind": "organisation"
+   "kind": "individual"
   },
   "2022-06-19-modeling-transformative-ai-risks-mtair-summary-report": {
    "short": "Clarke et al., 2022",
@@ -233,7 +233,7 @@
    "genre": "research-preprint",
    "coverage": "full-copy",
    "year": "2022",
-   "geo": "mixed",
+   "geo": "unverified",
    "kind": "team"
   },
   "2026-02-03-international-ai-safety-report-2026-cohesion-sections": {
