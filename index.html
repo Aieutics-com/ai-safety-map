@@ -88,7 +88,7 @@ details{margin-top:16px}summary{cursor:pointer;font:500 11px 'IBM Plex Mono';let
 .fa{font-size:11px;margin-left:4px;padding:0 5px;border:1px dashed var(--orange,#FF5F1F);border-radius:8px;color:var(--orange,#FF5F1F);white-space:nowrap}.gn{font-size:11px;margin-left:4px;padding:0 5px;border:1px solid #9a9a9a;border-radius:8px;color:#6a6a6a;white-space:nowrap}
 .cite{color:#1a1a1a}
 :root[data-theme="light"] .kicker,:root[data-theme="light"] .stat:not(.unk),:root[data-theme="light"] .tier-label,:root[data-theme="light"] .sec h3,:root[data-theme="light"] #legend h4,:root[data-theme="light"] #legend>details>summary,:root[data-theme="light"] h1 span,:root[data-theme="light"] .refsec h3{text-decoration:underline;text-decoration-color:#FF5F1F;text-decoration-thickness:2px;text-underline-offset:4px}:root[data-theme="light"] .cite{color:#1a1a1a}:root[data-theme="light"] .cite.soft{background:#FFE0D0;color:#1a1a1a;border-color:#FF5F1F}:root[data-theme="light"] .ret{color:#1a1a1a}
-@media (prefers-color-scheme: light){.kicker,.stat:not(.unk),.tier-label,.sec h3,#legend h4,#legend>details>summary,h1 span,.refsec h3{text-decoration:underline;text-decoration-color:#FF5F1F;text-decoration-thickness:2px;text-underline-offset:4px}.cite{color:#1a1a1a}.cite.soft{background:#FFE0D0;color:#1a1a1a;border-color:#FF5F1F}.ret{color:#1a1a1a}}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .kicker,:root:not([data-theme="dark"]) .stat:not(.unk),:root:not([data-theme="dark"]) .tier-label,:root:not([data-theme="dark"]) .sec h3,:root:not([data-theme="dark"]) #legend h4,:root:not([data-theme="dark"]) #legend>details>summary,:root:not([data-theme="dark"]) h1 span,:root:not([data-theme="dark"]) .refsec h3{text-decoration:underline;text-decoration-color:#FF5F1F;text-decoration-thickness:2px;text-underline-offset:4px}:root:not([data-theme="dark"]) .cite{color:#1a1a1a}:root:not([data-theme="dark"]) .cite.soft{background:#FFE0D0;color:#1a1a1a;border-color:#FF5F1F}:root:not([data-theme="dark"]) .ret{color:#1a1a1a}}
 .topbar{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:16px 16px 0}.topbar img{height:40px;border-radius:8px}.topbar span{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;color:var(--grey)}.credit{font:12px 'IBM Plex Mono';color:var(--grey);text-align:center;margin:32px 0 0}
 #appr{display:none;max-width:860px;margin:0 auto}#appr .card{cursor:default;margin:0 0 14px;padding:22px 26px}#appr .card:hover{box-shadow:none}#appr h2{font:400 13px 'Libre Baskerville',Georgia,serif;letter-spacing:.12em;text-transform:uppercase;color:var(--o-text);margin-bottom:10px}#appr p,#appr li{font-size:14px;margin-bottom:8px}#appr ul{margin-left:18px}#appr a:not(.cite){color:var(--blue)}#appr .mono{font-size:12px;color:var(--grey)}.credit a{color:var(--blue)}
 .topbar img{filter:brightness(0) invert(1)}@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .topbar img{filter:none}}:root[data-theme="light"] .topbar img{filter:none}
@@ -98,8 +98,9 @@ details{margin-top:16px}summary{cursor:pointer;font:500 11px 'IBM Plex Mono';let
 #cascade .card.tier-2{border-left:4px solid var(--grey)}
 #cascade .card.tier-2 .kicker{color:var(--ch-text);text-decoration-color:var(--grey)}
 #cascade .card.tier-3{background:var(--out-bg);border-color:var(--out-line)}
+.themebtn{font:500 11px 'IBM Plex Mono';letter-spacing:1px;text-transform:uppercase;background:none;color:var(--light);border:1px solid var(--line);border-radius:10px;padding:6px 10px;min-height:32px;cursor:pointer}.themebtn:hover{border-color:var(--orange)}
 </style></head><body>
-<div class="topbar"><img src="aieutics-logo.png" alt="Aieutics"><span>AI SAFETY MAP</span></div>
+<div class="topbar"><img src="aieutics-logo.png" alt="Aieutics"><span style="display:flex;gap:12px;align-items:center">AI SAFETY MAP<button id="themebtn" class="themebtn" aria-label="Switch between light and dark mode"></button></span></div>
 <header><h1>The AI safety <span>cascade</span></h1>
 <p class="sub" id="subline">Two races drive one engine, which spreads through eight channels into six systemic outcomes. Depth equals causal distance from the race.</p>
 <p class="mono sub" style="font-size:12px">Version 3 · 27 November 2026 · research and sense-making map</p></header>
@@ -242,4 +243,13 @@ fetch('map-v3.json?v='+Date.now()).then(r=>r.json()).then(D=>{
  const show=n=>{if(panel.classList.contains('open'))closeP();const v=n===true?'net':n||'cas';document.getElementById('hint').style.display=v==='cas'?'':'none';document.getElementById('cascade').style.display=v==='cas'?'':'none';document.getElementById('net').style.display=v==='net'?'block':'none';document.getElementById('appr').style.display=v==='app'?'block':'none';document.getElementById('legend').style.display=v==='app'?'none':'';['cas','net','app'].forEach(k=>document.getElementById('b-'+k).classList.toggle('on',v===k))};
  document.getElementById('b-cas').onclick=()=>show(false);document.getElementById('b-net').onclick=()=>show(true);document.getElementById('b-app').onclick=()=>show('app');
 }).catch(err=>{document.getElementById('cascade').textContent='Could not load map-v3.json: '+err});
+</script><script>
+(function(){const r=document.documentElement,b=document.getElementById('themebtn');
+const sys=()=>matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+const cur=()=>r.dataset.theme||sys();
+const label=()=>{b.textContent=cur()==='light'?'Dark mode':'Light mode'};
+try{const t=localStorage.getItem('aism-theme');if(t)r.dataset.theme=t}catch(e){}
+label();
+b.onclick=()=>{const n=cur()==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('aism-theme',n)}catch(e){}label()};
+matchMedia('(prefers-color-scheme: light)').addEventListener('change',label);})();
 </script></body></html>

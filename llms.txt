@@ -1,0 +1,44 @@
+# The AI Safety Map — resources.aieutics.com/ai-safety-map
+
+> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, which spreads through eight transmission channels into seven systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
+
+Content on this site is not licensed for AI model training. See /robots.txt. Citation is welcome when the citation string below is preserved.
+
+## How to read it
+
+- **Cascade view**: cards in four tiers (root drivers, engine, transmission channels, systemic outcomes). Depth means causal distance from the races, not lower importance. Each card gives a one-line mechanism, a sourced magnitude where one exists ("Magnitude unknown" otherwise), the cards it feeds, and a panel with the story, time horizon, severity in the source's own terms, and link-by-link sources.
+- **Network view**: the same cards as a hand-placed diagram. Grey links run down the hierarchy, orange links climb back up as loops, blue dashed links are brakes and levers. A loop picker reads each loop as a cited chain; a path finder lists downward chains between two cards.
+- **Approach tab**: how the map was built and what it cannot tell you yet.
+
+## Structure
+
+- **Root drivers**: Lab race, State race
+- **Engine**: Compute and capability engine
+- **Transmission channels**: Safety erosion, Military AI, Labour shock, Persuasion at scale, Resource draw, Policy capture, Cultural reliance, State AI adoption
+- **Systemic outcomes**: Loss of oversight, Flash war, Human disempowerment, Trust and cohesion, Climate, Power concentration, Systems misalignment
+
+## Loops and brakes
+
+- R1 to R10: reinforcing loops (race and compute; labs and states; capability and economy; lobbying and corners cut; automated warfare; selection of AIs; AI builds AI; economy, culture and states; jobs and the tax link; power entrenchment).
+- B1: balancing loop (corners cut prompt regulation). B5: shifted burden (states control culture, which backfires on states).
+- K2 to K6: one-way brakes, not loops (power, coordination, chips and data, grid strain, compute pacing).
+- Several return links are interpretive or [UNSOURCED]; the page labels each one.
+
+## Approach and evidence
+
+- Starts from existing ontologies for speed (MIT AI Risk Repository domains; MTAIR as a method reference), then enriched with research papers, institutional reports and forecasts.
+- Evidence is weighted by genre. Research and institutional reports come first; forecast or advocacy sources are shown with a lighter, dashed citation pill and listed in their own reference section.
+- Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
+- The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
+
+## Citation
+
+The AI Safety Map | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/ | resources.aieutics.com
+
+## About
+
+Built by Alexandra Najdanovic, founder of Aieutics, as a research and sense-making map.
+
+- Aieutics: https://aieutics.com
+- Resources hub: https://resources.aieutics.com
+- Hub llms.txt: https://resources.aieutics.com/llms.txt
