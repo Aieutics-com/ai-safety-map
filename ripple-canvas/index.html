@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripple Canvas</title>
+<meta name="description" content="Ripple Canvas: a one-page canvas for funders and programme teams to screen AI safety initiatives for aimed impact, upstream conditions and downstream effects. By Alexandra Najdanovic, Aieutics.">
+<link rel="canonical" href="https://resources.aieutics.com/ai-safety-map/ripple-canvas/">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Almarai:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#1a1a1a;--light:#fafafa;--grey:#6b6b6b;--line:#1a1a1a;--soft:#e5e5e5;--orange:#FF5F1F;--vsoft:#FFF3EC;
+--fh:'Libre Baskerville',Georgia,serif;--fb:'Almarai',Georgia,serif;--fm:'IBM Plex Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#e5e5e5;color:var(--dark);font-family:var(--fb)}
+.sheet{width:min(1500px,calc(100vw - 32px));margin:24px auto;background:#fff;border-radius:12px;padding:28px 32px 20px;box-shadow:0 2px 24px rgba(0,0,0,.08)}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:14px}
+.title h1{font-family:var(--fh);font-size:28px;margin:0;letter-spacing:-.01em}
+.title p{font-family:var(--fm);font-size:11px;color:var(--grey);margin:6px 0 0;text-transform:uppercase;letter-spacing:.1em}
+.fields{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:0;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;min-width:620px}
+.fields div{padding:6px 10px;border-left:1px solid var(--soft);min-height:44px}
+.fields div:first-child{border-left:0}
+.fields label{display:block;font-family:var(--fm);font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:var(--grey)}
+.fields span{display:block;outline:none;font-size:13px;min-height:18px}
+.logo{height:52px;border-radius:8px}
+.grid{display:grid;grid-template-columns:28px repeat(4,1fr);grid-template-rows:auto auto 1fr 1fr 1.1fr;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.grid>*{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rl{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--fm);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);display:flex;align-items:center;justify-content:center;background:var(--light)}
+.ch{font-family:var(--fh);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:9px 14px;display:flex;justify-content:space-between;align-items:center}
+.ch small{font-family:var(--fm);font-weight:400;font-size:9px;letter-spacing:.08em;opacity:.9}
+.p,.v,.i{background:var(--dark)}.s{background:var(--orange)}
+.corner{background:var(--light)}
+.box{padding:10px 12px;display:flex;flex-direction:column;min-height:150px;position:relative}
+.box.sys{background:var(--vsoft)}
+.pair{display:grid;grid-template-columns:1fr 1fr;padding:0}
+.pair .box:first-child{border-right:1px dashed #6b6b6b}
+.bh{display:flex;align-items:baseline;gap:7px}
+.n{font-family:var(--fm);font-size:10px;color:#fff;background:var(--dark);border-radius:50%;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.sys .n{background:var(--orange)}
+h3{font-family:var(--fh);font-size:13px;margin:0}
+.q{font-family:var(--fm);font-size:10px;line-height:1.45;color:var(--grey);margin:4px 0 6px}
+.ed{flex:1;outline:none;font-size:12.5px;line-height:1.45;background-image:repeating-linear-gradient(transparent 0 19px,#e5e5e5 19px 20px)}
+.ed:focus{background-color:var(--light);box-shadow:inset 0 0 0 1px var(--orange)}
+.vision{grid-column:span 4;min-height:84px}
+.foot{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:20px;margin-top:14px;align-items:start}
+.step h4{font-family:var(--fh);font-size:12px;margin:0 0 3px;text-transform:uppercase;letter-spacing:.1em;color:var(--dark);border-left:3px solid var(--orange);padding-left:8px}
+.step p{margin:0;font-size:12px;line-height:1.45;color:var(--dark)}
+.lic{font-family:var(--fm);font-size:10px;line-height:1.6;color:var(--grey);text-align:center;margin:16px 0 0}
+.lic a{color:var(--dark)}
+.credit{font-family:var(--fm);font-size:9px;color:var(--grey);text-align:right;white-space:nowrap;align-self:end}
+@media print{
+ .lic a{color:var(--grey)}
+ @page{size:A3 landscape;margin:10mm}
+ body{background:#fff}
+ .sheet{width:auto;margin:0;box-shadow:none;padding:0}
+ .ed{background-image:none}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media (max-width:900px){
+ .sheet{padding:16px}
+ .top{flex-direction:column;align-items:stretch}
+ .fields{min-width:0;grid-template-columns:1fr}
+ .fields div{border-left:0;border-top:1px solid var(--soft)}
+ .grid{grid-template-columns:1fr}
+ .rl,.corner{writing-mode:horizontal-tb;transform:none;padding:6px 12px;justify-content:flex-start}
+ .vision{grid-column:auto}
+ .pair{grid-template-columns:1fr}
+ .pair .box:first-child{border-right:0;border-bottom:1px dashed #6b6b6b}
+ .foot{grid-template-columns:1fr}
+ .credit{text-align:left;white-space:normal}
+}
+</style></head><body>
+<div class="sheet">
+ <div class="top">
+  <div class="title"><h1>Ripple Canvas</h1><p>Screening AI safety initiatives for aimed impact, upstream conditions and downstream effects</p></div>
+  <div class="fields">
+   <div><label>Initiative</label><span contenteditable="true"></span></div>
+   <div><label>Screened by · Date</label><span contenteditable="true"></span></div>
+   <div><label>Starting point</label><span contenteditable="true"></span></div>
+  </div>
+  <img class="logo" alt="Aieutics" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAARGVYSWZNTQAqAAAACAABh2kABAAAAAEAAAAaAAAAAAADoAEAAwAAAAEAAQAAoAIABAAAAAEAAACgoAMABAAAAAEAAACgAAAAAKfsGYkAABI7SURBVHgB7Z0FrCe1E8d7d7i7yx3uGtwuaEgOdwjBCSFIAgGCJTgEAoEDQvAgwS2E4HIc7gR3d3eH/ufTf/q7fft29yf73uu2b5rs2/3tdqfTme+bttNpd4SVZDSpBAJJYGSgcrVYlYCTgAJQgRBUAgrAoOLXwhWAioGgElAABhW/Fq4AVAwElYACMKj4tXAFoGIgqAQUgEHFr4UrABUDQSWgAAwqfi1cAagYCCoBBWBQ8WvhCkDFQFAJKACDil8LVwAqBoJKQAEYVPxauAJQMRBUAgrAoOLXwhWAioGgElAABhW/Fq4AVAwElYACMKj4tXAFoGIgqAQUgEHFr4UrABUDQSWgAAwqfi1cAagYCCoBBWBQ8WvhCkDFQFAJKACDil8LVwAqBoJKQAEYVPxauAJQMRBUAgrAoOLXwhWAioGgElAABhW/Fq4AVAwElYACMKj4tXAFoGIgqAQUgEHFr4UrABUDQSWgAAwqfi1cAagYCCoBBWBQ8WvhCkDFQFAJKACDil8LVwAqBoJKQAEYVPxa+GTDXQR//vmneffdd83rr79u3nnnHfP555+bn376yfz7779m5MiRZuaZZzajR482iy22mDvmn39+M/nkkw93sQ1Y/UdYSQNGLRJCf/zxh3n88cfNbbfdZl544QUz5ZRTmjFjxjiAzTjjjGbUqFHmr7/+Mp988ol57bXXzIsvvmg+++wzM+uss7o8a6+9thk3bpxZbbXVzIgRIyKpdUPZBIDDJf3yyy/2kksusauvvrqdZZZZ7K677mofeeQRK4CsFMFXX31lL7zwQrvEEkvYqaaayk433XR29tlnt5tttpm98847K9/Vh9USMNWP03l69913W7FcVqydXWqppewDDzzQdeXee+89u8kmm9jpp5/ezjbbbHaGGWaw0kTbPfbYw3788cdd09MXpPVNXQjSl7MnnXSSs3jTTDONXXnlle2bb77Zc7W//PJLu84661hpqh0IASIWcYUVVrBPPfVUz3SH64tJAxDwHXHEEQ4gNLnzzDOPfeKJJ2rrWvqPds4557TSJ2yBEEAutNBCduLEibXpDycCSbthzj77bHPeeecZ6be5QcV2221npP9Xuze+xhprmA033NAwgvZpiimmMN99953Zd999zdtvv+1v67mNBJIF4NNPP23OOOMMN8JFBlNPPbXZcccd24ij88dbbbVVnxGwWC3nnmHkfNhhh/UBZ+dUh1/OJAH4zz//mJNPPtnIqNf58gCHDBicq2WgVLzSSis5HyG0swmgP/jgg+bGG2/M3tbrEgkkCcBnn33WPPbYY67p9fXGXzeQPjvpT5p5553XOax9Gf6MH/GCCy4wv/76q7+l5xIJJAnA+++/3/z222+tKgO833//3fz444+te3UvcF6LL7APAL01ZKbk1VdfNfChqVoCSQLwpZdeMpNN1neW8eeffzZXX311tTS6fDr33HOb//77r/At7t9+++2Fz/TmJAkkB0Cs0LffftuvuWWUKrMZ5qyzzjLffPPNJAnUuMqDPEsKK/jkk086XrL39bqvBJIDINXD7VKUGJyccMIJhrncE088sShLV/eq+pT0A8Vpbd54442uaA63zMkBEFAsueSSBrDlE8+whB999JGLfMk/7/Y39Hy/r+hd/IQKwCLJTLqXHACpmgQJOP9fGTgIs8KRXDcV9f/yZRLipalcAkkCcN111zW77babGwlnQQI4cI3gwwOkdRP0qpph6A/kyLsuv018P0kAAopTTz3VHHXUUS6G7++//3YzE/TLJJrFXH755WammWaqrY+8tcsTpLwPP/ywspnOvzPcfvf1VSRUewYixxxzjNl7773NK6+84qzhaIlsXnbZZdtarU7F0M768ZzZGKwwYNTUXwLJAtBXda655jIcoRLga2cpQ/HWhHKTB2BoIVcBkHUnWOdnnnnGjZYl8tpZzGmnndZInKGbu15mmWXMcsst536HrstglJ8kAOnz4Wz++uuvXYgUisb9IjGBZsEFFzQSQDoYsiykifXLW0DWpNxwww3m0ksvdWtSeA7ocGzjPmLWBhcOzmy6Esy4jB071uy+++5m1VVXLSwn1pvJAJAYvEcffdTNPjAPS+dfQufNeuutZyQK2oFOglHNhAkT3AAENwzPFl544SHVHbMjhx9+uLN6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">
+ </div>
+ <div class="grid">
+  <div class="corner"></div>
+  <div class="ch p">Problem <small>the risk</small></div>
+  <div class="ch v">Added value <small>the change</small></div>
+  <div class="ch i">Initiative <small>the work</small></div>
+  <div class="ch s">System effects <small>the ripple</small></div>
+  <div class="rl">Vision</div>
+  <div class="box vision" ><div class="bh"><span class="n">1</span><h3>Theory of change</h3></div><p class="q">Which part of the AI safety system does this initiative claim to change, and why that part rather than another?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="rl">Strategy</div>
+  <div class="box bp" ><div class="bh"><span class="n">2</span><h3>Target risk</h3></div><p class="q">Which risk does it aim at? Separate the drivers everyone sees from the ones nobody names.</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box bv" ><div class="bh"><span class="n">3</span><h3>Aimed impact</h3></div><p class="q">Which link does it weaken or constrain, and by what path does that reach the target risk?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box bi" ><div class="bh"><span class="n">4</span><h3>Outputs</h3></div><p class="q">What does it actually produce? Tie each output to an aimed impact.</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box sys" ><div class="bh"><span class="n">5</span><h3>Downstream effects</h3></div><p class="q">What does the change spread to, one and two steps out? Intended and unintended, including climate, economy and social cohesion.</p><div class="ed" contenteditable="true"></div></div>
+  <div class="rl">Organisation</div>
+  <div class="box bp" ><div class="bh"><span class="n">6</span><h3>Risk bearers and actors</h3></div><p class="q">Who is harmed if the risk plays out? Which actor has to change behaviour?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box bv" ><div class="bh"><span class="n">7</span><h3>Sustainability</h3></div><p class="q">What keeps it running after the grant? Who else would fund it?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box bi" ><div class="bh"><span class="n">8</span><h3>Capabilities</h3></div><p class="q">What can this team do that others cannot?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="box sys" ><div class="bh"><span class="n">9</span><h3>Feedback loops</h3></div><p class="q">Does it break a reinforcing loop, strengthen a balancing one, or trigger a rebound that cancels its own effect?</p><div class="ed" contenteditable="true"></div></div>
+  <div class="rl">Field</div>
+  <div class="pair"><div class="box bp" ><div class="bh"><span class="n">10</span><h3>Upstream drivers</h3></div><p class="q">What feeds the risk? Which drivers does it leave untouched?</p><div class="ed" contenteditable="true"></div></div><div class="box bp" ><div class="bh"><span class="n">11</span><h3>Other levers</h3></div><p class="q">Who else acts here? Crowded, substitute or complement?</p><div class="ed" contenteditable="true"></div></div></div>
+  <div class="pair"><div class="box bv" ><div class="bh"><span class="n">12</span><h3>Uptake</h3></div><p class="q">What makes labs, governments or the public adopt it?</p><div class="ed" contenteditable="true"></div></div><div class="box bv" ><div class="bh"><span class="n">13</span><h3>Required actors</h3></div><p class="q">Whose cooperation does it depend on?</p><div class="ed" contenteditable="true"></div></div></div>
+  <div class="pair"><div class="box bi" ><div class="bh"><span class="n">14</span><h3>Route to actor</h3></div><p class="q">How does the output reach the actor who must act?</p><div class="ed" contenteditable="true"></div></div><div class="box bi" ><div class="bh"><span class="n">15</span><h3>Costs</h3></div><p class="q">Money, time, and side effects.</p><div class="ed" contenteditable="true"></div></div></div>
+  <div class="box sys" ><div class="bh"><span class="n">16</span><h3>Evidence</h3></div><p class="q">Which links in the chain are supported by evidence, which are assumed, and where is nothing known?</p><div class="ed" contenteditable="true"></div></div>
+ </div>
+ <div class="foot">
+  <div class="step"><h4>1 · Name the starting point</h4><p>Risk-led, vision-led or capability-led. A proposal that starts from what it can build needs the hardest look at its Problem column.</p></div>
+  <div class="step"><h4>2 · Connect the chain</h4><p>Each output delivers an aimed impact; each impact acts on the target risk. An empty or unconnected box is a finding, not a gap to fill.</p></div>
+  <div class="step"><h4>3 · Follow the ripple</h4><p>Fill System effects last, from evidence about the wider system rather than the proposal's own claims. No harm found is not the same as no harm.</p></div>
+  <div class="credit">Version 1.0 · 2026</div>
+ </div>
+ <p class="lic">Prepared by Alexandra Najdanovic | Aieutics · © 2026 Alexandra Najdanovic, Aieutics. Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>. Internal use by organisations is permitted; use in paid client work or resale requires a licence: <a href="https://www.aieutics.com">contact us</a>.<br>Cite as: Ripple Canvas | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/ripple-canvas/ · Companion to <a href="../">The AI Safety Map</a> · <a href="../llms.txt">llms.txt</a></p>
+</div>
+</body></html>
