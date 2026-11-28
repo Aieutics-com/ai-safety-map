@@ -31,10 +31,10 @@ Content on this site is not licensed for AI model training. See /robots.txt. Cit
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 
-## Companion: AI Safety Search Topics
+## Companion: UK Interest Map (Search and YouTube)
 
-- [AI Safety Search Topics](https://resources.aieutics.com/ai-safety-map/search-topics/): how each card of the map shows up in UK Google searches, November 2022 to October 2026, with 12-month and 4-year change per card.
-- Cite as: AI Safety Map: UK search topics | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/search-topics/ | resources.aieutics.com
+- [UK Interest Map (Search and YouTube)](https://resources.aieutics.com/ai-safety-map/uk-interest-map/): how each card of the map shows up in UK Google searches, November 2022 to October 2026, and on YouTube, with 12-month and 4-year change per card.
+- Cite as: UK Interest Map (Search and YouTube) | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/uk-interest-map/ | resources.aieutics.com
 
 ## Companion: Ripple Canvas
 
