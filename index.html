@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Safety Cascade</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Almarai:wght@300;400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#1a1a1a;--light:#fafafa;--grey:#8a8a8a;--surface:#232323;--card:#2a2a2a;--orange:#FF5F1F;--blue:#5a8a9e;--green:#5a9a6e;--red:#c45c5c;--line:rgba(255,255,255,.08);--o-text:#FF5F1F}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--dark:#fafafa;--light:#1a1a1a;--grey:#6b6b6b;--surface:#ffffff;--card:#ffffff;--line:#e5e5e5;--o-text:#1a1a1a;--o-strong:#FF5F1F;--o-soft:#FFE0D0}}
+:root[data-theme="light"]{--dark:#fafafa;--light:#1a1a1a;--grey:#6b6b6b;--surface:#ffffff;--card:#ffffff;--line:#e5e5e5;--o-text:#1a1a1a;--o-strong:#FF5F1F;--o-soft:#FFE0D0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--dark);color:var(--light);font-family:Almarai,sans-serif;line-height:1.6}
+header{text-align:center;padding:56px 16px 24px;max-width:820px;margin:0 auto}
+h1{font-family:'Libre Baskerville',Georgia,serif;font-weight:400;font-size:clamp(28px,5vw,44px)}
+h1 span{color:var(--o-text)}
+.sub{color:var(--grey);margin-top:8px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.tabs{display:flex;gap:8px;justify-content:center;margin:20px 0}
+.tabs button{font:500 12px 'IBM Plex Mono';letter-spacing:1px;text-transform:uppercase;background:none;color:var(--grey);border:1px solid var(--line);border-radius:12px;padding:8px 16px;cursor:pointer}
+.tabs button.on{color:var(--o-text);border-color:var(--o-text)}
+main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
+.tier{margin:0 0 8px}
+.tier-label{font:400 12px 'Libre Baskerville',Georgia,serif;letter-spacing:.12em;text-transform:uppercase;color:var(--o-text);text-align:center;margin:20px 0 10px}
+.row{display:grid;gap:12px;justify-content:center}
+.row.t0{grid-template-columns:repeat(2,minmax(0,320px))}
+.row.t1{grid-template-columns:minmax(0,520px)}
+.row.t2{grid-template-columns:repeat(4,minmax(0,1fr))}
+.row.t3{display:flex;flex-wrap:wrap}.row.t3>.card{flex:0 1 calc(25% - 9px)}
+@media(max-width:760px){.row.t2,.row.t0{grid-template-columns:1fr 1fr}.row.t3>.card{flex-basis:calc(50% - 6px)}}
+@media(max-width:480px){.row.t2,.row.t0{grid-template-columns:1fr}.row.t3>.card{flex-basis:100%}}
+#panel{position:relative}.row>#panel{grid-column:1/-1;flex:0 0 100%;width:100%;max-width:none;margin:0}.pclose{position:absolute;top:12px;right:12px;background:none;border:1px solid var(--line);color:var(--grey);border-radius:6px;font:12px 'IBM Plex Mono';padding:3px 8px;cursor:pointer}.pclose:hover{color:var(--o-text);border-color:var(--o-text)}
+#cascade .card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.card:hover,.card.on{box-shadow:inset 0 -2px 0 var(--orange)}
+.kicker{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;text-transform:uppercase;color:var(--o-text)}
+.title{font-family:'Libre Baskerville',serif;font-size:17px;margin:4px 0}
+.stat{font:12px 'IBM Plex Mono';color:var(--o-text)}
+.stat.unk{color:var(--grey)}
+.ret{display:inline-block;font:11px 'IBM Plex Mono';border:1px solid var(--orange);color:var(--o-text);border-radius:4px;padding:0 5px;margin:6px 4px 0 0}
+.ret.k{border-color:var(--blue);color:var(--blue)}
+.flow{height:28px;width:2px;margin:0 auto;background:var(--orange);opacity:.3}
+#panel{background:var(--surface);border-top:2px solid var(--orange);border-radius:0 0 12px 12px;padding:24px;margin:16px auto;max-width:900px;display:none}
+#panel.open{display:block}
+#panel h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:22px}
+.sec{margin-top:16px}
+.sec h3{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;text-transform:uppercase;color:var(--o-text);margin-bottom:6px}
+.sec p,.sec li{font-size:14px}
+.sec li{margin:0 0 10px 18px}
+.why{color:var(--grey);font-size:13px}
+.src{color:var(--grey);font:12px 'IBM Plex Mono'}
+.uns{color:var(--red)}
+#net{display:none}
+#net svg{width:100%;height:auto;display:block}
+#svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.swipe{display:none}
+@media(max-width:760px){#net svg{min-width:920px}.swipe{display:block}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 12px}
+.hint select{background:var(--card);color:var(--light);border:1px solid var(--line);border-radius:10px;padding:3px 8px;font:12px Almarai}
+.chips button{font:11px 'IBM Plex Mono';background:none;border:1px solid var(--line);color:var(--light);border-radius:10px;padding:3px 10px;cursor:pointer}
+.chips button.on{border-color:var(--o-text);color:var(--o-text)}
+.legend{font-size:13px;color:var(--grey);text-align:center;margin-top:10px}
+.note{font-size:13px;color:var(--grey);max-width:760px;margin:24px auto 0;text-align:center}
+.how{font-size:13px;margin:2px 0 6px}
+.feeds{font-size:12px;color:var(--grey);margin-top:6px}
+.feeds b{color:var(--light);font-weight:400}
+.bridge{font-size:13px;color:var(--grey);text-align:center;max-width:620px;margin:6px auto 0;font-style:italic}
+.card.dim{opacity:.25}.card.ind{outline:1px dashed var(--orange);outline-offset:-4px;opacity:.75}.card.up{box-shadow:inset 0 2px 0 var(--blue)}.card.down{box-shadow:inset 0 -2px 0 var(--orange)}
+.hint{font-size:12px;color:var(--grey);text-align:center;margin-bottom:8px}
+:root{--o-strong:#FF5F1F;--o-soft:#f2b48f}
+
+.cite{display:inline-block;min-width:1.5em;text-align:center;font:500 10px/1.5 'IBM Plex Mono',monospace;text-decoration:none;border-radius:8px;padding:0 4px;margin:0 1px;vertical-align:2px;color:var(--dark);background:var(--o-strong)}
+.cite.soft{background:none;color:var(--o-soft);border:1px dashed var(--o-soft);line-height:1.3}
+.cite:hover{filter:brightness(1.15)}
+.refsec h3{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;text-transform:uppercase;margin:18px 0 8px}
+#refs .num{font:500 11px 'IBM Plex Mono';margin-right:6px}
+details{margin-top:16px}summary{cursor:pointer;font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;text-transform:uppercase;color:var(--grey)}#legend>details>summary{color:var(--o-text)}
+#refs{max-width:900px;margin:48px auto 0;border-top:1px solid var(--line);padding-top:24px}
+#refs h2{font-family:'Libre Baskerville',serif;font-weight:400;font-size:20px;margin-bottom:12px}
+#refs li{font-size:13px;margin:0 0 10px 20px;color:var(--light)}
+#refs li:target{color:var(--o-text)}
+#refs a{color:var(--blue);word-break:break-all}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:700px){.figs{grid-template-columns:1fr}}
+.figs div{background:var(--card);border-radius:8px;padding:12px;font-size:13px}
+#legend{max-width:1000px;margin:0 auto 8px;padding:0 16px}
+#legend details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0}
+#legend .lg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:12px}
+@media(max-width:800px){#legend .lg{grid-template-columns:1fr 1fr}}@media(max-width:480px){#legend .lg{grid-template-columns:1fr}}
+#legend h4{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;text-transform:uppercase;color:var(--o-text);margin-bottom:6px}
+#legend p,#legend li{font-size:13px;list-style:none;margin-bottom:5px}
+.sw{display:inline-block;width:26px;height:0;vertical-align:middle;margin-right:6px;border-top:2px solid}
+.fa{font-size:11px;margin-left:4px;padding:0 5px;border:1px dashed var(--orange,#FF5F1F);border-radius:8px;color:var(--orange,#FF5F1F);white-space:nowrap}.gn{font-size:11px;margin-left:4px;padding:0 5px;border:1px solid #9a9a9a;border-radius:8px;color:#6a6a6a;white-space:nowrap}
+.cite{color:#1a1a1a}
+:root[data-theme="light"] .kicker,:root[data-theme="light"] .stat:not(.unk),:root[data-theme="light"] .tier-label,:root[data-theme="light"] .sec h3,:root[data-theme="light"] #legend h4,:root[data-theme="light"] #legend>details>summary,:root[data-theme="light"] h1 span,:root[data-theme="light"] .refsec h3{text-decoration:underline;text-decoration-color:#FF5F1F;text-decoration-thickness:2px;text-underline-offset:4px}:root[data-theme="light"] .cite{color:#1a1a1a}:root[data-theme="light"] .cite.soft{background:#FFE0D0;color:#1a1a1a;border-color:#FF5F1F}:root[data-theme="light"] .ret{color:#1a1a1a}
+@media (prefers-color-scheme: light){.kicker,.stat:not(.unk),.tier-label,.sec h3,#legend h4,#legend>details>summary,h1 span,.refsec h3{text-decoration:underline;text-decoration-color:#FF5F1F;text-decoration-thickness:2px;text-underline-offset:4px}.cite{color:#1a1a1a}.cite.soft{background:#FFE0D0;color:#1a1a1a;border-color:#FF5F1F}.ret{color:#1a1a1a}}
+.topbar{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:16px 16px 0}.topbar img{height:40px;border-radius:8px}.topbar span{font:500 11px 'IBM Plex Mono';letter-spacing:1.2px;color:var(--grey)}.credit{font:12px 'IBM Plex Mono';color:var(--grey);text-align:center;margin:32px 0 0}
+#appr{display:none;max-width:860px;margin:0 auto}#appr .card{cursor:default;margin:0 0 14px;padding:22px 26px}#appr .card:hover{box-shadow:none}#appr h2{font:400 13px 'Libre Baskerville',Georgia,serif;letter-spacing:.12em;text-transform:uppercase;color:var(--o-text);margin-bottom:10px}#appr p,#appr li{font-size:14px;margin-bottom:8px}#appr ul{margin-left:18px}#appr a:not(.cite){color:var(--blue)}#appr .mono{font-size:12px;color:var(--grey)}.credit a{color:var(--blue)}
+.topbar img{filter:brightness(0) invert(1)}@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .topbar img{filter:none}}:root[data-theme="light"] .topbar img{filter:none}
+</style></head><body>
+<div class="topbar"><img src="aieutics-logo.png" alt="Aieutics"><span>AI SAFETY MAP</span></div>
+<header><h1>The AI safety <span>cascade</span></h1>
+<p class="sub" id="subline">Two races drive one engine, which spreads through eight channels into six systemic outcomes. Depth equals causal distance from the race.</p>
+<p class="mono sub" style="font-size:12px">Version 3 · 27 November 2026 · research and sense-making map</p></header>
+<div class="tabs"><button id="b-cas" class="on">Cascade</button><button id="b-net">Network</button><button id="b-app">Approach</button></div>
+<div id="legend"><details open><summary>Legend: how to read this map</summary><div class="lg">
+<div><h4>Tiers (top to bottom)</h4><ul><li><b>Root drivers</b>: the two races that start everything.</li><li><b>Engine</b>: money, compute and capability amplifying each other.</li><li><b>Transmission channels</b>: eight mechanisms carrying effects outward.</li><li><b>Systemic outcomes</b>: where effects land. Lower means further from the race, not less important.</li></ul></div>
+<div><h4>On each card</h4><ul><li><span class="kicker">Kicker</span>: the card's tier role.</li><li>Plain line: the mechanism in one sentence.</li><li><span class="stat">Orange figure</span>: a sourced magnitude. <span class="stat unk">Magnitude unknown</span>: no source gives one.</li><li><b>Feeds</b>: the cards it drives.</li><li>Click for the full story, figures, severity and sources.</li></ul></div>
+<div><h4>Links and loops</h4><ul><li><span class="sw" style="border-color:#9a9a9a"></span>Effect running down the hierarchy.</li><li><span class="sw" style="border-color:#FF5F1F;border-top-width:3px"></span>Link climbing back up the hierarchy. All but two carry a named loop; economy to lobbying and internal frontier models to recipe theft climb back without one.</li><li><span class="sw" style="border-color:#5a8a9e;border-top-style:dashed"></span>Brake or lever that weakens or limits (Network view, on toggle).</li><li><span class="ret">↻ R1</span> reinforcing loop: each turn strengthens the next. <span class="ret">↻ B1</span> balancing loop or shifted burden. <span class="ret k">brake K5</span> one-way brake, not a loop.</li><li>Cascade hover: <span style="color:var(--blue)">blue edge</span> = drives this card, <span style="color:var(--orange)">orange edge</span> = driven by it.</li></ul></div>
+<div><h4>Sources and tags</h4><ul><li><a class="cite" href="#refs">1</a> numbered pill: jumps to that source in the reference list; hover shows author, year and section.</li><li>Solid, stronger orange: research or institutional report. <a class="cite soft" href="#refs">2</a> dashed, lighter orange: forecast or advocacy, weaker evidence.</li><li><span class="uns">[UNSOURCED]</span>: no source passage supports this link or figure; shown, not hidden.</li><li>(paraphrase): severity worded from the source, not a direct quote. Text in quotation marks is verbatim.</li><li>MIT AI Risk Repository subdomains: unverified labels.</li><li>References are grouped by genre: research, institutional reports, then forecast or advocacy.</li></ul></div>
+</div></details></div>
+<main><p class="hint" id="hint">Hover or tap a card to see what feeds it (blue) and what it feeds (orange). Click for the full story.</p><div id="cascade"></div>
+<div id="net"><p class="hint">Grey lines carry effects down the hierarchy. Orange curves climb back up: these are the loops that keep the race going. Pick a loop to read it as a chain, or click a card to see its connections.</p><div class="chips" id="chips"></div><div class="hint" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;align-items:center">Path finder: how does <select id="pf-a"></select> reach <select id="pf-b"></select><button class="card" style="padding:4px 10px" id="pf-go">Show paths</button></div><label class="hint" style="display:block"><input type="checkbox" id="showbrakes"> Show brakes and levers (blue dashed)</label><p class="hint swipe">Swipe sideways to see the whole diagram.</p><div id="svgwrap"></div><div id="loopstory" class="sec" style="max-width:900px;margin:12px auto"></div>
+</div><div id="appr"></div><div id="panel"></div><section id="refs"><h2>References</h2><ol id="reflist"></ol></section>
+<p class="note">Figures appear only where a source gives one; everything else reads "unknown". Severity lines use the source's own framing. MIT AI Risk Repository subdomain names are unverified.</p><p class="credit">Prepared by Alexandra Najdanovic | Aieutics · © 2026 Alexandra Najdanovic, Aieutics. Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>. Internal use by organisations is permitted; use in paid client work or resale requires a licence: <a href="https://www.aieutics.com">contact us</a>. Cited sources remain their authors'.</p></main>
+<script>
+const UNS='[UNSOURCED]';
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const VERB={amplifies:'strengthens',causes:'produces',dampens:'weakens',constrains:'limits','feeds-back-into':'feeds back into',influences:'shapes','backfires-on':'backfires on'};
+fetch('map-v3.json?v='+Date.now()).then(r=>r.json()).then(D=>{
+ const C=Object.fromEntries(D.cards.map(c=>[c.id,c])),N=Object.fromEntries(D.nodes.map(n=>[n.id,n]));
+ const GEN=[['research','Research'],['institutional-report','Institutional reports'],['forecast-advocacy','Forecast or advocacy']];
+ const gRank=g=>{const i=GEN.findIndex(x=>x[0]===g);return i<0?GEN.length:i};
+ {const W=['no','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'],n=i=>{const k=D.cards.filter(c=>c.tier===i).length;return W[k]||k};document.getElementById('subline').textContent=`Two races drive one engine, which spreads through ${n(2)} channels into ${n(3)} systemic outcomes. Depth equals causal distance from the race.`}
+ const order=Object.keys(D.refs).sort((a,b)=>gRank(D.refs[a].genre)-gRank(D.refs[b].genre)||D.refs[a].full.localeCompare(D.refs[b].full));
+ const NUM=Object.fromEntries(order.map((k,i)=>[k,i+1]));
+ const isSoft=r=>gRank(r.genre)>=2;
+ const cite=(slug,loc)=>{const r=D.refs[slug];if(!r)return esc(slug);const g=(GEN.find(x=>x[0]===r.genre)||[0,r.genre||'source'])[1];return `<a class="cite${isSoft(r)?' soft':''}" href="#ref-${slug}" title="${esc(r.short+(loc?', '+loc:'')+' · '+g)}">${NUM[slug]}</a>`};
+ const fmt=s=>{let t=esc(s);
+  t=t.replace(/\[src: ([^\]]*?(\[\[[^\]]+\]\][^\[\]]*)+)\]/g,(m,inner)=>{const parts=[];inner.replace(/\[\[([^\]]+)\]\]([^\[]*)/g,(x,slug,loc)=>{loc=loc.replace(/["“”]/g,'').replace(/^[,;\s]+|[,;\s]+$/g,'');parts.push(cite(slug,loc))});return parts.join('')});
+  t=t.replace(/\[\[([^\]]+)\]\],?\s*([^;\]\[]*)/g,(m,slug,loc)=>cite(slug,loc.trim()));
+  return t.replace(/\[UNSOURCED\]/g,'<span class="uns">[UNSOURCED]</span>')};
+ const plain=s=>!s||s===UNS?null:s.split('[src')[0].replace(/\s*\(paraphrase\)\s*/,'').trim();
+ const short=s=>{const t=plain(s);return t&&t.length>80?t.slice(0,78)+'…':t};
+ const cross=D.edges.filter(e=>e.from_card!==e.to_card);
+ const downs=id=>[...new Set(cross.filter(e=>e.from_card===id&&C[e.to_card].tier>=C[id].tier&&!['dampens','constrains'].includes(e.type)).map(e=>e.to_card))];
+ const two=id=>{const out=[],d1=downs(id);d1.forEach(a=>downs(a).forEach(b=>{if(b!==id&&!d1.includes(b)&&!out.some(p=>p[2]===b))out.push([id,a,b])}));return out};
+ const sec=(t,blurb,list)=>`<div class="sec"><h3>${t}</h3><p>${fmt(blurb)}</p>${list?`<details style="margin-top:6px"><summary>Link by link, with sources</summary><ul style="margin-top:8px">${list}</ul></details>`:''}</div>`;
+ const ups=id=>[...new Set(cross.filter(e=>e.to_card===id).map(e=>e.from_card))];
+ const cas=document.getElementById('cascade'),panel=document.getElementById('panel');
+ D.tiers.forEach((t,i)=>{
+  if(i)cas.insertAdjacentHTML('beforeend',`<div class="flow"></div><p class="bridge">${esc(D.bridges[i-1])}</p>`);
+  const cards=D.cards.filter(c=>c.tier===i);
+  cas.insertAdjacentHTML('beforeend',`<div class="tier"><div class="tier-label">${t}</div><div class="row t${i}">${cards.map(c=>{
+   const m=short(c.magnitude),d=downs(c.id);
+   return `<button class="card" data-id="${c.id}"><div class="kicker">${c.kicker}</div><div class="title">${esc(c.title)}</div><div class="how">${esc(c.how)}</div>
+   <div class="stat ${m?'':'unk'}">${m?esc(m):'Magnitude unknown'}</div>
+   ${d.length?`<div class="feeds">Feeds: ${d.map(x=>`<b>${esc(C[x].title)}</b>`).join(', ')}</div>`:''}
+   <div>${c.returns.map(r=>`<span class="ret ${r[0]==='K'?'k':''}" title="${esc(D.loops[r])}">${r[0]==='K'?'brake ':'↻ '}${r}</span>`).join('')}</div></button>`}).join('')}</div></div>`)});
+ const cardsEl=()=>[...document.querySelectorAll('#cascade .card')];
+ function light(id){const u=ups(id),d=downs(id),t=id?two(id).map(p=>p[2]):[];cardsEl().forEach(b=>{const x=b.dataset.id;b.classList.toggle('dim',!!id&&x!==id&&!u.includes(x)&&!d.includes(x)&&!t.includes(x));b.classList.toggle('up',!!id&&u.includes(x));b.classList.toggle('down',!!id&&d.includes(x)&&!u.includes(x));b.classList.toggle('ind',!!id&&t.includes(x)&&!u.includes(x)&&!d.includes(x))})}
+ cas.addEventListener('mouseover',e=>{const b=e.target.closest('.card');light(b?b.dataset.id:null)});
+ cas.addEventListener('mouseleave',()=>light(document.querySelector('.card.on')?.dataset.id||null));
+ function sentences(es){return es.map(e=>`<li>${esc(N[e.source].label)} ${VERB[e.type]||e.type} ${esc(N[e.target].label.replace(/^[A-Z](?![A-Z])/,x=>x.toLowerCase()))}${e.loops.length?' ('+e.loops.join(', ')+')':''}. ${fmt(e.src.startsWith(UNS)?e.src:'[src: '+e.src+']')}</li>`).join('')}
+ function grouped(list,key,dir){const g={};list.forEach(e=>(g[e[key]]=g[e[key]]||[]).push(e));return Object.entries(g).map(([k,es])=>`<li><b>${dir} ${esc(C[k].title)}</b><ul>${sentences(es)}</ul></li>`).join('')}
+ function open(id){
+  const c=C[id];cardsEl().forEach(b=>b.classList.toggle('on',b.dataset.id===id));light(id);
+  const mem=D.nodes.filter(n=>n.card===id&&n.role==='member'),brk=D.nodes.filter(n=>n.card===id&&n.role==='brake');
+  const out=cross.filter(e=>e.from_card===id&&!(C[e.from_card].tier>C[e.to_card].tier)),back=cross.filter(e=>e.from_card===id&&C[e.from_card].tier>C[e.to_card].tier),inn=cross.filter(e=>e.to_card===id);
+  const inNet=document.getElementById('net').style.display==='block';
+  if(inNet)document.getElementById('loopstory').after(panel);
+  else{panel.remove();const cb=document.querySelector(`#cascade .card[data-id="${id}"]`),top=cb.offsetTop;const same=[...cb.parentElement.querySelectorAll('.card')].filter(x=>Math.abs(x.offsetTop-top)<4);same.at(-1).after(panel)}
+  panel.dataset.id=id;
+  panel.innerHTML=`<button class="pclose" aria-label="Close panel">Close ✕</button><div class="kicker">${D.tiers[c.tier]}</div><h2>${esc(c.title)}</h2><p style="margin-top:6px">${esc(c.how)}</p>
+  <div class="sec"><h3>What happens</h3><p>${fmt(c.story)}</p></div>
+  <div class="sec figs"><div><h3>Magnitude</h3>${fmt(c.magnitude)}</div><div><h3>Time horizon</h3>${fmt(c.horizon)}</div><div><h3>Severity, in the source's terms</h3>${fmt(c.severity)}</div></div>
+  ${sec('What drives it',c.blurbs.drives,inn.length?grouped(inn,'from_card','From'):'')}
+  ${sec('How it passes on',c.blurbs.passes,out.length?grouped(out,'to_card','Into'):'')}
+  ${sec('How it loops back up',c.blurbs.loops,(back.length?grouped(back,'to_card','Back to'):'')+c.returns.map(r=>`<li>${r}: ${esc(D.loops[r])}</li>`).join(''))}
+  ${sec('What could slow it',c.blurbs.slows,brk.map(n=>`<li><b>${esc(n.label)}</b>: ${fmt(n.body)}</li>`).join(''))}
+  ${(()=>{const p=two(id);return p.length?`<div class="sec"><h3>Indirect reach (two steps down)</h3><p class="why">Cards this one affects through an intermediate card. Hover in the Cascade shows them with a dotted outline.</p><ul>${p.map(x=>`<li>${x.map(k=>esc(C[k].title)).join(' → ')}</li>`).join('')}</ul></div>`:''})()}
+  <details><summary>Evidence: what sits inside this card, and why it is placed here</summary><ul style="margin-top:10px">${mem.concat(brk).map(n=>`<li style="margin:0 0 10px 18px;font-size:14px"><b>${esc(n.label)}</b><br><span class="why">Placement: ${fmt(n.reason)}</span><br>${fmt(n.body)}<br><span class="src">MIT AI Risk Repository subdomain (unverified): ${esc(n.mit_subdomain_unverified)}</span></li>`).join('')}</ul></details>`;
+  panel.classList.add('open');panel.querySelector('.pclose').onclick=closeP;panel.scrollIntoView({behavior:'smooth',block:'nearest'})}
+ function closeP(){const id=panel.dataset.id;panel.classList.remove('open');panel.dataset.id='';cardsEl().forEach(b=>b.classList.remove('on'));light(null);const b=document.querySelector(`#cascade .card[data-id="${id}"]`);if(b&&document.getElementById('net').style.display!=='block')b.scrollIntoView({behavior:'smooth',block:'nearest'})}
+ cas.addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;if(panel.classList.contains('open')&&panel.dataset.id===b.dataset.id)closeP();else open(b.dataset.id)});
+ const secs=GEN.map(g=>g[0]).concat([...new Set(order.map(k=>D.refs[k].genre).filter(g=>gRank(g)===GEN.length))]);
+ document.getElementById('reflist').outerHTML='<div id="reflist">'+secs.map(g=>{const ks=order.filter(k=>D.refs[k].genre===g);if(!ks.length)return '';const lab=(GEN.find(x=>x[0]===g)||[0,g?g.replace(/-/g,' '):'Other'])[1];const soft=gRank(g)>=2;return `<div class="refsec"><h3 style="color:var(${soft?'--o-soft':'--o-strong'})">${esc(lab)} (${ks.length})</h3><ul style="list-style:none">${ks.map(k=>`<li id="ref-${k}" style="margin-left:0"><span class="cite${soft?' soft':''}">${NUM[k]}</span> ${esc(D.refs[k].full)} <a href="${D.refs[k].url}" target="_blank" rel="noopener">${esc(D.refs[k].url)}</a></li>`).join('')}</ul></div>`}).join('')+'</div>';
+ // Network view: hand-placed, ordered so channels sit above the outcomes they feed
+ const W=1200,H=820,pos={'lab-race':[460,60],'state-race':[740,60],'engine':[600,190],
+  'safety-erosion':[95,350],'policy-capture':[250,470],'military-ai':[405,350],'labour-shock':[560,470],'state-adoption':[715,350],'cultural-reliance':[870,470],'persuasion':[1025,350],'resource-draw':[1110,470],
+  'oversight':[90,660],'flash-war':[260,770],'disempowerment':[430,660],'power-concentration':[600,770],'misalignment':[770,660],'cohesion':[940,770],'climate':[1110,660]};
+ // fallback for cards with no hand-placed position: spread along their tier's band
+ {const band=[60,190,410,715];D.tiers.forEach((t,i)=>{const miss=D.cards.filter(c=>c.tier===i&&!pos[c.id]);miss.forEach((c,j)=>{pos[c.id]=[(j+1)*W/(miss.length+1),(band[i]??60+i*200)+(i>=2?(j%2?50:-50):0)+30]})})}
+ const box=c=>{const w=c.tier===1?230:c.tier===0?150:140,lines=wrap(c.title,c.tier===1?22:15);return {w,h:26+lines.length*16,lines}};
+ const agg={};D.edges.forEach(e=>{if(e.from_card===e.to_card)return;const k=e.from_card+'>'+e.to_card;(agg[k]=agg[k]||{a:e.from_card,b:e.to_card,es:[]}).es.push(e)});
+ const links=Object.values(agg);
+ const isBrake=l=>l.es.every(e=>['constrains','dampens'].includes(e.type));
+ const isUp=l=>C[l.b].tier<C[l.a].tier||(C[l.b].tier===C[l.a].tier&&l.es.some(e=>e.type==='feeds-back-into'));
+ const wrap=(t,n)=>{const w=t.split(' '),out=[''];w.forEach(x=>{if((out[out.length-1]+' '+x).trim().length>n)out.push(x);else out[out.length-1]=(out[out.length-1]+' '+x).trim()});return out};
+ let loopSel=null,nodeSel=null,pathSel=null;
+ function paths(a,b){const res=[];const go=(x,p)=>{if(p.length>5)return;if(x===b&&p.length>1){res.push(p);return}downs(x).forEach(y=>{if(!p.includes(y))go(y,p.concat(y))})};go(a,[a]);return res.sort((x,y)=>x.length-y.length).slice(0,8)}
+ function chain(L){const es=D.edges.filter(e=>e.loops.includes(L));const g={};es.forEach(e=>(g[e.source]=g[e.source]||[]).push(e));
+  for(const s of Object.keys(g)){const path=[];const seen=new Set();const dfs=x=>{for(const e of g[x]||[]){if(e.target===s){path.push(e);return true}if(!seen.has(e.target)){seen.add(e.target);path.push(e);if(dfs(e.target))return true;path.pop()}}return false};if(dfs(s))return path}return es}
+ function draw(){
+  const brakes=document.getElementById('showbrakes').checked;
+  const loopEdges=loopSel?new Set(chain(loopSel)):null;const pp=pathSel?new Set(pathSel.flatMap(p=>p.slice(1).map((x,i)=>p[i]+'>'+x))):null;
+  const lit=new Set();if(pathSel)pathSel.flat().forEach(x=>lit.add(x));if(loopEdges)loopEdges.forEach(e=>{lit.add(e.from_card);lit.add(e.to_card)});
+  if(nodeSel){lit.add(nodeSel);links.forEach(l=>{if(l.a===nodeSel)lit.add(l.b);if(l.b===nodeSel)lit.add(l.a)})}
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Network view: cards linked by downward effects and upward loops"><defs>${[['g','#9a9a9a'],['o','#FF5F1F'],['b','#5a8a9e']].map(([k,c])=>`<marker id="m${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="${c}" stroke-width="1.6"/></marker>`).join('')}</defs>`;
+  links.forEach(l=>{const br=isBrake(l),up=isUp(l);if(pp&&!pp.has(l.a+'>'+l.b)&&br)return;if(br&&!brakes&&!(loopEdges&&l.es.some(e=>loopEdges.has(e))))return;
+   const on=pp?pp.has(l.a+'>'+l.b):loopEdges?l.es.some(e=>loopEdges.has(e)):nodeSel?(l.a===nodeSel||l.b===nodeSel):true;
+   const [x1,y1]=pos[l.a],[x2,y2]=pos[l.b];const col=br?'#5a8a9e':up?'#FF5F1F':'#9a9a9a',mk=br?'b':up?'o':'g';
+   const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy)||1;const off=up?Math.min(140,len*.35)*(x2>=x1?1:-1):len*.08;
+   const mx=(x1+x2)/2-dy/len*off,my=(y1+y2)/2+dx/len*off;
+   const sh=(id,x,y,tx,ty,pad)=>{const b=box(C[id]),vx=tx-x,vy=ty-y,d=Math.hypot(vx,vy)||1,ux=vx/d,uy=vy/d;const k=Math.min((b.w/2)/Math.abs(ux||1e-3),(b.h/2)/Math.abs(uy||1e-3))+pad;return [x+ux*k,y+uy*k]};
+   const [sx,sy]=sh(l.a,x1,y1,mx,my,2),[ex,ey]=sh(l.b,x2,y2,mx,my,5);
+   const wdt=up?2.4:Math.min(1+l.es.length*.5,3.2);const op=on?(up?1:br?.8:.6):.06;
+   s+=`<path data-a="${l.a}" data-b="${l.b}" data-op="${op}" d="M${sx} ${sy} Q${mx} ${my} ${ex} ${ey}" fill="none" stroke="${col}" stroke-width="${wdt}" ${br?'stroke-dasharray="6 4"':''} opacity="${op}" marker-end="url(#m${mk})"><title>${esc(C[l.a].title+' to '+C[l.b].title+':\n'+l.es.map(e=>N[e.source].label+' '+(VERB[e.type]||e.type)+' '+N[e.target].label+(e.loops.length?' ('+e.loops.join(' ')+')':'')).join('\n'))}</title></path>`});
+  D.cards.forEach(c=>{const [x,y]=pos[c.id],{w,h,lines}=box(c);
+   const op=(loopSel||nodeSel||pathSel)&&!lit.has(c.id)?.2:1;const stroke=c.tier===0?'#FF5F1F':c.id===nodeSel?'#FF5F1F':'var(--line)';
+   s+=`<g class="nn" data-id="${c.id}" data-op="${op}" style="cursor:pointer" opacity="${op}"><rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="8" fill="var(--card)" stroke="${stroke}" stroke-width="1.2"/>${lines.map((t,i)=>`<text x="${x}" y="${y-h/2+20+i*16}" text-anchor="middle" fill="var(--light)" font-size="13" font-family="Almarai">${esc(t)}</text>`).join('')}<text x="${x}" y="${y+h/2-6}" text-anchor="middle" fill="#8a8a8a" font-size="9" font-family="IBM Plex Mono" letter-spacing="1">${c.kicker.toUpperCase()}</text></g>`});
+  document.getElementById('svgwrap').innerHTML=s+'</svg>';
+  const st=document.getElementById('loopstory');
+  if(pathSel){st.innerHTML=pathSel.length?`<h3>${pathSel.length} path${pathSel.length>1?'s':''} from ${esc(C[pathSel[0][0]].title)} to ${esc(C[pathSel[0].at(-1)].title)} (up to four steps, downward links only)</h3><ol style="margin-left:20px">${pathSel.map(p=>`<li style="margin-bottom:12px;font-size:14px"><b>${p.map(k=>esc(C[k].title)).join(' → ')}</b><ul>${(()=>{let cur=null;return p.slice(1).map((x,i)=>{let es=cross.filter(e=>e.from_card===p[i]&&e.to_card===x&&!['dampens','constrains'].includes(e.type));const m=cur?es.filter(e=>cur.has(e.source)):es;if(m.length)es=m;es=es.slice(0,2);cur=new Set(es.map(e=>e.target));return es})})().map(es=>es.map(e=>`<li style="margin:4px 0 0 18px">${esc(N[e.source].label)} ${VERB[e.type]||e.type} ${esc(N[e.target].label)}. ${fmt(e.src.startsWith(UNS)?e.src:'[src: '+e.src+']')}</li>`).join('')).join('')}</ul></li>`).join('')}</ol>`:'<p>No downward path of up to four steps links these two cards in the sources read.</p>'}
+  else if(loopSel){const ch=chain(loopSel);st.innerHTML=`<h3>${loopSel}: ${esc(D.loops[loopSel])}</h3><ol style="margin-left:20px">${ch.map(e=>`<li style="margin-bottom:8px;font-size:14px">${esc(N[e.source].label)} <b>${VERB[e.type]||e.type}</b> ${esc(N[e.target].label)} <span class="why">(${esc(C[e.from_card].title)} to ${esc(C[e.to_card].title)})</span> ${fmt(e.src.startsWith(UNS)?e.src:'[src: '+e.src+']')}</li>`).join('')}</ol><p class="why">Back to the start: the loop closes, so each turn strengthens the next.</p>`}
+  else if(nodeSel){const c=C[nodeSel];const o=links.filter(l=>l.a===nodeSel),i=links.filter(l=>l.b===nodeSel);st.innerHTML=`<h3>${esc(c.title)}: ${esc(c.how)}</h3><p style="font-size:14px"><b>Driven by:</b> ${i.map(l=>esc(C[l.a].title)).join(', ')||'nothing upstream'}.<br><b>Drives:</b> ${o.map(l=>esc(C[l.b].title)+(isUp(l)?' (loops back)':'')).join(', ')||'nothing further'}.</p><p><button class="card" style="padding:6px 12px" id="openfull">Open the full story</button></p>`;document.getElementById('openfull').onclick=()=>open(nodeSel)}
+  else st.innerHTML=''}
+ const chips=document.getElementById('chips');
+ chips.innerHTML='<button class="on" data-l="">All</button>'+Object.keys(D.loops).filter(l=>l[0]!=='K').map(l=>`<button data-l="${l}" title="${esc(D.loops[l])}">${l} ${esc({R1:'race and compute',R2:'labs and states',R3:'capability and economy',R4:'lobbying and corners cut',R5:'automated warfare',R6:'selection of AIs',R7:'AI builds AI',R8:'economy, culture, states',R9:'jobs and the tax link',B1:'regulation check',B5:'state shields culture',R10:'power entrenchment'}[l]||(()=>{const t=String(D.loops[l]||'').split(/[:.;,(]/)[0].trim();return t.length>28?t.slice(0,26)+'…':t})())}</button>`).join('');
+ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;loopSel=b.dataset.l||null;nodeSel=null;pathSel=null;chips.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));draw()});
+ document.getElementById('showbrakes').onchange=draw;
+ const opts=D.cards.map(c=>`<option value="${c.id}">${esc(c.title)}</option>`).join('');const pa=document.getElementById('pf-a'),pb=document.getElementById('pf-b');pa.innerHTML=opts;pb.innerHTML=opts;pa.value='state-race';pb.value='cohesion';
+ document.getElementById('pf-go').onclick=()=>{pathSel=paths(pa.value,pb.value);if(!pathSel.length)pathSel=[];loopSel=null;nodeSel=null;chips.querySelectorAll('button').forEach(x=>x.classList.remove('on'));draw();if(!pathSel.length)document.getElementById('loopstory').innerHTML='<p>No downward path of up to four steps links these two cards in the sources read.</p>'};
+ document.getElementById('svgwrap').addEventListener('click',e=>{const g=e.target.closest('.nn');nodeSel=g&&g.dataset.id!==nodeSel?g.dataset.id:null;loopSel=null;pathSel=null;chips.querySelectorAll('button').forEach(x=>x.classList.toggle('on',!x.dataset.l));draw()});
+ // hover: light a card's own links and neighbours without redrawing; selections (loop, path, pinned card) take precedence
+ const sw=document.getElementById('svgwrap');
+ function hov(id){if(loopSel||pathSel||nodeSel)return;const nb=new Set([id]);sw.querySelectorAll('path[data-a]').forEach(p=>{const on=!id||p.dataset.a===id||p.dataset.b===id;if(id&&on){nb.add(p.dataset.a);nb.add(p.dataset.b)}p.setAttribute('opacity',on?(id?Math.max(+p.dataset.op,.85):p.dataset.op):.05)});sw.querySelectorAll('.nn').forEach(g=>g.setAttribute('opacity',!id||nb.has(g.dataset.id)?g.dataset.op:.2))}
+ sw.addEventListener('mouseover',e=>{const g=e.target.closest('.nn');hov(g?g.dataset.id:null)});
+ sw.addEventListener('mouseleave',()=>hov(null));
+ draw();
+ {const R=D.refs,c=k=>cite(k),cnt=t=>D.cards.filter(x=>x.tier===t).length,L=Object.keys(D.loops),loops=L.filter(k=>/^[RB]/.test(k)),brakes=L.filter(k=>/^K/.test(k));
+  const gc=g=>Object.values(R).filter(r=>r.genre===g).length,magU=D.cards.filter(x=>/UNSOURCED/.test(x.magnitude||'')).length,eU=D.edges.filter(e=>/UNSOURCED/.test(e.src||'')).length,eI=D.edges.filter(e=>/interpretive/i.test(e.src||'')).length;
+  const has=k=>R[k]?c(k):'';
+  document.getElementById('appr').innerHTML=`
+<div class="card"><p><b>In short:</b> I built this map to make sense of AI safety. I started from the field's own ontologies so I would not reinvent the wheel, then widened them with research and reports the ontologies leave out. The taxonomies list risks. This map connects them.</p></div>
+<div class="card"><h2>1. Why I started from existing ontologies</h2><p>My reading on AI safety was linear, while the field behaves as a system. Rather than reinvent the wheel, I began with the taxonomies the field already uses, and every node on the map carries two of their tags:</p><ul><li>the <a href="https://airisk.mit.edu/risks">MIT AI Risk Repository</a> domains and subdomains (Version 4, December 2025; the subdomain names shown here are still unverified);</li><li>the International AI Safety Report 2026 categories: malicious use, malfunctions and systemic risks ${has('2026-02-03-international-ai-safety-report-2026-cohesion-sections')}.</li></ul><p>I also read MTAIR, an earlier map of AI risk, for its method ${has('2022-06-19-modeling-transformative-ai-risks-mtair-summary-report')}. Its arrows show how the model infers, not what causes what, so any link I took from it is marked interpretive. Neither taxonomy says how one risk feeds another. That gap is what I set out to map.</p></div>
+<div class="card"><h2>2. What the reading added</h2><p>The taxonomies gave me categories. The literature and reports gave me mechanisms, and perspectives the categories flatten. I widened the map with ${Object.keys(R).length} sources:</p><ul><li>Energy and climate: the International Energy Agency's reports ${has('2025-04-10-iea-energy-and-ai-executive-summary')}${has('2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary')}, Epoch AI on whether scaling can continue to 2030 ${has('2024-08-20-can-ai-scaling-continue-through-2030')}, the water footprint of AI models ${has('2023-04-06-making-ai-less-thirsty-water-footprint')} and machine learning for climate ${has('2019-06-10-tackling-climate-change-with-machine-learning')}.</li><li>Social cohesion: political persuasion by conversational AI ${has('2025-07-18-levers-of-political-persuasion-with-conversational-ai')}, automated influence operations ${has('2023-01-10-generative-language-models-and-automated-influence-operations')}, and a paper arguing that fears about AI misinformation are overblown ${has('2023-10-18-misinformation-reloaded-generative-ai-fears-overblown')}, which I kept on purpose.</li><li>Race and systemic risk: BlueDot's course on the race to AGI ${has('2026-11-27-bluedot-the-race-to-agi')}, an overview of catastrophic AI risks ${has('2023-10-09-an-overview-of-catastrophic-ai-risks')}, gradual disempowerment ${has('2025-01-29-gradual-disempowerment')} and extreme power concentration ${has('2025-04-24-80000-hours-extreme-power-concentration')}.</li><li>Forecasts and levers: AI Futures Project posts and AI 2040 supplements, each tagged "AI Futures Project view" on the cards ${Object.keys(R).filter(k=>/aifutures|ai-2040/.test(R[k].url||'')).map(c).join('')}.</li></ul></div>
+<div class="card"><h2>3. How the map is built: a hierarchy of effects</h2><p>I ordered the cards by causal distance from the race. Lower on the page means further from the race, not less serious.</p><ul><li><b>${cnt(0)} co-root races</b>, between labs and between states, joined by loop R2;</li><li><b>${cnt(1)} engine</b>, where money, compute and capability amplify each other;</li><li><b>${cnt(2)} channels</b> that carry effects outward;</li><li><b>${cnt(3)} outcomes</b> where those effects land;</li><li><b>${loops.length} closed loops</b> (${loops.join(', ')}) that climb back up and keep the race going, each checked to close as a cycle;</li><li><b>${brakes.length} one-way brakes</b> (${brakes.join(', ')}) that slow a link without closing a loop.</li></ul><p class="mono">${D.cards.length} cards · ${D.nodes.length} nodes · ${D.edges.length} links, counted from the data each time the page loads.</p></div>
+<div class="card"><h2>4. How I weigh the evidence</h2><p>Every link on the map is a causal claim, so I asked each one for a source that states the cause, not only a correlation. Sources do not carry equal weight, and the page says so: research (${gc('research')}) and institutional reports (${gc('institutional-report')}) come first, with solid pills ${c(order.find(k=>!isSoft(R[k])))}, while forecast or advocacy (${gc('forecast-advocacy')}) is flagged with dashed pills ${c(order.find(k=>isSoft(R[k])))}.</p><ul><li>Where I found no source, the page shows <span class="uns">[UNSOURCED]</span> rather than hiding the gap: today on ${magU} of ${D.cards.length} card magnitudes and ${eU} links.</li><li>Links I read from an inference diagram, or that go beyond their source's wording, are marked interpretive (${eI} links).</li><li>Severity lines are my paraphrases unless they sit in quotation marks.</li><li>A figure appears only where a source gives one. Everywhere else the card reads "unknown".</li></ul></div>
+<div class="card"><h2>5. What this map cannot tell you yet</h2><ul><li>I read the International AI Safety Report through a summary note; my full conversion of it failed the cross-check.</li><li>The two races and the engine lean most on forecast or advocacy sources, so the top of the map rests on the weakest evidence on the page.</li><li>The stories and blurbs are my paraphrases.</li><li>I built the map to learn. Sourcing is per link but light, and the map changes as my reading advances.</li></ul><p>Click any pill and check me.</p></div>`;}
+ const show=n=>{if(panel.classList.contains('open'))closeP();const v=n===true?'net':n||'cas';document.getElementById('hint').style.display=v==='cas'?'':'none';document.getElementById('cascade').style.display=v==='cas'?'':'none';document.getElementById('net').style.display=v==='net'?'block':'none';document.getElementById('appr').style.display=v==='app'?'block':'none';document.getElementById('legend').style.display=v==='app'?'none':'';['cas','net','app'].forEach(k=>document.getElementById('b-'+k).classList.toggle('on',v===k))};
+ document.getElementById('b-cas').onclick=()=>show(false);document.getElementById('b-net').onclick=()=>show(true);document.getElementById('b-app').onclick=()=>show('app');
+}).catch(err=>{document.getElementById('cascade').textContent='Could not load map-v3.json: '+err});
+</script></body></html>
