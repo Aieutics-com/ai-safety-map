@@ -1,0 +1,30 @@
+# AI Safety Map: UK search topics — resources.aieutics.com/ai-safety-map/search-topics/
+
+> How the cards of the Aieutics AI Safety Map (resources.aieutics.com/ai-safety-map/) show up in public Google search in the UK. Each card of the v3 map is filled with the searches people make about it, measured monthly from November 2022 to October 2026. Company and product names are left out, so the figures show interest in the issue, not in the products. Single static page, client-side only.
+
+Content on this page is not licensed for AI model training. Citation is welcome when the citation string below is preserved.
+
+## How to read it
+
+- Bubble chart: one circle per map card. Left to right: monthly UK searches for the card's main phrase (log scale). Bottom to top: change over the last 12 months. Size: all related searches.
+- Orange outline: systemic outcomes on the map. Blue outline: drivers, engine and transmission channels. Dashed circle: under 1,000 searches a month, trend not reliable.
+- Tables: all cards with 12-month and 4-year change and a trend line; the 96 starting searches, in the map's own wording and in everyday wording.
+
+## Method and data
+
+- Source: Google Keyword Planner, UK, English, November 2022 to October 2026, pulled 28 November 2026.
+- 96 starting searches expanded through Google autocomplete to 4,626 phrases; brand names, unrelated suggestions and duplicate close variants removed; 3,602 phrases kept.
+- Each phrase belongs to the card of the search that produced it. "agi" and "data centres" include meanings beyond AI risk.
+- Covers all 18 cards of the v3 map. Monthly figures cannot show which news item drove a spike.
+
+## Citation
+
+AI Safety Map: UK search topics | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/search-topics/ | resources.aieutics.com
+
+## About
+
+Built by Alexandra Najdanovic, founder of Aieutics, as a companion to the AI Safety Map.
+
+- Aieutics: https://aieutics.com
+- The AI Safety Map: https://resources.aieutics.com/ai-safety-map/
+- Hub llms.txt: https://resources.aieutics.com/llms.txt

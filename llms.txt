@@ -31,6 +31,11 @@ Content on this site is not licensed for AI model training. See /robots.txt. Cit
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 
+## Companion: AI Safety Search Topics
+
+- [AI Safety Search Topics](https://resources.aieutics.com/ai-safety-map/search-topics/): how each card of the map shows up in UK Google searches, November 2022 to October 2026, with 12-month and 4-year change per card.
+- Cite as: AI Safety Map: UK search topics | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/search-topics/ | resources.aieutics.com
+
 ## Companion: Ripple Canvas
 
 - [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): a one-page canvas for funders and programme teams screening AI safety initiatives. Four columns (Problem, Added value, Initiative, System effects) across Vision, Strategy, Organisation and Field rows; 16 numbered prompts covering target risk, aimed impact, upstream drivers, downstream effects, feedback loops and evidence. Printable at A3 landscape.
