@@ -10,145 +10,241 @@
    "short": "Hendrycks et al., 2023",
    "full": "Hendrycks, D., Mazeika, M. and Woodside, T. (2023). An overview of catastrophic AI risks. Center for AI Safety. arXiv:2306.12001.",
    "url": "https://arxiv.org/abs/2306.12001",
-   "genre": "research"
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2023",
+   "geo": "US",
+   "kind": "team"
   },
   "2025-01-29-gradual-disempowerment": {
    "short": "Kulveit et al., 2025",
    "full": "Kulveit, J., Douglas, R., Ammann, N., Turan, D., Krueger, D. and Duvenaud, D. (2025). Gradual disempowerment: systemic existential risks from incremental AI development. arXiv:2501.16946.",
    "url": "https://arxiv.org/abs/2501.16946",
-   "genre": "research"
+   "genre": "research-peer-reviewed",
+   "coverage": "full-copy",
+   "year": "2025",
+   "geo": "mixed",
+   "kind": "team"
   },
   "2026-11-27-bluedot-the-race-to-agi": {
    "short": "BlueDot Impact, n.d.",
    "full": "BlueDot Impact (n.d.). The race to AGI. Future of AI course, unit 2. Accessed 27 November 2026.",
    "url": "https://bluedot.org/courses/future-of-ai/2/4",
-   "genre": "forecast-advocacy"
+   "genre": "course",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "UK",
+   "kind": "organisation"
   },
   "2024-08-20-can-ai-scaling-continue-through-2030": {
    "short": "Sevilla et al., 2024",
    "full": "Sevilla, J., Besiroglu, T., Cottier, B., You, J., Roldán, E., Villalobos, P. and Erdil, E. (2024). Can AI scaling continue through 2030? Epoch AI.",
    "url": "https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
-   "genre": "research"
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2024",
+   "geo": "unverified",
+   "kind": "organisation"
   },
   "2025-04-10-iea-energy-and-ai-executive-summary": {
    "short": "IEA, 2025",
    "full": "International Energy Agency (2025). Energy and AI: executive summary. Paris: IEA.",
    "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
-   "genre": "institutional-report"
+   "genre": "institutional-report",
+   "coverage": "full-copy",
+   "year": "2025",
+   "geo": "international",
+   "kind": "organisation"
   },
   "2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary": {
    "short": "IEA, 2026",
    "full": "International Energy Agency (2026). Key questions on energy and AI: executive summary. Paris: IEA.",
    "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
-   "genre": "institutional-report"
+   "genre": "institutional-report",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "international",
+   "kind": "organisation"
   },
   "2025-07-18-levers-of-political-persuasion-with-conversational-ai": {
    "short": "Hackenburg et al., 2025",
    "full": "Hackenburg, K., Tappin, B. M., Hewitt, L., Saunders, E., Black, S., Lin, H., Fist, C., Margetts, H., Rand, D. G. and Summerfield, C. (2025). The levers of political persuasion with conversational AI. Science. Preprint arXiv:2507.13919.",
    "url": "https://arxiv.org/abs/2507.13919",
-   "genre": "research"
+   "genre": "research-peer-reviewed",
+   "coverage": "full-copy",
+   "year": "2025",
+   "geo": "UK",
+   "kind": "team"
   },
   "2023-01-10-generative-language-models-and-automated-influence-operations": {
    "short": "Goldstein et al., 2023",
    "full": "Goldstein, J. A. et al. (2023). Generative language models and automated influence operations: emerging threats and potential mitigations. Georgetown CSET, OpenAI and Stanford Internet Observatory. arXiv:2301.04246.",
    "url": "https://arxiv.org/abs/2301.04246",
-   "genre": "research"
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2023",
+   "geo": "US",
+   "kind": "team"
   },
   "2023-10-18-misinformation-reloaded-generative-ai-fears-overblown": {
    "short": "Simon et al., 2023",
    "full": "Simon, F. M., Altay, S. and Mercier, H. (2023). Misinformation reloaded? Fears about the impact of generative AI on misinformation are overblown. Harvard Kennedy School Misinformation Review.",
    "url": "https://misinforeview.hks.harvard.edu/article/misinformation-reloaded-fears-about-the-impact-of-generative-ai-on-misinformation-are-overblown/",
-   "genre": "research"
+   "genre": "research-peer-reviewed",
+   "coverage": "full-copy",
+   "year": "2023",
+   "geo": "Europe",
+   "kind": "team"
   },
   "2023-04-06-making-ai-less-thirsty-water-footprint": {
    "short": "Li et al., 2023",
    "full": "Li, P., Yang, J., Islam, M. A. and Ren, S. (2023). Making AI less \"thirsty\": uncovering and addressing the secret water footprint of AI models. arXiv:2304.03271.",
    "url": "https://arxiv.org/abs/2304.03271",
-   "genre": "research"
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2023",
+   "geo": "US",
+   "kind": "team"
   },
   "2019-06-10-tackling-climate-change-with-machine-learning": {
    "short": "Rolnick et al., 2019",
    "full": "Rolnick, D., Donti, P. L., Kaack, L. H. et al. (2019). Tackling climate change with machine learning. arXiv:1906.05433.",
    "url": "https://arxiv.org/abs/1906.05433",
-   "genre": "research"
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2019",
+   "geo": "North America",
+   "kind": "team"
   },
   "2026-11-10-q3-5-timelines-update-intelligence-explosion-2027": {
    "short": "Lifland et al., 2026",
    "full": "Lifland, E., Halstead, B., Kokotajlo, D., Dean, R., Larsen, T. and Finnveden, L. (2026). Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all. AI Futures Project blog, 10 November.",
    "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
-   "genre": "forecast-advocacy"
+   "genre": "forecast-model",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "team"
   },
   "2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool": {
    "short": "Lifland, 2026a",
    "full": "Lifland, E. (2026a). Verified compute allocation disclosures as a foundational governance tool. AI Futures Project blog, 10 November.",
    "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "individual"
   },
   "2026-11-18-pacing-ai-via-compute-reallocation": {
    "short": "Larsen and Dean, 2026",
    "full": "Larsen, T. and Dean, R. (2026). Pacing AI via compute reallocation. AI Futures Project blog, 18 November.",
    "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "team"
   },
   "2026-07-09-ai-2040-how-plan-a-solves-our-5-biggest-problems": {
    "short": "Larsen, 2026c",
    "full": "Larsen, T. (2026c). How Plan A solves our 5 biggest problems. AI 2040 supplement, 9 July.",
    "url": "https://ai-2040.com/supplements/how-plan-a-solves-our-5-biggest-problems",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-covert-ai-projects": {
    "short": "Halstead and Larsen, 2026",
    "full": "Halstead, B. and Larsen, T. (2026). Covert AI projects. AI 2040 supplement, 9 July.",
    "url": "https://ai-2040.com/supplements/covert-ai-projects",
-   "genre": "forecast-advocacy"
+   "genre": "forecast-model",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-deal-decline": {
    "short": "Lifland, 2026b",
    "full": "Lifland, E. (2026b). Deal decline. AI 2040 supplement, AI Futures Project, 9 July.",
    "url": "https://ai-2040.com/supplements/deal-decline",
-   "genre": "forecast-advocacy"
+   "genre": "forecast-model",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-ai-for-epistemics": {
    "short": "Lifland, 2026c",
    "full": "Lifland, E. (2026c). AI for epistemics. AI 2040 supplement, AI Futures Project, 9 July.",
    "url": "https://ai-2040.com/supplements/ai-for-epistemics",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-plan-a-assumptions": {
    "short": "Larsen, 2026a",
    "full": "Larsen, T. (2026a). Plan A assumptions. AI 2040 supplement, AI Futures Project, 9 July.",
    "url": "https://ai-2040.com/supplements/plan-a-assumptions",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-transparency-plan": {
    "short": "Larsen, 2026b",
    "full": "Larsen, T. (2026b). Transparency plan. AI 2040 supplement, AI Futures Project, 9 July.",
    "url": "https://ai-2040.com/supplements/transparency-plan",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2026-07-09-ai-2040-economics-of-plan-a": {
    "short": "Dean and Larsen, 2026",
    "full": "Dean, R. and Larsen, T. (2026). Economics of Plan A. AI 2040 supplement, AI Futures Project, 9 July.",
    "url": "https://ai-2040.com/supplements/economics-of-plan-a",
-   "genre": "forecast-advocacy"
+   "genre": "policy-proposal",
+   "coverage": "full-copy",
+   "year": "2026",
+   "geo": "US",
+   "kind": "organisation"
   },
   "2025-04-24-80000-hours-extreme-power-concentration": {
    "short": "Hadshar, 2025",
    "full": "Hadshar, R. (2025). Extreme power concentration. 80,000 Hours problem profile, last modified 20 November 2026. Summary note only.",
    "url": "https://80000hours.org/problem-profiles/extreme-power-concentration/",
-   "genre": "forecast-advocacy"
+   "genre": "field-framing",
+   "coverage": "summary-note",
+   "year": "2025",
+   "geo": "UK",
+   "kind": "organisation"
   },
   "2022-06-19-modeling-transformative-ai-risks-mtair-summary-report": {
    "short": "Clarke et al., 2022",
    "full": "Clarke, S., Cottier, B., Englander, A., Eth, D., Manheim, D., Martin, S. D. and Rice, I. (2022). Modeling Transformative AI Risks (MTAIR) Project: summary report. arXiv:2206.09360.",
    "url": "https://arxiv.org/abs/2206.09360",
-   "genre": "research"
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2022",
+   "geo": "mixed",
+   "kind": "team"
   },
   "2026-02-03-international-ai-safety-report-2026-cohesion-sections": {
    "short": "International AI Safety Report, 2026",
    "full": "International AI Safety Report writing team (2026). International AI Safety Report 2026, sections on influence, manipulation and human autonomy. arXiv:2602.21012.",
    "url": "https://arxiv.org/abs/2602.21012",
-   "genre": "institutional-report"
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2026",
+   "geo": "international",
+   "kind": "organisation"
   }
  },
  "tiers": [
