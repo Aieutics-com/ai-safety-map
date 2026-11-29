@@ -1,0 +1,91 @@
+# The AI Safety Map
+
+A cited sense-making map of how AI risks spread. Two races, between AI labs and between states, drive one compute and capability engine. Its effects travel through eight channels into seven systemic outcomes, and reinforcing loops carry them back up to the races. Every link and figure cites its source; links no source supports are marked `[UNSOURCED]` rather than hidden.
+
+- Live map: https://resources.aieutics.com/ai-safety-map/
+- Ripple Canvas, a one-page screening tool built on the map: https://resources.aieutics.com/ai-safety-map/ripple-canvas/ ([worked example](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/))
+- UK Interest Map, how each card shows up in UK search and YouTube demand: https://resources.aieutics.com/ai-safety-map/uk-interest-map/
+
+By Alexandra Najdanovic, Aieutics. A side project and a work in progress.
+
+## Why this map exists
+
+The taxonomies list risks. This map connects them.
+
+My reading on AI safety was linear, while the field behaves as a system. Rather than reinvent the wheel, I started from the taxonomies the field already uses, then widened them with research and reports those taxonomies leave out. Where I hope it goes: a shared language for the dynamics at play, so the sense-making itself becomes easier to make sense of, and a way to spot where stories are missing and where points of view diverge.
+
+## Approach
+
+The live page has an **Approach** tab with the full version, its counts recalculated from the data on every load. In brief:
+
+### 1. Start from existing ontologies
+
+Every node carries two tags from the field's own taxonomies:
+
+- the [MIT AI Risk Repository](https://airisk.mit.edu/risks) domains and subdomains (Version 4, December 2025; the subdomain names shown are still unverified);
+- the International AI Safety Report 2026 categories: malicious use, malfunctions and systemic risks.
+
+I also read MTAIR, an earlier map of AI risk, for its method. Its arrows show how the model infers, not what causes what, so any link taken from it is marked interpretive. Neither taxonomy says how one risk feeds another. That gap is what the map sets out to fill.
+
+### 2. Widen with the literature
+
+The taxonomies gave categories; research and reports gave mechanisms, and perspectives the categories flatten. Sources cover energy and climate (International Energy Agency, Epoch AI, the water footprint of AI models, machine learning for climate), social cohesion (AI persuasion, automated influence operations, and a paper arguing AI misinformation fears are overblown, kept on purpose), race and systemic risk (catastrophic AI risks, gradual disempowerment, power concentration), and forecasts and levers (AI Futures Project, each tagged as that project's view on the cards).
+
+### 3. Order by a hierarchy of effects
+
+Cards are ordered by causal distance from the race. Lower on the page means further from the race, not less serious.
+
+- **Root drivers**: the lab race and the state race, joined by a loop;
+- **Engine**: money, compute and capability amplifying each other;
+- **Channels**: the routes that carry effects outward;
+- **Outcomes**: where those effects land;
+- **Loops** (R, B): closed cycles that climb back up and keep the race going, each checked to close;
+- **Brakes** (K): one-way levers that slow a link without closing a loop.
+
+### 4. Weigh the evidence
+
+Every link is a causal claim, so each one needs a source that states the cause, not only a correlation. Sources do not carry equal weight, and the page shows it:
+
+- solid citation pills: research (peer reviewed or preprint) and institutional reports;
+- dashed pills: forecast models, policy proposals, field framing and courses;
+- `[UNSOURCED]`: no source passage supports the link or figure; shown, not hidden;
+- *interpretive*: read from an inference diagram, or going beyond the source's wording;
+- a figure appears only where a source gives one; everywhere else the card reads "unknown".
+
+### 5. What the map cannot tell you yet
+
+A gap tells you where the evidence stops, so the gaps stay visible. Known blind spots: oversight in practice (the legal and institutional mechanisms international oversight would need); history (base rates from earlier technologies on how fast adoption and job losses run); risks that do not start in a race, such as open-source spread; and benefits, which appear only as weak brakes. The next iteration brings in the economic view of AI as a normal technology, to show where the two readings pull against each other.
+
+## How to read the page
+
+- **Cascade view**: cards in four tiers. Each gives a one-line mechanism, a sourced magnitude or "Magnitude unknown", the cards it feeds, and a panel with the story, time horizon, severity in the source's own terms and link-by-link sources.
+- **Network view**: the same cards as a diagram. Grey links run down the hierarchy, orange links climb back up as loops, blue dashed links are brakes and levers. A loop picker reads each loop as a cited chain; a path finder lists the chains between two cards.
+- **Approach tab**: the method above, with live counts.
+
+## Repository contents
+
+| Path | What it is |
+|---|---|
+| `index.html` | The map: one static page, client-side only, data embedded |
+| `map-v3.json` | The map data: nodes, cards, edges, loops, sources and the passage each link cites |
+| `ripple-canvas/` | The Ripple Canvas and its worked example |
+| `uk-interest-map/` | UK search and YouTube demand per card |
+| `search-topics/` | Earlier copy of the UK Interest Map |
+| `llms.txt` | Summary for language-model crawlers |
+| `aieutics-logo.png` | Aieutics logo (not covered by the licence) |
+
+No build step is needed to view the site: open `index.html`. The pages are generated from a private working folder and copied here, so edits made directly in this repository may be overwritten on the next release.
+
+## Feedback
+
+Every number links to its source: if you read it differently, say so. Open an issue here or get in touch via https://www.aieutics.com.
+
+## Licence
+
+The AI Safety Map (`index.html`, `map-v3.json`) and the Ripple Canvas (`ripple-canvas/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially, with credit, a link to the licence and an indication of any changes. Do not suggest that Aieutics endorses your version.
+
+Not covered: quoted passages and the cited works, which remain their authors' under their own terms; the MIT AI Risk Repository and International AI Safety Report category names; the Aieutics name and logo. The UK Interest Map keeps the licence stated on its page (CC BY-NC-ND 4.0). See [`LICENSE`](LICENSE).
+
+## Cite as
+
+The AI Safety Map | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/
