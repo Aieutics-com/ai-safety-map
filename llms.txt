@@ -2,7 +2,7 @@
 
 > A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, which spreads through eight transmission channels into seven systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
 
-Content on this site is not licensed for AI model training. See /robots.txt. Citation is welcome when the citation string below is preserved.
+Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cited works and quoted passages keep their own terms. We ask that it not be used for AI model training; see /robots.txt. Citation is welcome when the citation string below is preserved.
 
 ## How to read it
 

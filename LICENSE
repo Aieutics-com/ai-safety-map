@@ -1,9 +1,13 @@
 Copyright (c) 2026 Alexandra Najdanovic, Aieutics.
 
-This work, including its text, questions, scoring logic and design, is licensed under the
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence
-(CC BY-NC-ND 4.0): https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+The AI Safety Map (index.html, map-v3.json) and the Ripple Canvas (ripple-canvas/,
+including its worked example) are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
 
-Additional permission: internal use by organisations is permitted.
-Use in paid client work, resale, or any other commercial use requires a separate licence.
+Not covered: quoted passages and the cited works, which remain their authors' under their
+own terms; the MIT AI Risk Repository and International AI Safety Report category names;
+the Aieutics name and logo (aieutics-logo.png).
+
+The UK Interest Map (uk-interest-map/) keeps the licence stated on its own page,
+CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
 Contact: https://www.aieutics.com
