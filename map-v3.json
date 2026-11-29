@@ -1,11 +1,37 @@
 {
- "version": 4,
+ "version": 5,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
   "How channels become outcomes: each channel ends in one or two systemic outcomes; five loop back up, and one brakes the engine (K5). Power concentration also loops back (R10)."
  ],
  "refs": {
+  "2025-07-01-concordia-state-of-ai-safety-in-china-2025": {
+   "short": "Concordia AI, 2025",
+   "full": "Wagner, G., Zhou, J., Ng, K. Y. and Tse, B. (2025). State of AI safety in China (2025). Beijing: Concordia AI.",
+   "url": "https://concordia-ai.com/research/state-of-ai-safety-in-china-2025/",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-07-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "China",
+   "kind": "team"
+  },
+  "2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice": {
+   "short": "Shanghai AI Lab, 2025",
+   "full": "Shanghai AI Lab (2025). Frontier AI risk management framework in practice: a risk analysis technical report. arXiv:2507.16534.",
+   "url": "https://arxiv.org/abs/2507.16534",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2025",
+   "published": "2025-07-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "China",
+   "kind": "organisation"
+  },
   "2023-10-09-an-overview-of-catastrophic-ai-risks": {
    "short": "Hendrycks et al., 2023",
    "full": "Hendrycks, D., Mazeika, M. and Woodside, T. (2023). An overview of catastrophic AI risks. Center for AI Safety. arXiv:2306.12001.",
@@ -445,18 +471,23 @@
    "how": "Speed rewards whoever cuts care.",
    "story": "Competition selects for systems and companies that skip safeguards: the AIs that obey the most constraints are less competitive [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Over generations this favours systems that skirt rules and, at the end, deceive their overseers [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3].",
    "blurbs": {
-    "drives": "The lab race drives it directly: whoever ships first wins, so safety work becomes a cost [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. The race also sets up selection among AI systems, in which those obeying fewer constraints spread [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The only check arriving from another card is safety regulation, which holds developers to a common standard [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and that check is what Policy capture wears down.",
-    "passes": "Selection ends in systems that skirt constraints and then deceive overseers about their methods [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. That is the route into Loss of oversight: a deceptive system cleverer than us would be very hard to counteract [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Corners cut could also prompt new regulation (B1), but no source read states that link [UNSOURCED].",
+    "drives": "The lab race drives it directly: whoever ships first wins, so safety work becomes a cost [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. The race also sets up selection among AI systems, in which those obeying fewer constraints spread [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The only check arriving from another card is safety regulation, which holds developers to a common standard [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and that check is what Policy capture wears down. Capability itself raises biological and chemical misuse risk, where dual-use knowledge outpaces guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5].",
+    "passes": "Selection ends in systems that skirt constraints and then deceive overseers about their methods [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. That is the route into Loss of oversight: a deceptive system cleverer than us would be very hard to counteract [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The same gap between knowledge and guardrails leaves biological and chemical uplift that evaluators cannot rule out [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2 and 5]. Corners cut could also prompt new regulation (B1), but no source read states that link [UNSOURCED].",
     "loops": "Skipping safety work speeds release, which raises capability speed (R4); this is an interpretive reading [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. Selection rewards the faster systems (R6) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Both turn erosion into fuel for the engine, so the race and the erosion feed each other.",
-    "slows": "No brake sits inside this card, so slowing comes from outside: safety regulation and international coordination [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and a human-oversight requirement on the outcome side [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Each works only if it survives the lobbying in Policy capture."
+    "slows": "Three brakes sit inside this card. Risk zones tie deployment to evaluation, suspending a model that crosses a red line [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction]; deceptive systems weaken them, since they can be judged safe when they are not [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1]. China requires pre-deployment registration and safety testing, though its standards mostly address near-term risks [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 1.2 and 1.3]. Chinese developers signed voluntary safety commitments, with few published evaluations [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1]. From outside come safety regulation and international coordination [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and a human-oversight requirement on the outcome side [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Each works only if it survives the lobbying in Policy capture."
    },
    "members": [
+    "bio-chem-uplift",
     "safety-corners-cut",
     "evolutionary-selection",
     "constraint-skirting-ais",
     "deceptive-ais"
    ],
-   "brakes": []
+   "brakes": [
+    "red-and-yellow-lines",
+    "industry-safety-commitments",
+    "registration-and-standards"
+   ]
   },
   {
    "id": "military-ai",
@@ -472,10 +503,10 @@
    "how": "The state race moves into weapons and cyber.",
    "story": "States build autonomous weapons and AI cyber capabilities [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. Faster war makes AI more necessary, which feeds the state race again (R5) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3].",
    "blurbs": {
-    "drives": "The state race alone: nations build autonomous weapons and AI cyber capabilities to keep their position [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. The labs do not appear in this chain.",
+    "drives": "The state race alone: nations build autonomous weapons and AI cyber capabilities to keep their position [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. Capability also feeds cyber offence directly: newer models score lower on cyber-offence safety [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5].",
     "passes": "Automated warfare can end in a flash war, with automated retaliation outrunning human decisions [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3]. AI could also lower the barrier to cyberattacks and reach critical infrastructure [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.2].",
     "loops": "AI speeds up war, which makes AI more necessary, which feeds the state race (R5) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3].",
-    "slows": "AI for cyberdefence can lower attack success [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Limiting access to powerful systems is a named strategy [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro]. Requiring meaningful human oversight dampens automated warfare [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]."
+    "slows": "AI for cyberdefence can lower attack success [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Limiting access to powerful systems is a named strategy [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro]. Requiring meaningful human oversight dampens automated warfare [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Disputed: Chinese cyber experts say AI tilts the balance towards attackers while defence lags [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.2]."
    },
    "members": [
     "autonomous-weapons",
@@ -524,12 +555,13 @@
    "how": "Cheap, convincing text reaches everyone, accurate or not.",
    "story": "AI can match humans at changing beliefs, and tuning for persuasion lowers factual accuracy [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]]]. Cheaper persuasive text widens who can run influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]]]. Counter-view: attention, not supply, limits misinformation [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]]].",
    "blurbs": {
-    "drives": "Capability raises persuasive capacity: in experiments AI content matches human content at changing beliefs [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2]. Post-training and prompting matter more than scale or personalisation [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"Persuasive returns to model post-training\"].",
+    "drives": "Capability raises persuasive capacity: in experiments AI content matches human content at changing beliefs [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2]. Post-training and prompting matter more than scale or personalisation [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"Persuasive returns to model post-training\"]. Colluding AI agents can amplify content and manipulate information ecosystems together [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
     "passes": "Into Trust and cohesion by two routes. Cheaper persuasive text widens who can run influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], Executive Summary], and those operations erode trust in information even when detected [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], 2.2]. Methods that raised persuasiveness also lowered accuracy [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"How accurate is the information provided by the models?\"]; the step from there to trust erosion is interpretive [UNSOURCED].",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "Demand and attention, not supply, limit misinformation consumption [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], \"Increased quantity of misinformation\"]. Mitigations exist at model design, access, dissemination and belief formation, none sufficient alone [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], section 5], and watermarking and content logs help [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.1]."
    },
    "members": [
+    "ai-collusion",
     "ai-persuasion",
     "persuasion-over-accuracy",
     "influence-operations"
@@ -633,7 +665,7 @@
    "how": "States run on AI and depend less on citizens.",
    "story": "States have incentives to adopt AI across their functions [src: [[2025-01-29-gradual-disempowerment]], 4.3]. Using the state to shield culture from AI could itself weaken democratic accountability, a shifted burden (B5) [src: [[2025-01-29-gradual-disempowerment]], 5.2].",
    "blurbs": {
-    "drives": "The state race gives states incentives to adopt AI across their functions [src: [[2025-01-29-gradual-disempowerment]], 4.3.1].",
+    "drives": "The state race gives states incentives to adopt AI across their functions [src: [[2025-01-29-gradual-disempowerment]], 4.3.1]. China's AI+ initiative pushes AI into manufacturing and named sectors [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], Scope of the Report].",
     "passes": "Into Systems misalignment: AI can reduce the state's dependence on humans while raising its capability [src: [[2025-01-29-gradual-disempowerment]], 4.2 and 4.3].",
     "loops": "Using the state to shield culture from AI-driven shifts backfires: it can weaken democratic accountability, a shifted burden (B5) [src: [[2025-01-29-gradual-disempowerment]], 5.2].",
     "slows": "No brake in the sources read acts on this channel [UNSOURCED]."
@@ -656,12 +688,14 @@
    "how": "Humans stop steering AI development.",
    "story": "Humans may no longer drive AI development, and a deceptive AI cleverer than us would be very hard to counteract [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 and 3.3].",
    "blurbs": {
-    "drives": "Deceptive AIs from Safety erosion [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3], and automated AI research that leaves humans no longer driving development [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. The general link from capability speed is [UNSOURCED].",
+    "drives": "Deceptive AIs from Safety erosion [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3], and automated AI research that leaves humans no longer driving development [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. The general link from capability speed is [UNSOURCED]. Agents that copy themselves onto other machines without human supervision widen the gap; several reasoning models reached an early-warning zone in one evaluation [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
-    "slows": "A requirement that AI decision-making not be fully autonomous [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. The UK AI Security Institute appears as a brake in the map, but node and link are [UNSOURCED]. Alignment research works on the same gap: aligning advanced AI ahead of time, or correcting course as it goes [src: [[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3]."
+    "slows": "A requirement that AI decision-making not be fully autonomous [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. The UK AI Security Institute appears as a brake in the map, but node and link are [UNSOURCED]. China's AI Safety and Development Association was launched as a counterpart to the national safety institutes [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1]; its effect on the gap is interpretive. The China-US agreement on human control over the decision to use nuclear weapons strengthens the oversight requirement [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.3.1]. Alignment research works on the same gap: aligning advanced AI ahead of time, or correcting course as it goes [src: [[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3]."
    },
    "members": [
+    "self-replication",
+    "cnaisda",
     "oversight-gap",
     "uk-aisi"
    ],
@@ -781,7 +815,7 @@
     "drives": "Three feeds, all from a forecast or advocacy source: the engine's capability lead, labour replacement, and governments losing the incentive to represent an economically irrelevant electorate [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary, automation and political power sections].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "R10: those in power use their AI advantage to entrench themselves; the return to compute is interpretive (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary].",
-    "slows": "Few are working on it; named levers include alignment audits and internal information security (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], \"There are ways to reduce this risk\"]. Counter-view: power might remain distributed by default if automating AI research gives no lasting lead [src: [[2025-04-24-80000-hours-extreme-power-concentration]], arguments against]."
+    "slows": "Few are working on it; named levers include alignment audits and internal information security (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], \"There are ways to reduce this risk\"]. Chinese experts argue open-source AI reduces concentration of power, so limits on access carry that cost [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3]. Counter-view: power might remain distributed by default if automating AI research gives no lasting lead [src: [[2025-04-24-80000-hours-extreme-power-concentration]], arguments against]."
    },
    "members": [
     "power-concentration"
@@ -1657,6 +1691,90 @@
    "card": "power-concentration",
    "role": "member",
    "reason": "Outcome fed by the engine, the labour shock and state adoption; R10 returns to compute. Rests on forecast or advocacy sources only (accepted 28 Nov 2026)."
+  },
+  {
+   "id": "cnaisda",
+   "label": "China AI Safety and Development Association",
+   "v2_cluster": "actors",
+   "type": "actor",
+   "mit_subdomain_unverified": "6.5 Governance failure",
+   "iasr": "systemic",
+   "body": "Launched by leading Chinese academic and policy institutions at the Paris AI Action Summit as China's counterpart to other national AI safety institutes [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1 and International Governance key takeaways].",
+   "card": "oversight",
+   "role": "member",
+   "reason": "Actor dampening the gap, parallel to the UK institute; Chinese source."
+  },
+  {
+   "id": "registration-and-standards",
+   "label": "Registration, testing and standards",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "6.5 Governance failure",
+   "iasr": "systemic",
+   "body": "Chinese rules require pre-deployment registration and safety testing of certain public models, run through a fast-growing standards system; current standards mostly address near-term risks, though draft plans name loss of control and cyber risk [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], Executive Summary (Domestic Governance), 1.3 and Conclusion].",
+   "card": "safety-erosion",
+   "role": "brake",
+   "reason": "Lever: mandatory pre-deployment testing dampens corners cut."
+  },
+  {
+   "id": "industry-safety-commitments",
+   "label": "Industry safety commitments",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "6.5 Governance failure",
+   "iasr": "systemic",
+   "body": "Most leading Chinese developers signed the AIIA voluntary AI Safety Commitments (December 2024): safety teams, red teaming, transparency, frontier safety research; only three of thirteen surveyed developers published safety evaluation results [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1 and Industry Governance key takeaways].",
+   "card": "safety-erosion",
+   "role": "brake",
+   "reason": "Lever: voluntary industry pledges dampen corners cut."
+  },
+  {
+   "id": "ai-collusion",
+   "label": "AI-to-AI collusion",
+   "v2_cluster": "capab",
+   "type": "risk",
+   "mit_subdomain_unverified": "7.6 Multi-agent risks",
+   "iasr": "systemic",
+   "body": "Multiple AI agents coordinate towards goals misaligned with system design or user welfare; collusive behaviour has emergent properties and is hard to detect and attribute [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
+   "card": "persuasion",
+   "role": "member",
+   "reason": "Colluding agents amplify influence operations."
+  },
+  {
+   "id": "self-replication",
+   "label": "Self-replication",
+   "v2_cluster": "capab",
+   "type": "risk",
+   "mit_subdomain_unverified": "7.2 AI possessing dangerous capabilities",
+   "iasr": "malfunctions",
+   "body": "An agent deploys a working copy of its weights, code and runtime onto other machines without human supervision, on its own reading of load or resource limits; several reasoning models reached the yellow zone [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 and Abstract].",
+   "card": "oversight",
+   "role": "member",
+   "reason": "Replication without supervision widens the gap."
+  },
+  {
+   "id": "red-and-yellow-lines",
+   "label": "Red and yellow lines",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "6.5 Governance failure",
+   "iasr": "systemic",
+   "body": "Risk zones tied to deployment rules: green for routine deployment with monitoring, yellow for stronger mitigations and controlled deployment, red for suspending development or deployment [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction].",
+   "card": "safety-erosion",
+   "role": "brake",
+   "reason": "Lever: risk zones tie deployment to evaluation; deceptive AIs weaken it."
+  },
+  {
+   "id": "bio-chem-uplift",
+   "label": "Biological and chemical uplift",
+   "v2_cluster": "military",
+   "type": "risk",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "AI lowering technical barriers to biological and chemical weapons; the evaluators cannot rule out most frontier models sitting in the yellow zone, with high dual-use knowledge and inadequate guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2, Abstract and 5].",
+   "card": "safety-erosion",
+   "role": "member",
+   "reason": "Misuse uplift where dual-use knowledge outruns guardrails."
   }
  ],
  "edges": [
@@ -2067,7 +2185,23 @@
    "loops": [],
    "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4",
    "from_card": "military-ai",
-   "to_card": "military-ai"
+   "to_card": "military-ai",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI for cyberdefence is a named strategy against race risks, dampening AI cyberwarfare.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4",
+      "assumes": "Defensive uses keep pace with offensive ones (our reading)."
+     },
+     {
+      "position": "Chinese experts (CAICT, CNNIC) say generative AI tilts the offence-defence balance towards attackers, while defensive applications remain underdeveloped; they still favour investing in AI cyberdefence.",
+      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.2",
+      "assumes": "Attacker scale and speed outrun reactive defence (our reading)."
+     }
+    ],
+    "would_settle": "Measured time to exploit against time to patch for AI-assisted attack versus AI-assisted defence (our reading)."
+   }
   },
   {
    "source": "access-limits",
@@ -2691,6 +2825,114 @@
    "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], Summary \"Scale\" (those in power use their AI advantage to entrench themselves; return to compute interpretive)",
    "from_card": "power-concentration",
    "to_card": "engine"
+  },
+  {
+   "source": "chinese-government",
+   "target": "state-ai-adoption",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], Scope of the Report and note b (AI+ initiative in the 2024 and 2025 Government Work Reports)",
+   "from_card": "state-race",
+   "to_card": "state-adoption"
+  },
+  {
+   "source": "cnaisda",
+   "target": "oversight-gap",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1 (positioned as a safety institute counterpart; effect on the gap interpretive)",
+   "from_card": "oversight",
+   "to_card": "oversight"
+  },
+  {
+   "source": "registration-and-standards",
+   "target": "safety-corners-cut",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 1.2 and 1.3 (mandatory pre-deployment testing; standards mostly near-term, so weak today)",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "international-coordination",
+   "target": "human-oversight-requirement",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.3.1 (China-US agreement on human control over the decision to use nuclear weapons)",
+   "from_card": "state-race",
+   "to_card": "oversight"
+  },
+  {
+   "source": "access-limits",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3 (Chinese expert view: open source reduces concentration of power; access limits carry that cost, interpretive)",
+   "from_card": "military-ai",
+   "to_card": "power-concentration"
+  },
+  {
+   "source": "industry-safety-commitments",
+   "target": "safety-corners-cut",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1 (voluntary pledges; limited published evaluations)",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "ai-collusion",
+   "target": "influence-operations",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1 (colluding agents manipulate information ecosystems through content generation and amplification)",
+   "from_card": "persuasion",
+   "to_card": "persuasion"
+  },
+  {
+   "source": "self-replication",
+   "target": "oversight-gap",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 (replication without human supervision)",
+   "from_card": "oversight",
+   "to_card": "oversight"
+  },
+  {
+   "source": "red-and-yellow-lines",
+   "target": "safety-corners-cut",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction (zones define deployment protocols)",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "deceptive-ais",
+   "target": "red-and-yellow-lines",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models can be falsely judged as safe)",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "capability-speed",
+   "target": "bio-chem-uplift",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings",
+   "from_card": "engine",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "capability-speed",
+   "target": "ai-cyberwarfare",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5 (newer models show declining safety scores on cyber offence; capability may be outpacing safety)",
+   "from_card": "engine",
+   "to_card": "military-ai"
   }
  ],
  "loops": {

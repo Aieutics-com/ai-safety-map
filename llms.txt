@@ -28,6 +28,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 
 - Starts from existing ontologies for speed (MIT AI Risk Repository domains; MTAIR as a method reference), then enriched with research papers, institutional reports and forecasts.
 - Evidence is weighted by genre. Research and institutional reports come first; forecast or advocacy sources are shown with a lighter, dashed citation pill and listed in their own reference section.
+- Includes Chinese sources on governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Where sources disagree on a link, both positions are recorded with the evidence that would settle them.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 

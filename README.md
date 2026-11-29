@@ -29,7 +29,7 @@ I also read MTAIR, an earlier map of AI risk, for its method. Its arrows show ho
 
 ### 2. Widen with the literature
 
-The taxonomies gave categories; research and reports gave mechanisms, and perspectives the categories flatten. Sources cover energy and climate (International Energy Agency, Epoch AI, the water footprint of AI models, machine learning for climate), social cohesion (AI persuasion, automated influence operations, and a paper arguing AI misinformation fears are overblown, kept on purpose), race and systemic risk (catastrophic AI risks, gradual disempowerment, power concentration), and forecasts and levers (AI Futures Project, each tagged as that project's view on the cards).
+The taxonomies gave categories; research and reports gave mechanisms, and perspectives the categories flatten. Sources cover energy and climate (International Energy Agency, Epoch AI, the water footprint of AI models, machine learning for climate), social cohesion (AI persuasion, automated influence operations, and a paper arguing AI misinformation fears are overblown, kept on purpose), race and systemic risk (catastrophic AI risks, gradual disempowerment, power concentration), and forecasts and levers (AI Futures Project, each tagged as that project's view on the cards). Chinese sources cover state governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Where sources disagree on a link, both positions are kept with what would settle them.
 
 ### 3. Order by a hierarchy of effects
 
