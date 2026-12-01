@@ -29,7 +29,7 @@ I also read MTAIR, an earlier map of AI risk, for its method. Its arrows show ho
 
 ### 2. Widen with the literature
 
-The taxonomies gave categories; research and reports gave mechanisms, and perspectives the categories flatten. Sources cover energy and climate (International Energy Agency, Epoch AI, the water footprint of AI models, machine learning for climate), social cohesion (AI persuasion, automated influence operations, and a paper arguing AI misinformation fears are overblown, kept on purpose), race and systemic risk (catastrophic AI risks, gradual disempowerment, power concentration), and forecasts and levers (AI Futures Project, each tagged as that project's view on the cards). Chinese sources cover state governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Where sources disagree on a link, both positions are kept with what would settle them.
+The taxonomies gave categories; research and reports gave mechanisms, and perspectives the categories flatten. Sources cover energy and climate (International Energy Agency, Epoch AI, the water footprint of AI models, machine learning for climate), social cohesion (AI persuasion, automated influence operations, and a paper arguing AI misinformation fears are overblown, kept on purpose), race and systemic risk (catastrophic AI risks, gradual disempowerment, power concentration), and forecasts and levers (AI Futures Project, each tagged as that project's view on the cards). Chinese sources cover state governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Version 6 adds risks from interacting AI agents (Cooperative AI Foundation) and a check against a systemic-risk taxonomy (Uuk et al., 2024); links that rest on a taxonomy alone are marked [TAXONOMY-ONLY]. Where sources disagree on a link, both positions are kept with what would settle them. Version 7 separates how fast models improve from how fast they are put to use, records the dispute between the two (Narayanan and Kapoor, 2025), and shows doubts under links.
 
 ### 3. Order by a hierarchy of effects
 
@@ -54,7 +54,7 @@ Every link is a causal claim, so each one needs a source that states the cause, 
 
 ### 5. What the map cannot tell you yet
 
-A gap tells you where the evidence stops, so the gaps stay visible. Known blind spots: oversight in practice (the legal and institutional mechanisms international oversight would need); history (base rates from earlier technologies on how fast adoption and job losses run); risks that do not start in a race, such as open-source spread; and benefits, which appear only as weak brakes. The next iteration brings in the economic view of AI as a normal technology, to show where the two readings pull against each other.
+A gap tells you where the evidence stops, so the gaps stay visible. Known blind spots: oversight in practice (the legal and institutional mechanisms international oversight would need); history (base rates from earlier technologies on how fast adoption and job losses run); risks that do not start in a race, such as open-source spread; and benefits, which appear only as weak brakes. Version 7 brings in the view of AI as a normal technology; the next iteration adds the fuller fast-takeoff forecast and takes older sources through the new intake.
 
 ## How to read the page
 

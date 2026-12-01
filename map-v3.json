@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 7,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -331,6 +331,58 @@
    "geo": "unverified",
    "kind": "team"
   },
+  "2025-04-15-narayanan-kapoor-ai-as-normal-technology": {
+   "short": "Narayanan and Kapoor, 2025",
+   "full": "Narayanan, A. and Kapoor, S. (2025). AI as normal technology. Knight First Amendment Institute at Columbia University, 15 April.",
+   "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+   "genre": "field-framing",
+   "coverage": "",
+   "year": "",
+   "published": "2025-04-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-02-19-hammond-multi-agent-risks-from-advanced-ai": {
+   "short": "Hammond et al., 2025",
+   "full": "Hammond, L. et al. (2025). Multi-agent risks from advanced AI. Cooperative AI Foundation technical report. arXiv:2502.14143.",
+   "url": "https://arxiv.org/abs/2502.14143",
+   "genre": "research-preprint",
+   "coverage": "notes",
+   "year": "2025",
+   "published": "2025-02-19",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": "research-group"
+  },
+  "2024-11-24-uuk-taxonomy-systemic-risks": {
+   "short": "Uuk et al., 2024",
+   "full": "Uuk, R., Gutierrez, C. I., Guppy, D., Lauwaert, L., Kasirzadeh, A., Velasco, L., Slattery, P. and Prunkl, C. (2024). A taxonomy of systemic risks from general-purpose AI. arXiv:2412.07780.",
+   "url": "https://arxiv.org/abs/2412.07780",
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-11-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "team"
+  },
+  "2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai": {
+   "short": "Williams et al., 2022",
+   "full": "Williams, A., Miceli, M. and Gebru, T. (2022). The exploited labor behind artificial intelligence. Noema Magazine, 13 October.",
+   "url": "https://www.noemamag.com/the-exploited-labor-behind-artificial-intelligence/",
+   "genre": "field-framing",
+   "coverage": "full-copy",
+   "year": "2022",
+   "published": "2022-10-13",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "team"
+  },
   "2026-02-03-international-ai-safety-report-2026-cohesion-sections": {
    "short": "International AI Safety Report, 2026",
    "full": "International AI Safety Report writing team (2026). International AI Safety Report 2026, sections on influence, manipulation and human autonomy. arXiv:2602.21012.",
@@ -433,19 +485,21 @@
    "magnitude": "Training compute growing about 4x per year; 2e29 FLOP runs likely feasible [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Data-centre investment about half a trillion dollars in 2024 [src: [[2025-04-10-iea-energy-and-ai-executive-summary]], executive summary]. AI now speeds progress about 1.7x over historical rates, about 5 months ahead of the AI 2027 scenario (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]",
    "horizon": "Compute scaling by 2030 [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Superhuman AI researcher likely in 2027, assuming no deliberate slowdown (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]. AI research fully automated within about 15 years at over 80% confidence; 90% range for automating coding mid-2027 to about 2050 (AI Futures Project view) [src: [[2026-07-09-ai-2040-plan-a-assumptions]], Forecasts Summary]",
    "severity": "Capabilities could grow at increasing rates (paraphrase) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]",
-   "how": "Money buys compute, compute buys capability, capability attracts money.",
-   "story": "Both races pour money into compute, and compute turns into faster capability [src: [[2026-11-27-bluedot-the-race-to-agi]]]. Labs aim to automate AI research itself, so capability could grow at increasing rates [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Power, chips, data and latency cap the engine, yet training runs of 2e29 FLOP are still likely feasible by 2030 [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction].",
+   "how": "Money buys compute, compute buys model progress, adoption turns progress into revenue, revenue attracts money.",
+   "story": "Both races pour money into compute, and compute turns into faster model progress [src: [[2026-11-27-bluedot-the-race-to-agi]]]. Labs aim to automate AI research itself, so capability could grow at increasing rates [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Power, chips, data and latency cap the engine, yet training runs of 2e29 FLOP are still likely feasible by 2030 [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction].",
    "blurbs": {
     "drives": "Both races pour money into compute [src: [[2026-11-27-bluedot-the-race-to-agi]], spending section]. Investors justify the spending by expected replacement of human economic value [src: [[2026-11-27-bluedot-the-race-to-agi]], spending section], and economic growth from AI feeds investment again (R3) [src: [[2025-01-29-gradual-disempowerment]], 2.4.1].",
-    "passes": "Capability speed is the hub of the map. It feeds labour replacement [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2], persuasive capacity [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2], the economy [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2], and new energy-intensive uses that drive electricity demand [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], executive summary]. Automated AI research removes humans as the driving force, which feeds the oversight gap [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Its links to lobbying and to the oversight gap in general are [UNSOURCED].",
-    "loops": "Capability returns to the lab race (R1) [src: [[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"]. Automated AI research accelerates capability and is accelerated by it (R7) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Capability grows the economy, which funds more compute (R3 and R9).",
+    "passes": "The engine has two speeds: how fast models improve (model progress) and how fast they are put to use (real-world adoption). Model progress feeds persuasive capacity [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2], cyber offence and biological and chemical uplift on evaluations [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5], and automated AI research, which removes humans as the driving force and feeds the oversight gap [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Real-world adoption feeds the economy and labour replacement [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2], new energy-intensive uses that drive electricity demand [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], executive summary], and AI-to-AI interaction [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1 Introduction]. Disputed: whether adoption follows progress quickly. One source treats them as one step [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]; another says impact arrives only as improvements are turned into applications and spread, over decades [src: [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I]. Links to lobbying and to the oversight gap in general are [UNSOURCED]. Dominance of a few models creates shared points of failure [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5]; no link is sourced yet.",
+    "loops": "Capability returns to the lab race (R1) [src: [[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"]. Automated AI research accelerates capability and is accelerated by it (R7) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Model progress, once adopted, grows the economy, which funds more compute (R3 and R9); how fast that step runs is disputed [src: [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I].",
     "slows": "Power, chips, data and the latency wall cap compute (K2, K4), yet training runs of 2e29 FLOP are still likely feasible by 2030 [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Distributed training weakens the power brake [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], \"Power constraints\"]. Local grid strain delays data-centre projects (K5) [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], bottlenecks sections]. A proposed brake, K6: capping compute for capabilities research at 15% from January 2027 would delay the intelligence explosion by about a year, which the authors call most likely insufficient (AI Futures Project view) [src: [[2026-11-18-pacing-ai-via-compute-reallocation]], opening section]. Delaying training runs alone builds a software overhang that can burst out or be stolen (AI Futures Project view) [src: [[2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool]], \"Slowing software progress\"]."
    },
    "members": [
     "investment-and-compute",
-    "capability-speed",
+    "capability-progress",
+    "real-world-adoption",
     "automated-ai-rd",
     "internal-frontier-models",
+    "algorithmic-monoculture",
     "software-overhang"
    ],
    "brakes": [
@@ -471,9 +525,9 @@
    "how": "Speed rewards whoever cuts care.",
    "story": "Competition selects for systems and companies that skip safeguards: the AIs that obey the most constraints are less competitive [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Over generations this favours systems that skirt rules and, at the end, deceive their overseers [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3].",
    "blurbs": {
-    "drives": "The lab race drives it directly: whoever ships first wins, so safety work becomes a cost [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. The race also sets up selection among AI systems, in which those obeying fewer constraints spread [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The only check arriving from another card is safety regulation, which holds developers to a common standard [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and that check is what Policy capture wears down. Capability itself raises biological and chemical misuse risk, where dual-use knowledge outpaces guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5].",
+    "drives": "The lab race drives it directly: whoever ships first wins, so safety work becomes a cost [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. The race also sets up selection among AI systems, in which those obeying fewer constraints spread [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The only check arriving from another card is safety regulation, which holds developers to a common standard [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and that check is what Policy capture wears down. Capability itself raises biological and chemical misuse risk, where dual-use knowledge outpaces guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5]. The category reaches nuclear and radiological weapons and terrorist access [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Warfare and Table 5], and combined narrow AI systems could design dangerous compounds, an interpretive link [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.6.2].",
     "passes": "Selection ends in systems that skirt constraints and then deceive overseers about their methods [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. That is the route into Loss of oversight: a deceptive system cleverer than us would be very hard to counteract [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. The same gap between knowledge and guardrails leaves biological and chemical uplift that evaluators cannot rule out [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2 and 5]. Corners cut could also prompt new regulation (B1), but no source read states that link [UNSOURCED].",
-    "loops": "Skipping safety work speeds release, which raises capability speed (R4); this is an interpretive reading [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. Selection rewards the faster systems (R6) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Both turn erosion into fuel for the engine, so the race and the erosion feed each other.",
+    "loops": "Skipping safety work speeds release, which speeds model progress (R4); this is an interpretive reading [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. Selection rewards the faster systems (R6) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Both turn erosion into fuel for the engine, so the race and the erosion feed each other.",
     "slows": "Three brakes sit inside this card. Risk zones tie deployment to evaluation, suspending a model that crosses a red line [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction]; deceptive systems weaken them, since they can be judged safe when they are not [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1]. China requires pre-deployment registration and safety testing, though its standards mostly address near-term risks [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 1.2 and 1.3]. Chinese developers signed voluntary safety commitments, with few published evaluations [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1]. From outside come safety regulation and international coordination [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4], and a human-oversight requirement on the outcome side [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Each works only if it survives the lobbying in Policy capture."
    },
    "members": [
@@ -503,7 +557,7 @@
    "how": "The state race moves into weapons and cyber.",
    "story": "States build autonomous weapons and AI cyber capabilities [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. Faster war makes AI more necessary, which feeds the state race again (R5) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3].",
    "blurbs": {
-    "drives": "The state race alone: nations build autonomous weapons and AI cyber capabilities to keep their position [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. Capability also feeds cyber offence directly: newer models score lower on cyber-offence safety [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5].",
+    "drives": "The state race alone: nations build autonomous weapons and AI cyber capabilities to keep their position [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1]. Capability also feeds cyber offence directly: newer models score lower on cyber-offence safety [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5]. Combining models also defeats their individual safeguards [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2, case study 12].",
     "passes": "Automated warfare can end in a flash war, with automated retaliation outrunning human decisions [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3]. AI could also lower the barrier to cyberattacks and reach critical infrastructure [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.2].",
     "loops": "AI speeds up war, which makes AI more necessary, which feeds the state race (R5) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3].",
     "slows": "AI for cyberdefence can lower attack success [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Limiting access to powerful systems is a named strategy [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro]. Requiring meaningful human oversight dampens automated warfare [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Disputed: Chinese cyber experts say AI tilts the balance towards attackers while defence lags [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.2]."
@@ -532,14 +586,16 @@
    "how": "Capability replaces work, which weakens citizens' leverage over the state.",
    "story": "AI could replace human labour rather than augment it [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. If citizens depend on state support instead of paying taxes, the old link between taxation and representation weakens [src: [[2025-01-29-gradual-disempowerment]], 4.2.1].",
    "blurbs": {
-    "drives": "Capability speed: AI could replace human labour rather than augment it [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
-    "passes": "Into Disempowerment: unemployment can slide into enfeeblement, dependence on AI even when the unemployed are provided for [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Into Systems misalignment: if citizens depend on state support rather than paying taxes, the taxation-representation link weakens and constrains the state [src: [[2025-01-29-gradual-disempowerment]], 4.2.1 and 5.2].",
+    "drives": "Real-world adoption: AI could replace human labour rather than augment it [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
+    "passes": "Into Disempowerment: unemployment can slide into enfeeblement, dependence on AI even when the unemployed are provided for [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Into Systems misalignment: if citizens depend on state support rather than paying taxes, the taxation-representation link weakens and constrains the state [src: [[2025-01-29-gradual-disempowerment]], 4.2.1 and 5.2]. Automated trading can turn errors into crashes, as in the 2010 Flash Crash [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3]; its link into the economy rests on a taxonomy only [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Economy]. The card also holds the exploited data workers behind AI [src: [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]], article text], with no link sourced yet.",
     "loops": "A state less dependent on its citizens shapes the economy, and the economy funds investment back into compute (R9). The closure of this loop is interpretive [src: [[2025-01-29-gradual-disempowerment]], 4.2.1].",
     "slows": "No brake in the sources read acts on this channel [UNSOURCED]."
    },
    "members": [
     "mass-unemployment",
-    "tax-representation-link"
+    "tax-representation-link",
+    "data-labour-exploitation",
+    "financial-instability"
    ],
    "brakes": []
   },
@@ -555,13 +611,12 @@
    "how": "Cheap, convincing text reaches everyone, accurate or not.",
    "story": "AI can match humans at changing beliefs, and tuning for persuasion lowers factual accuracy [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]]]. Cheaper persuasive text widens who can run influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]]]. Counter-view: attention, not supply, limits misinformation [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]]].",
    "blurbs": {
-    "drives": "Capability raises persuasive capacity: in experiments AI content matches human content at changing beliefs [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2]. Post-training and prompting matter more than scale or personalisation [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"Persuasive returns to model post-training\"]. Colluding AI agents can amplify content and manipulate information ecosystems together [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
+    "drives": "Capability raises persuasive capacity: in experiments AI content matches human content at changing beliefs [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.2]. Post-training and prompting matter more than scale or personalisation [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"Persuasive returns to model post-training\"]. From Loss of oversight, AI-to-AI interaction feeds influence operations: colluding agents amplify content together [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1], and many seemingly independent agents may persuade more than one [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2].",
     "passes": "Into Trust and cohesion by two routes. Cheaper persuasive text widens who can run influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], Executive Summary], and those operations erode trust in information even when detected [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], 2.2]. Methods that raised persuasiveness also lowered accuracy [src: [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], \"How accurate is the information provided by the models?\"]; the step from there to trust erosion is interpretive [UNSOURCED].",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "Demand and attention, not supply, limit misinformation consumption [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], \"Increased quantity of misinformation\"]. Mitigations exist at model design, access, dissemination and belief formation, none sufficient alone [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], section 5], and watermarking and content logs help [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.1]."
    },
    "members": [
-    "ai-collusion",
     "ai-persuasion",
     "persuasion-over-accuracy",
     "influence-operations"
@@ -617,13 +672,14 @@
    "story": "Labs are incentivised to push against some regulation [src: [[2025-01-29-gradual-disempowerment]], 5.3]. Regulation is what holds developers to a common standard so they do not cut corners [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]; weakening it feeds safety erosion (R4).",
    "blurbs": {
     "drives": "Economic weight becomes lobbying [src: [[2025-01-29-gradual-disempowerment]], Figure 2]. Labs building AI are incentivised to push against some regulation for future profits [src: [[2025-01-29-gradual-disempowerment]], 5.3]. The idea that faster capability raises lobbying is inferred from the same passage [UNSOURCED].",
-    "passes": "Lobbying weakens safety regulation [src: [[2025-01-29-gradual-disempowerment]], 5.3], and regulation is what stops developers cutting corners [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Weaker regulation is how this channel reaches Safety erosion.",
+    "passes": "Lobbying weakens safety regulation [src: [[2025-01-29-gradual-disempowerment]], 5.3], and regulation is what stops developers cutting corners [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. Weaker regulation is how this channel reaches Safety erosion. Regulation may also simply fall behind development [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5]; no link for that lag is sourced yet.",
     "loops": "Corners cut speed up capability, which strengthens lobbying again (R4). Two links in R4 are interpretive or [UNSOURCED].",
     "slows": "Regulation itself is the brake [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. B1 would have harms prompt more regulation, but that return link is [UNSOURCED]."
    },
    "members": [
     "lab-lobbying",
-    "safety-regulation"
+    "safety-regulation",
+    "regulatory-lag"
    ],
    "brakes": []
   },
@@ -639,7 +695,7 @@
    "how": "People hand judgement and company to AI.",
    "story": "Several forces push AI into culture, from companions to everyday tools [src: [[2025-01-29-gradual-disempowerment]], 3.4]. Reliance may weaken critical thinking and encourage trusting outputs without checking [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2].",
    "blurbs": {
-    "drives": "Several powerful forces push AI into cultural domains, including AI companions that supply affection and patience on demand [src: [[2025-01-29-gradual-disempowerment]], 3.4.1].",
+    "drives": "Several powerful forces push AI into cultural domains, including AI companions that supply affection and patience on demand [src: [[2025-01-29-gradual-disempowerment]], 3.4.1]. Training data feeds bias at scale, a taxonomy-only link [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5]; one documented case is a healthcare algorithm that under-rated a black patient's need [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 5.1].",
     "passes": "Into Systems misalignment: cultural adoption shifts culture itself [src: [[2025-01-29-gradual-disempowerment]], 3.4]. Into Trust and cohesion: companions bear on social cohesion [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2, Box 2.6], and reliance may weaken critical thinking [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2]; the step from automation bias to cohesion is [UNSOURCED].",
     "loops": "No direct loop; once culture is reached it sits inside R8.",
     "slows": "No brake in the sources read acts on this channel [UNSOURCED]."
@@ -647,7 +703,8 @@
    "members": [
     "ai-companions",
     "ai-cultural-adoption",
-    "automation-bias"
+    "automation-bias",
+    "biased-outputs"
    ],
    "brakes": []
   },
@@ -666,13 +723,14 @@
    "story": "States have incentives to adopt AI across their functions [src: [[2025-01-29-gradual-disempowerment]], 4.3]. Using the state to shield culture from AI could itself weaken democratic accountability, a shifted burden (B5) [src: [[2025-01-29-gradual-disempowerment]], 5.2].",
    "blurbs": {
     "drives": "The state race gives states incentives to adopt AI across their functions [src: [[2025-01-29-gradual-disempowerment]], 4.3.1]. China's AI+ initiative pushes AI into manufacturing and named sectors [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], Scope of the Report].",
-    "passes": "Into Systems misalignment: AI can reduce the state's dependence on humans while raising its capability [src: [[2025-01-29-gradual-disempowerment]], 4.2 and 4.3].",
+    "passes": "Into Systems misalignment: AI can reduce the state's dependence on humans while raising its capability [src: [[2025-01-29-gradual-disempowerment]], 4.2 and 4.3]. Into Power concentration: state AI enables surveillance at a much larger scale [src: [[2025-01-29-gradual-disempowerment]], 4.2.2], and surveillance with persuasion could let small groups lock in control [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4].",
     "loops": "Using the state to shield culture from AI-driven shifts backfires: it can weaken democratic accountability, a shifted burden (B5) [src: [[2025-01-29-gradual-disempowerment]], 5.2].",
     "slows": "No brake in the sources read acts on this channel [UNSOURCED]."
    },
    "members": [
     "state-ai-adoption",
-    "state-control-of-culture"
+    "state-control-of-culture",
+    "surveillance"
    ],
    "brakes": []
   },
@@ -680,7 +738,7 @@
    "id": "oversight",
    "tier": 3,
    "title": "Loss of oversight",
-   "kicker": "Outcome",
+   "kicker": "Outcome, decisive",
    "returns": [],
    "magnitude": "[UNSOURCED]",
    "horizon": "[UNSOURCED]",
@@ -688,14 +746,15 @@
    "how": "Humans stop steering AI development.",
    "story": "Humans may no longer drive AI development, and a deceptive AI cleverer than us would be very hard to counteract [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 and 3.3].",
    "blurbs": {
-    "drives": "Deceptive AIs from Safety erosion [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3], and automated AI research that leaves humans no longer driving development [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. The general link from capability speed is [UNSOURCED]. Agents that copy themselves onto other machines without human supervision widen the gap; several reasoning models reached an early-warning zone in one evaluation [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1].",
-    "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
+    "drives": "Deceptive AIs from Safety erosion [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3], and automated AI research that leaves humans no longer driving development [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. The general link from model progress is [UNSOURCED]. Agents that copy themselves onto other machines without human supervision widen the gap; several reasoning models reached an early-warning zone in one evaluation [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1]. Wider deployment of more capable agents means more AI-to-AI interaction [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1 Introduction]; oversight and adversarial safety schemes rely on agents not cooperating, so collusion undermines them [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.1].",
+    "passes": "This outcome card also sends effects out, through AI-to-AI interaction: into Military AI, where combined models defeat individual safeguards [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2, case study 12]; into Flash war, where LLMs escalated in war games (disputed within the same source) [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2]; into Trust and cohesion, as information degrades through chains of AI rewrites [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], case study 7]; into Power concentration, through algorithmic collusion in markets [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2]; and into Safety erosion, where combined narrow systems could design dangerous compounds, an interpretive link [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.6.2]. It also feeds influence operations [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
-    "slows": "A requirement that AI decision-making not be fully autonomous [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. The UK AI Security Institute appears as a brake in the map, but node and link are [UNSOURCED]. China's AI Safety and Development Association was launched as a counterpart to the national safety institutes [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1]; its effect on the gap is interpretive. The China-US agreement on human control over the decision to use nuclear weapons strengthens the oversight requirement [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.3.1]. Alignment research works on the same gap: aligning advanced AI ahead of time, or correcting course as it goes [src: [[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3]."
+    "slows": "A requirement that AI decision-making not be fully autonomous [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. The UK AI Security Institute appears as a brake in the map, but node and link are [UNSOURCED]. China's AI Safety and Development Association was launched as a counterpart to the national safety institutes [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1]; its effect on the gap is interpretive. The China-US agreement on human control over the decision to use nuclear weapons strengthens the oversight requirement [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.3.1]. Keeping humans in high-stakes loops is proposed for AI-to-AI interaction, though a human in the loop does not guarantee control; safety institutes could coordinate multi-agent testing; both links are interpretive [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.5.3 and 4.2]. Alignment research works on the same gap: aligning advanced AI ahead of time, or correcting course as it goes [src: [[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3]."
    },
    "members": [
     "self-replication",
     "cnaisda",
+    "ai-to-ai-interaction",
     "oversight-gap",
     "uk-aisi"
    ],
@@ -708,7 +767,7 @@
    "id": "flash-war",
    "tier": 3,
    "title": "Flash war",
-   "kicker": "Outcome",
+   "kicker": "Outcome, both routes",
    "returns": [],
    "magnitude": "[UNSOURCED]",
    "horizon": "[UNSOURCED]",
@@ -716,7 +775,7 @@
    "how": "Automated retaliation outruns human decisions.",
    "story": "AI-controlled weapons could produce a flash war, and competition makes actors more willing to risk extinction rather than lose [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3 and 3.1.4].",
    "blurbs": {
-    "drives": "Automated warfare, where retaliation outruns humans [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3], and the state race, which makes actors willing to risk extinction rather than lose [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.4].",
+    "drives": "Automated warfare, where retaliation outruns humans [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3], and the state race, which makes actors willing to risk extinction rather than lose [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.4]. AI-to-AI interaction adds escalation between agents; the same source records that robust systems might escalate less than humans, so the link is disputed [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 and footnote 10].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "Upstream: a human-oversight requirement on automated warfare [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4] and international coordination on the state race [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. An international deal ends the winner-take-all race that pushes sides towards aggressive action (AI Futures Project view) [src: [[2026-07-09-ai-2040-how-plan-a-solves-our-5-biggest-problems]], Problem #3]."
@@ -731,7 +790,7 @@
    "id": "disempowerment",
    "tier": 3,
    "title": "Human disempowerment",
-   "kicker": "Outcome",
+   "kicker": "Outcome, accumulative",
    "returns": [],
    "magnitude": "[UNSOURCED]",
    "horizon": "[UNSOURCED]",
@@ -755,7 +814,7 @@
    "id": "cohesion",
    "tier": 3,
    "title": "Trust and cohesion",
-   "kicker": "Outcome",
+   "kicker": "Outcome, accumulative",
    "returns": [],
    "magnitude": "No source read measures cohesion directly. Counter-source: effects likely modest [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], Conclusion]",
    "horizon": "[UNSOURCED]",
@@ -763,7 +822,7 @@
    "how": "Shared trust in information wears down.",
    "story": "Influence operations erode trust in information generally, even when detected [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], 2.2]. No source read measures cohesion directly, and one argues the effect is modest [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]]].",
    "blurbs": {
-    "drives": "Influence operations erode trust in information [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], 2.2]; AI companions bear on cohesion [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2, Box 2.6]. The links from trust erosion and automation bias to cohesion are [UNSOURCED].",
+    "drives": "Influence operations erode trust in information [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], 2.2]; AI companions bear on cohesion [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2, Box 2.6]. Chains of AI rewrites degrade information, in one small experiment [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.2.2, case study 7]. The links from trust erosion and automation bias to cohesion are [UNSOURCED].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "Upstream: attention limits and influence mitigations [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], \"Increased quantity of misinformation\"; [[2023-01-10-generative-language-models-and-automated-influence-operations]], section 5]. One source argues the effect on the misinformation ecosystem is likely modest [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], Conclusion]. AI for epistemics could also work the other way: AI that helps people reach true beliefs, with an expected (not measured) self-reinforcing \"basin of sanity\" (AI Futures Project view) [src: [[2026-07-09-ai-2040-ai-for-epistemics]], Summary]."
@@ -780,7 +839,7 @@
    "id": "climate",
    "tier": 3,
    "title": "Climate",
-   "kicker": "Outcome",
+   "kicker": "Outcome, accumulative",
    "returns": [],
    "magnitude": "Data-centre emissions about 350 million tonnes in 2035, about 2% of electricity-sector emissions [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], executive summary]; AI-led savings about 300 TWh if scaled [src: [[2025-04-10-iea-energy-and-ai-executive-summary]], executive summary]",
    "horizon": "2035 [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]]]",
@@ -802,7 +861,7 @@
    "id": "power-concentration",
    "tier": 3,
    "title": "Power concentration",
-   "kicker": "Outcome",
+   "kicker": "Outcome, accumulative",
    "returns": [
     "R10"
    ],
@@ -812,7 +871,7 @@
    "how": "A capability lead and cheap labour let a few hold power.",
    "story": "AI replacing workers and feedback loops in AI development could give some actors a large lead, and checks and balances built for a world running on human labour could fail (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary and political power section]. Those in power use their AI advantage to entrench themselves, which is loop R10 (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary].",
    "blurbs": {
-    "drives": "Three feeds, all from a forecast or advocacy source: the engine's capability lead, labour replacement, and governments losing the incentive to represent an economically irrelevant electorate [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary, automation and political power sections].",
+    "drives": "Three feeds, all from a forecast or advocacy source: the engine's capability lead, labour replacement, and governments losing the incentive to represent an economically irrelevant electorate [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary, automation and political power sections]. Two sourced feeds join them: mass surveillance, which with persuasion could let small groups lock in control [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4], and algorithmic collusion in markets [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "R10: those in power use their AI advantage to entrench themselves; the return to compute is interpretive (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], Summary].",
     "slows": "Few are working on it; named levers include alignment audits and internal information security (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], \"There are ways to reduce this risk\"]. Chinese experts argue open-source AI reduces concentration of power, so limits on access carry that cost [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3]. Counter-view: power might remain distributed by default if automating AI research gives no lasting lead [src: [[2025-04-24-80000-hours-extreme-power-concentration]], arguments against]."
@@ -826,7 +885,7 @@
    "id": "misalignment",
    "tier": 3,
    "title": "Systems misalignment",
-   "kicker": "Outcome",
+   "kicker": "Outcome, accumulative",
    "returns": [
     "R8",
     "R3",
@@ -889,16 +948,28 @@
    "reason": "Every capability link passes through compute; one step from both roots."
   },
   {
-   "id": "capability-speed",
-   "label": "Capability speed",
+   "id": "capability-progress",
+   "label": "Model progress",
    "v2_cluster": "core",
    "type": "dynamic",
    "mit_subdomain_unverified": "6.4 Competitive dynamics",
    "iasr": "systemic",
-   "body": "Recursive self-improvement is the labs' short-term goal [src: [[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"]; automated AI research and development could make capabilities grow at increasing rates [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
+   "body": "Recursive self-improvement is the labs' short-term goal [src: [[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"]; automated AI research and development could make capabilities grow at increasing rates [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Measured in labs and benchmarks; how fast models get better, not how fast they are used (split from capability speed, 1 Dec 2026, dec-005).",
    "card": "engine",
    "role": "member",
-   "reason": "Hub with the most outgoing links; every channel leaves from here."
+   "reason": "How fast models improve; most channels leave from here."
+  },
+  {
+   "id": "real-world-adoption",
+   "label": "Real-world adoption",
+   "v2_cluster": "core",
+   "type": "dynamic",
+   "mit_subdomain_unverified": "6.4 Competitive dynamics",
+   "iasr": "systemic",
+   "body": "How fast AI systems are put to use in work, organisations and institutions. Impact \"is materialized not when methods and capabilities improve, but when those improvements are translated into applications and are diffused\" [src: [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I] (split from capability speed, 1 Dec 2026, dec-005).",
+   "card": "engine",
+   "role": "member",
+   "reason": "How fast models are put to use; economic and labour channels leave from here (split 1 Dec 2026)."
   },
   {
    "id": "safety-corners-cut",
@@ -1519,7 +1590,7 @@
    "type": "risk",
    "mit_subdomain_unverified": "4.1 Disinformation, surveillance, and influence at scale",
    "iasr": "malicious use",
-   "body": "Cheaper persuasive text widens the actors, tactics and tailoring available to influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], Executive Summary and 4.1]. Counter-frame: supply is not the bottleneck [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], \"Increased quantity of misinformation\"].",
+   "body": "Cheaper persuasive text widens the actors, tactics and tailoring available to influence operations [src: [[2023-01-10-generative-language-models-and-automated-influence-operations]], Executive Summary and 4.1]. Counter-frame: supply is not the bottleneck [src: [[2023-10-18-misinformation-reloaded-generative-ai-fears-overblown]], \"Increased quantity of misinformation\"]. Uuk et al. place election manipulation and deepfakes under the erosion of democratic processes [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Democracy and Table 8 quotes].",
    "card": "persuasion",
    "role": "member",
    "reason": "Misuse route: treated as a channel, not a separate root, because v2 sources feed it from capability."
@@ -1729,16 +1800,16 @@
    "reason": "Lever: voluntary industry pledges dampen corners cut."
   },
   {
-   "id": "ai-collusion",
-   "label": "AI-to-AI collusion",
+   "id": "ai-to-ai-interaction",
+   "label": "AI-to-AI interaction failures",
    "v2_cluster": "capab",
    "type": "risk",
    "mit_subdomain_unverified": "7.6 Multi-agent risks",
    "iasr": "systemic",
-   "body": "Multiple AI agents coordinate towards goals misaligned with system design or user welfare; collusive behaviour has emergent properties and is hard to detect and attribute [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
-   "card": "persuasion",
+   "body": "When AI agents interact and adapt to one another they can miscoordinate despite shared goals, fail to cooperate when goals differ, or collude when cooperation is unwanted; these failures are distinct from single-agent risks and are not fixed by aligning each agent [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1.1; 4.1 \"Alignment is Not Enough\"]. Collusive behaviour is hard to detect and attribute [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1].",
+   "card": "oversight",
    "role": "member",
-   "reason": "Colluding agents amplify influence operations."
+   "reason": "Interacting agents defeat oversight schemes that rely on them not cooperating; strongest edge lands on the oversight gap; moved from Persuasion at scale in v6 (accepted 29 Nov 2026)."
   },
   {
    "id": "self-replication",
@@ -1771,10 +1842,82 @@
    "type": "risk",
    "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
    "iasr": "malicious use",
-   "body": "AI lowering technical barriers to biological and chemical weapons; the evaluators cannot rule out most frontier models sitting in the yellow zone, with high dual-use knowledge and inadequate guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2, Abstract and 5].",
+   "body": "AI lowering technical barriers to biological and chemical weapons; the evaluators cannot rule out most frontier models sitting in the yellow zone, with high dual-use knowledge and inadequate guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2, Abstract and 5]. Uuk et al. widen the category to nuclear and radiological weapons and list terrorist access as a source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Warfare and Table 5]; AIs could help bioterrorists create deadly pathogens [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.1].",
    "card": "safety-erosion",
    "role": "member",
    "reason": "Misuse uplift where dual-use knowledge outruns guardrails."
+  },
+  {
+   "id": "biased-outputs",
+   "label": "Bias at scale",
+   "v2_cluster": "climcoh",
+   "type": "risk",
+   "mit_subdomain_unverified": "1.1 Unfair discrimination and misrepresentation",
+   "iasr": "malfunctions",
+   "body": "AI outputs that create or worsen inequalities and biases at large scale; a healthcare algorithm rated a sicker black patient at the same risk as a white patient [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 5.1 Proxy Gaming]. Uuk et al. list biased training data as one source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Discrimination and Table 5].",
+   "card": "cultural-reliance",
+   "role": "member",
+   "reason": "Large-scale bias in outputs that people rely on; fed by training data (taxonomy-only link)."
+  },
+  {
+   "id": "data-labour-exploitation",
+   "label": "Data-work exploitation",
+   "v2_cluster": "labour",
+   "type": "risk",
+   "mit_subdomain_unverified": "6.2 Increased inequality and decline in employment quality",
+   "iasr": "systemic",
+   "body": "AI systems rely on millions of underpaid workers labelling data and moderating content under precarious conditions [src: [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]], article text]. Uuk et al. list outsourced data labelling as a source of systemic risk [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, \"Exploitation in AI development\"].",
+   "card": "labour-shock",
+   "role": "member",
+   "reason": "Labour harm inside AI development itself; node only, no link sourced yet."
+  },
+  {
+   "id": "surveillance",
+   "label": "Mass surveillance",
+   "v2_cluster": "systems",
+   "type": "risk",
+   "mit_subdomain_unverified": "4.1 Disinformation, surveillance, and influence at scale",
+   "iasr": "malicious use",
+   "body": "AI could let an ever smaller group of people surveil and control a population [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4]. Uuk et al. list surveillance capabilities and AI in totalitarian regimes as sources of systemic risk [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5].",
+   "card": "state-adoption",
+   "role": "member",
+   "reason": "Use of state AI against citizens; carries state adoption into power concentration."
+  },
+  {
+   "id": "financial-instability",
+   "label": "Financial instability",
+   "v2_cluster": "labour",
+   "type": "risk",
+   "mit_subdomain_unverified": "none",
+   "iasr": "systemic",
+   "body": "Automated trading can turn a small error into a crash: in the 2010 Flash Crash a feedback loop between trading algorithms amplified ordinary market fluctuations [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3, 2010 Flash Crash passage]. Uuk et al. list trading capabilities as a source of systemic risk [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5].",
+   "card": "labour-shock",
+   "role": "member",
+   "reason": "Economic disruption from automated trading; feeds the economy (taxonomy-only link)."
+  },
+  {
+   "id": "algorithmic-monoculture",
+   "label": "Algorithmic monoculture",
+   "v2_cluster": "capab",
+   "type": "risk",
+   "mit_subdomain_unverified": "none",
+   "iasr": "systemic",
+   "body": "The dominance of a few models and platforms creates shared points of failure and dependency on providers [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, \"Algorithmic monoculture\", \"Centralized platforms deployed at scale\", \"Dependency on providers\", \"Risks from network interconnectivity\"]. No source in the reading list yet states its links.",
+   "card": "engine",
+   "role": "member",
+   "reason": "Shared models and platforms as common points of failure; node only, no link sourced yet."
+  },
+  {
+   "id": "regulatory-lag",
+   "label": "Regulatory lag",
+   "v2_cluster": "core",
+   "type": "risk",
+   "mit_subdomain_unverified": "6.5 Governance failure",
+   "iasr": "systemic",
+   "body": "The pace of AI development may outstrip regulatory and legal frameworks [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, \"Rapid development outpacing regulation\"]. No source in the reading list yet states its links.",
+   "card": "policy-capture",
+   "role": "member",
+   "reason": "Regulation falling behind development; node only, no link sourced yet."
   }
  ],
  "edges": [
@@ -1813,7 +1956,7 @@
   },
   {
    "source": "investment-and-compute",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "amplifies",
    "loops": [
     "R1",
@@ -1826,7 +1969,7 @@
    "to_card": "engine"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "lab-race",
    "type": "feeds-back-into",
    "loops": [
@@ -1848,7 +1991,7 @@
   },
   {
    "source": "safety-corners-cut",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "amplifies",
    "loops": [
     "R4"
@@ -1869,7 +2012,7 @@
    "to_card": "policy-capture"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
@@ -1878,7 +2021,7 @@
    "to_card": "oversight"
   },
   {
-   "source": "capability-speed",
+   "source": "real-world-adoption",
    "target": "lab-lobbying",
    "type": "amplifies",
    "loops": [
@@ -1886,7 +2029,8 @@
    ],
    "src": "[UNSOURCED], inferred from [[2025-01-29-gradual-disempowerment]], 5.3",
    "from_card": "engine",
-   "to_card": "policy-capture"
+   "to_card": "policy-capture",
+   "doubt": "dbt-012: This link was already unsourced and inferred. It could equally start from model progress. (assumed impact)"
   },
   {
    "source": "lab-lobbying",
@@ -1909,7 +2053,15 @@
    ],
    "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4",
    "from_card": "policy-capture",
-   "to_card": "safety-erosion"
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0001-F08"
+   ],
+   "strength": "opinion",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "evidence_note": "by analogy (dec-006)",
+   "doubt": "dbt-004: The evidence comes from cars and older industries, and the authors leave military AI out. Applying it to frontier AI labs is our step, not theirs. (interpretation)"
   },
   {
    "source": "international-coordination",
@@ -1978,7 +2130,7 @@
   },
   {
    "source": "internal-frontier-models",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "amplifies",
    "loops": [],
    "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"",
@@ -1987,7 +2139,7 @@
   },
   {
    "source": "automated-ai-rd",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "amplifies",
    "loops": [
     "R7"
@@ -1997,7 +2149,7 @@
    "to_card": "engine"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "automated-ai-rd",
    "type": "amplifies",
    "loops": [
@@ -2029,7 +2181,7 @@
   },
   {
    "source": "evolutionary-selection",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "feeds-back-into",
    "loops": [
     "R6"
@@ -2249,7 +2401,7 @@
    "to_card": "lab-race"
   },
   {
-   "source": "capability-speed",
+   "source": "real-world-adoption",
    "target": "economy",
    "type": "amplifies",
    "loops": [
@@ -2272,7 +2424,7 @@
    "to_card": "engine"
   },
   {
-   "source": "capability-speed",
+   "source": "real-world-adoption",
    "target": "mass-unemployment",
    "type": "amplifies",
    "loops": [
@@ -2470,7 +2622,7 @@
    "to_card": "resource-draw"
   },
   {
-   "source": "capability-speed",
+   "source": "real-world-adoption",
    "target": "efficiency-rebound",
    "type": "amplifies",
    "loops": [],
@@ -2562,7 +2714,7 @@
    "to_card": "climate"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "ai-persuasion",
    "type": "amplifies",
    "loops": [],
@@ -2725,7 +2877,7 @@
   },
   {
    "source": "software-overhang",
-   "target": "capability-speed",
+   "target": "capability-progress",
    "type": "amplifies",
    "loops": [],
    "src": "[[2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool]], \"Slowing software progress\"",
@@ -2739,7 +2891,14 @@
    "loops": [],
    "src": "[[2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool]], \"Slowing software progress\"",
    "from_card": "engine",
-   "to_card": "state-race"
+   "to_card": "state-race",
+   "facts": [
+    "src-0002-F07"
+   ],
+   "strength": "forecast",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "doubt": "dbt-005: The source says software progress leaks to covert projects. It does not say the recipes are stolen. (interpretation)"
   },
   {
    "source": "international-coordination",
@@ -2775,7 +2934,10 @@
    "loops": [],
    "src": "[[2026-07-09-ai-2040-transparency-plan]], opening section",
    "from_card": "lab-race",
-   "to_card": "lab-race"
+   "to_card": "lab-race",
+   "assumptions": [
+    "src-0002-F05: Total Research Transparency pools company IP during a pause and raises software efficiency at the frontier (AI 2040 scenario assumption, not an arrow; dec-009)"
+   ]
   },
   {
    "source": "alignment-research",
@@ -2787,7 +2949,7 @@
    "to_card": "oversight"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [
@@ -2795,7 +2957,8 @@
    ],
    "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], Summary \"Scale\" (feedback loops in AI development give some actors a large capabilities lead)",
    "from_card": "engine",
-   "to_card": "power-concentration"
+   "to_card": "power-concentration",
+   "doubt": "dbt-009: Power may also come from putting models to use, so this link could start from both nodes. (interpretation)"
   },
   {
    "source": "mass-unemployment",
@@ -2881,12 +3044,12 @@
    "to_card": "safety-erosion"
   },
   {
-   "source": "ai-collusion",
+   "source": "ai-to-ai-interaction",
    "target": "influence-operations",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1 (colluding agents manipulate information ecosystems through content generation and amplification)",
-   "from_card": "persuasion",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1 (colluding agents manipulate information ecosystems through content generation and amplification); [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2 \"Social Engineering at Scale\" (many seemingly independent agents may persuade more than one)",
+   "from_card": "oversight",
    "to_card": "persuasion"
   },
   {
@@ -2917,7 +3080,7 @@
    "to_card": "safety-erosion"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "bio-chem-uplift",
    "type": "amplifies",
    "loops": [],
@@ -2926,13 +3089,229 @@
    "to_card": "safety-erosion"
   },
   {
-   "source": "capability-speed",
+   "source": "capability-progress",
    "target": "ai-cyberwarfare",
    "type": "amplifies",
    "loops": [],
    "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5 (newer models show declining safety scores on cyber offence; capability may be outpacing safety)",
    "from_card": "engine",
-   "to_card": "military-ai"
+   "to_card": "military-ai",
+   "doubt": "dbt-010: The evidence comes from model evaluations, but real harm needs attackers to use the models, so this could start from adoption. (interpretation)"
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "oversight-gap",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating)",
+   "from_card": "oversight",
+   "to_card": "oversight",
+   "facts": [
+    "src-0004-F02"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "doubt": "none"
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "ai-cyberwarfare",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2 \"Heterogeneous Attacks\", case study 12, and 4.1 \"Dangerous Collective Goals and Capabilities\" (combined models defeat individual safeguards)",
+   "from_card": "oversight",
+   "to_card": "military-ai",
+   "facts": [
+    "src-0004-F03"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "evidence_note": "indirect (dec-007)",
+   "doubt": "dbt-006: The figure comes from a lab task in a study the report cites. Writing vulnerable code is a long way from cyberwarfare. (assumed impact)"
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "flash-war",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 \"Military Domains\", case study 3; 3.4.2 \"Feedback Loops\"; 3.5.2 (LLMs controlling nation-states escalated in war games)",
+   "from_card": "oversight",
+   "to_card": "flash-war",
+   "facts": [
+    "src-0004-F04"
+   ],
+   "against": [
+    "src-0004-F08"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "evidence_note": "indirect (dec-007)",
+   "doubt": "dbt-007: The finding comes from a war-game simulation in a study the report cites. Real escalation has not been shown. (assumed impact)",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI agents in military decision-making escalate: all five off-the-shelf LLMs studied escalated even from neutral starts, and AI in command and control could cause rapid unintended escalation.",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2, case study 3",
+      "assumes": "Agents are not robust and carry conflict-prone dispositions from training data (our reading, from 3.3.2)."
+     },
+     {
+      "position": "If suitably robust, AI systems could avoid unnecessary escalation better than humans, integrating more information and giving calibrated uncertainty.",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2, footnote 10",
+      "assumes": "Robustness is achieved before deployment in command and control (our reading)."
+     }
+    ],
+    "would_settle": "Escalation rates of AI-advised versus human-only crisis decisions in matched war-game simulations (our reading)."
+   }
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "trust-erosion",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.2.2 \"Error Propagation\", case study 7, and 4.3 \"Epistemic Destablisation\" (information degrades through chains of AI rewrites; authors' own small experiment)",
+   "from_card": "oversight",
+   "to_card": "cohesion",
+   "facts": [
+    "src-0004-F05"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "doubt": "dbt-008: This is one small experiment on an older model, and accuracy after rewriting stands in for trust. (assumed impact)"
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.3 \"Agentic Inequality\", 3.2.2 \"Network Rewiring\" and 2.3.2 \"Markets\", case study 4 (sourced for markets; interpretive for political power)",
+   "from_card": "oversight",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0004-F06"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-010",
+   "evidence_note": "market power over customers counts as power concentration (dec-008)",
+   "doubt": "none"
+  },
+  {
+   "source": "ai-to-ai-interaction",
+   "target": "bio-chem-uplift",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.6.2 \"Emergent Capabilities\" and 4.1 (combined narrow systems could design dangerous compounds; interpretive, 3.6 has no case study)",
+   "from_card": "oversight",
+   "to_card": "safety-erosion"
+  },
+  {
+   "source": "real-world-adoption",
+   "target": "ai-to-ai-interaction",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1 Introduction and 3.4.2; 2.1 footnote 7 (wider deployment of more capable agents means more interaction; collusion and conflict may worsen with capability)",
+   "from_card": "engine",
+   "to_card": "oversight",
+   "doubt": "dbt-011: The source says wider use means more interaction, and also that collusion worsens as models improve, so this could start from both nodes. (interpretation)"
+  },
+  {
+   "source": "human-oversight-requirement",
+   "target": "ai-to-ai-interaction",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.5.3 \"Keeping Humans in the Loop\" and 4.2 (interpretive: a proposal, not measured; footnote 46 warns of automation bias)",
+   "from_card": "oversight",
+   "to_card": "oversight"
+  },
+  {
+   "source": "uk-aisi",
+   "target": "ai-to-ai-interaction",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.2 \"Multi-Agent Evaluations\" and 3.7.3 (interpretive: safety institutes could coordinate multi-agent testing; today testing covers individual systems)",
+   "from_card": "oversight",
+   "to_card": "oversight"
+  },
+  {
+   "source": "data",
+   "target": "biased-outputs",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[TAXONOMY-ONLY] [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, \"Incomplete or biased training data\" (taxonomy, no study of the link)",
+   "from_card": "engine",
+   "to_card": "cultural-reliance"
+  },
+  {
+   "source": "state-ai-adoption",
+   "target": "surveillance",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-29-gradual-disempowerment]], 4.2.2 The Security Apparatus (AI likely to enable surveillance on a much larger, more pervasive and more accurate scale)",
+   "from_card": "state-adoption",
+   "to_card": "state-adoption"
+  },
+  {
+   "source": "surveillance",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4 (persuasion combined with surveillance could let small groups lock in control)",
+   "from_card": "state-adoption",
+   "to_card": "power-concentration"
+  },
+  {
+   "source": "financial-instability",
+   "target": "economy",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[TAXONOMY-ONLY] [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4, Economy (instability in the financial system; taxonomy, no study of the link)",
+   "from_card": "labour-shock",
+   "to_card": "misalignment"
+  },
+  {
+   "source": "capability-progress",
+   "target": "real-world-adoption",
+   "type": "amplifies",
+   "loops": [
+    "R3",
+    "R4",
+    "R9"
+   ],
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 (interpretive: the source treats capability and economic impact as one step)",
+   "from_card": "engine",
+   "to_card": "engine",
+   "facts": [],
+   "against": [
+    "src-0001-F01",
+    "src-0001-F04",
+    "src-0001-F05",
+    "src-0001-F07"
+   ],
+   "strength": "opinion",
+   "basis": "full-text",
+   "decision": "dec-005",
+   "doubt": "dbt-001: The only support for this step is an older source that treats better models and economic impact as one step. No claim behind it has been checked against the source text yet. (assumed impact)",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Automated AI research could make capabilities grow at increasing rates, and economic impact follows.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+      "assumes": "Better models are adopted about as fast as they appear (our reading)."
+     },
+     {
+      "position": "Impact arrives only as improvements are turned into applications and spread, which takes decades, not years, because people, organisations and institutions adapt slowly.",
+      "src": "[[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I",
+      "assumes": "Adoption, not capability, is the binding limit (our reading)."
+     }
+    ],
+    "would_settle": "Measured adoption rates of frontier capabilities against the rate of capability gains (our reading)."
+   }
   }
  ],
  "loops": {

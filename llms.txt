@@ -1,6 +1,6 @@
 # The AI Safety Map — resources.aieutics.com/ai-safety-map
 
-> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, which spreads through eight transmission channels into seven systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
+> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, split into model progress and real-world adoption, which spreads through eight transmission channels into seven systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
 
 Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cited works and quoted passages keep their own terms. We ask that it not be used for AI model training; see /robots.txt. Citation is welcome when the citation string below is preserved.
 
@@ -28,7 +28,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 
 - Starts from existing ontologies for speed (MIT AI Risk Repository domains; MTAIR as a method reference), then enriched with research papers, institutional reports and forecasts.
 - Evidence is weighted by genre. Research and institutional reports come first; forecast or advocacy sources are shown with a lighter, dashed citation pill and listed in their own reference section.
-- Includes Chinese sources on governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Where sources disagree on a link, both positions are recorded with the evidence that would settle them.
+- Includes Chinese sources on governance and frontier-risk evaluation (Concordia AI, Shanghai AI Lab). Version 6 adds multi-agent risks (Hammond et al., 2025) and a coverage check against Uuk et al. (2024); links resting on a taxonomy alone are marked [TAXONOMY-ONLY]. Where sources disagree on a link, both positions are recorded with the evidence that would settle them. Version 7 (1 December 2026) splits the engine into model progress and real-world adoption, records the dispute over how fast one becomes the other (AI as Normal Technology, Narayanan and Kapoor, 2025), and shows doubts under links: room for interpretation, or an effect assumed but not shown.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 
