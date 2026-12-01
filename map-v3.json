@@ -331,6 +331,45 @@
    "geo": "unverified",
    "kind": "team"
   },
+  "2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology": {
+   "short": "Carlini et al., 2025",
+   "full": "Carlini, N., Lifland, E., Larsen, T., Kokotajlo, D., Kapoor, S. and Narayanan, A. (2025). Common ground between AI 2027 and AI as normal technology. Asterisk, 12 November.",
+   "url": "https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and",
+   "genre": "field-framing",
+   "coverage": "",
+   "year": "",
+   "published": "2025-01-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-04-03-ai-2027": {
+   "short": "Kokotajlo et al., 2025",
+   "full": "Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E. and Dean, R. (2025). AI 2027. AI Futures Project, 3 April.",
+   "url": "https://ai-2027.com/",
+   "genre": "forecast-model",
+   "coverage": "",
+   "year": "",
+   "published": "2025-04-03",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-07-09-ai-2040-takeoff-forecast": {
+   "short": "Halstead, 2026",
+   "full": "Halstead, B. (2026). AI 2040 supplement: takeoff forecast. AI Futures Project.",
+   "url": "https://ai-2040.com/supplements/takeoff-forecast",
+   "genre": "forecast-model",
+   "coverage": "full-copy",
+   "year": "2026",
+   "published": "2026-07-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "organisation"
+  },
   "2025-04-15-narayanan-kapoor-ai-as-normal-technology": {
    "short": "Narayanan and Kapoor, 2025",
    "full": "Narayanan, A. and Kapoor, S. (2025). AI as normal technology. Knight First Amendment Institute at Columbia University, 15 April.",
@@ -3297,20 +3336,43 @@
    "decision": "dec-005",
    "doubt": "dbt-001: The only support for this step is an older source that treats better models and economic impact as one step. No claim behind it has been checked against the source text yet. (assumed impact)",
    "disagreement": {
-    "status": "open",
+    "status": "narrowed",
     "positions": [
      {
-      "position": "Automated AI research could make capabilities grow at increasing rates, and economic impact follows.",
-      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
-      "assumes": "Better models are adopted about as fast as they appear (our reading)."
+      "position": "Progress is continuous but accelerates sharply once AI automates AI research; strong AGI is more likely than not within a decade (medians 2030 to 2035), and impact follows.",
+      "src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], point 4, note 6 and point 11; [[2025-04-03-ai-2027]]; [[2026-07-09-ai-2040-takeoff-forecast]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+      "facts": [
+       "src-0034-F07",
+       "src-0034-F13",
+       "src-0033-F01",
+       "src-0002-F02",
+       "src-0002-F04"
+      ],
+      "assumes": "Automating AI research is not bottlenecked by real-world data or testing (our reading)."
      },
      {
-      "position": "Impact arrives only as improvements are turned into applications and spread, which takes decades, not years, because people, organisations and institutions adapt slowly.",
-      "src": "[[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I",
-      "assumes": "Adoption, not capability, is the binding limit (our reading)."
+      "position": "Strong AGI needs a real-world feedback loop that limits its pace; impact is bottlenecked by diffusion and adoption, not capability, and benchmark saturation says little about jobs.",
+      "src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], points 2, 3 and 5; [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I",
+      "facts": [
+       "src-0034-F04",
+       "src-0034-F05",
+       "src-0034-F09",
+       "src-0001-F05",
+       "src-0001-F06",
+       "src-0001-F07"
+      ],
+      "assumes": "External bottlenecks cannot be overcome by better technical design (the joint piece, note 8, quotes the authors)."
      }
     ],
-    "would_settle": "Measured adoption rates of frontier capabilities against the rate of capability gains (our reading)."
+    "would_settle": "Metrics that tell the two futures apart in advance, which both teams say they are building (src-0034-F14); for the map, the gap between AI research benchmark scores such as RE-Bench and real automation of AI research (our reading).",
+    "agreed": [
+     "Before strong AGI, AI behaves as a normal technology: bottlenecks elsewhere, gradual diffusion (src-0034-F01, F03)",
+     "Most benchmarks saturate within a few years (src-0034-F05)",
+     "Strong AGI probably not before 2029; early 2029 looks basically like today (src-0034-F06)",
+     "AI keeps failing at some simple real-world tasks; worst-case reliability lags average performance (src-0034-F08)",
+     "AI will be at least as big a deal as the internet (src-0034-F09)"
+    ],
+    "agreed_src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], points 1 to 5"
    }
   }
  ],

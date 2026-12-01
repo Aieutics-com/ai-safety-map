@@ -59,7 +59,11 @@ A gap tells you where the evidence stops, so the gaps stay visible. Known blind 
 ## How to read the page
 
 - **Cascade view**: cards in four tiers. Each gives a one-line mechanism, a sourced magnitude or "Magnitude unknown", the cards it feeds, and a panel with the story, time horizon, severity in the source's own terms and link-by-link sources.
-- **Network view**: the same cards as a diagram. Grey links run down the hierarchy, orange links climb back up as loops, blue dashed links are brakes and levers. A loop picker reads each loop as a cited chain; a path finder lists the chains between two cards.
+- **Network view**: the same cards as a hand-placed diagram, best read on a desktop screen. Grey links run down the hierarchy, orange links climb back up as loops, blue links are brakes and levers. Line pattern shows the best evidence behind a link: solid for research or institutional reports, dashed for forecasts, proposals or framing only, dotted where no source was found. A ? marks a recorded doubt and ≠ a dispute. A loop picker reads each loop as a cited chain and a path finder lists downward chains between two cards; on wide screens the explanation sits in a side panel beside the diagram. Clicking a card can show one or two steps in, out or both, and hides the rest. Cards are reachable by keyboard.
+- **Disputes tab**: every link where sources disagree, each with the ground both sides accept, the positions and their assumptions, and the evidence that would settle it.
+- **Filters**: Cascade and Network can be filtered by MIT AI Risk Repository domain and by International AI Safety Report category.
+- **Evidence and agreement**: each sourced link carries two ratings. Evidence is robust, medium or limited (type and number of sources); agreement is high, medium or low (disputes, recorded doubts, single sources). They are worked out by rule from the sources, not a separate expert judgement.
+- **Guided tour**: seven steps (races, engine, a channel, an outcome, a loop, brakes, disputes). Each step has its own link, for example #tour-5, so an article can open the map at that step.
 - **Approach tab**: the method above, with live counts.
 
 ## Repository contents
