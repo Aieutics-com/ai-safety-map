@@ -54,7 +54,7 @@ Every link is a causal claim, so each one needs a source that states the cause, 
 
 ### 5. What the map cannot tell you yet
 
-A gap tells you where the evidence stops, so the gaps stay visible. Known blind spots: oversight in practice (the legal and institutional mechanisms international oversight would need); history (base rates from earlier technologies on how fast adoption and job losses run); risks that do not start in a race, such as open-source spread; and benefits, which appear only as weak brakes. Version 7 brings in the view of AI as a normal technology; the next iteration adds the fuller fast-takeoff forecast and takes older sources through the new intake.
+A gap tells you where the evidence stops, so the gaps stay visible. Known blind spots: oversight in practice (the legal and institutional mechanisms international oversight would need); history (base rates from earlier technologies on how fast adoption and job losses run); risks that do not start in a race, such as open-source spread; and benefits, which appear only as weak brakes. Version 7 brought in the view of AI as a normal technology. Version 8 (2 December 2026) records the quoted facts behind 120 of the 128 links in `map-v3.json`, not yet shown on the page, sets out 24 disputed links, and widens the speed debate with seven sources. The next iteration reads sources on jobs and the economy, then policy documents.
 
 ## How to read the page
 
