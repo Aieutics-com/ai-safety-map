@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 8.1,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -538,6 +538,110 @@
    "observed_period": "",
    "geo": "",
    "kind": ""
+  },
+  "2023-05-24-shevlane-model-evaluation-extreme-risks": {
+   "short": "Shevlane et al., 2023",
+   "full": "Shevlane, T. et al. (2023). Model evaluation for extreme risks. arXiv:2305.15324.",
+   "url": "https://arxiv.org/abs/2305.15324",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2023",
+   "published": "2023-05-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "team"
+  },
+  "2023-03-17-eloundou-gpts-are-gpts": {
+   "short": "Eloundou et al., 2023",
+   "full": "Eloundou, T., Manning, S., Mishkin, P. and Rock, D. (2023). GPTs are GPTs: an early look at the labor market impact potential of large language models. arXiv:2303.10130.",
+   "url": "https://arxiv.org/abs/2303.10130",
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2023",
+   "published": "2023-03-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks": {
+   "short": "Mouton, Lucas and Guest, 2024",
+   "full": "Mouton, C. A., Lucas, C. and Guest, E. (2024). The operational risks of AI in large-scale biological attacks: results of a red-team study. RAND, RR-A2977-2.",
+   "url": "https://www.rand.org/pubs/research_reports/RRA2977-2.html",
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-01-25",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2025-01-01-acemoglu-the-simple-macroeconomics-of-ai": {
+   "short": "Acemoglu, 2025",
+   "full": "Acemoglu, D. (2025). The simple macroeconomics of AI. Economic Policy 40(121), 13-58.",
+   "url": "https://dspace.mit.edu/handle/1721.1/166327",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-01-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "individual"
+  },
+  "2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work": {
+   "short": "Brynjolfsson, Li and Raymond, 2023",
+   "full": "Brynjolfsson, E., Li, D. and Raymond, L. R. (2023). Generative AI at work. NBER Working Paper 31161.",
+   "url": "https://www.nber.org/papers/w31161",
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2023",
+   "published": "2023-04-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2022-11-01-stafford-trager-dafoe-safety-not-guaranteed": {
+   "short": "Stafford, Trager and Dafoe, 2022",
+   "full": "Stafford, E., Trager, R. F. and Dafoe, A. (2022). Safety not guaranteed: international strategic dynamics of risky technology races. Centre for the Governance of AI.",
+   "url": "https://www.governance.ai/research-paper/safety-not-guaranteed-international-strategic-dynamics-of-risky-technology-races",
+   "genre": "research-preprint",
+   "coverage": "summary-note",
+   "year": "2022",
+   "published": "2022-11-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unverified",
+   "kind": "team"
+  },
+  "2024-10-16-wei-ezell-gabrieli-deshpande-regulatory-capture-ai-governance": {
+   "short": "Wei et al., 2024",
+   "full": "Wei, K., Ezell, C., Gabrieli, N. and Deshpande, C. (2024). How do AI companies \"fine-tune\" policy? Examining regulatory capture in AI governance. AIES 2024, 7(1), 1539-1555.",
+   "url": "https://ojs.aaai.org/index.php/AIES/article/view/31745",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-10-16",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2024-07-20-reuel-open-problems-technical-ai-governance": {
+   "short": "Reuel et al., 2024",
+   "full": "Reuel, A., Bucknall, B., Casper, S. et al. (2024). Open problems in technical AI governance. arXiv:2407.14981.",
+   "url": "https://arxiv.org/abs/2407.14981",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2024",
+   "published": "2024-07-20",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "team"
   }
  },
  "tiers": [
@@ -2276,12 +2380,12 @@
     "positions": [
      {
       "position": "Experts see capture mainly producing no, weak or skewed AI regulation, through lobbying and other channels.",
-      "src": "src-0055-F01, src-0055-F06, src-0055-F09, src-0055-F10 (expert interviews)",
+      "src": "[[2024-10-16-wei-ezell-gabrieli-deshpande-regulatory-capture-ai-governance]] (expert interviews)",
       "assumes": "Expert concern tracks what lobbying achieves (our reading)."
      },
      {
       "position": "Companies push against some forms of regulation, not all; the source shows the incentive, not the result.",
-      "src": "src-0006-F11, 5.3",
+      "src": "[[2025-01-29-gradual-disempowerment]], 5.3",
       "assumes": "Incentive alone does not show regulation was weakened (our reading)."
      }
     ],
@@ -2423,12 +2527,12 @@
     "positions": [
      {
       "position": "External evaluation and audit can close the oversight gap: concerning results should delay or pause training.",
-      "src": "src-0047-F07, src-0047-F08, src-0047-F14",
+      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
       "assumes": "A safety institute acts as the external auditor the paper describes; the paper predates UK AISI (our reading)."
      },
      {
       "position": "Evaluation is not a panacea, and too much faith in it can lead to risky models deployed under false security.",
-      "src": "src-0047-F10, src-0047-F13",
+      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
       "assumes": "Over-trust in evaluation offsets some of the gap it closes (our reading)."
      }
     ],
@@ -2894,12 +2998,12 @@
     "positions": [
      {
       "position": "Adoption raises productivity: 14% more issues resolved per hour at one firm, 35% for novices; firms that do not adopt are out-competed.",
-      "src": "src-0052-F01, src-0052-F03, src-0052-F05, src-0005-F03, src-0051-F03 to F05",
+      "src": "[[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]",
       "assumes": "A single call-centre deployment generalises (our reading)."
      },
      {
       "position": "Economy-wide gains over 10 years are modest: under 0.66% total factor productivity, about 0.93% to 1.16% GDP, with little business investment in AI.",
-      "src": "src-0051-F01, src-0051-F02, src-0051-F06, src-0051-F08",
+      "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]",
       "assumes": "Task shares and cost savings are estimated correctly (dbt-134)."
      }
     ],
@@ -2963,12 +3067,12 @@
     "positions": [
      {
       "position": "About 80% of US workers could have at least 10% of their tasks affected by LLMs, and 19% at least half; firms that do not adopt are out-competed; some groups face falling real wages.",
-      "src": "src-0048-F01, src-0048-F08, src-0048-F09, src-0005-F03, src-0051-F13",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]",
       "assumes": "Exposure to LLMs translates into displacement (our reading)."
      },
      {
       "position": "Exposure does not separate augmenting from displacing work; feasibility does not guarantee automation; diffusion is slow; at one firm the tool cut staff attrition, and the study does not speak to aggregate jobs.",
-      "src": "src-0048-F03, src-0048-F06, src-0048-F07, src-0051-F11, src-0052-F09, src-0052-F12 to F14, src-0052-F17",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (our reading)."
      }
     ],
@@ -3472,12 +3576,12 @@
     "positions": [
      {
       "position": "Broad use of existing AI could cut energy-related emissions by about 5% by 2035, far more than data centres emit.",
-      "src": "src-0014-F06 (IEA modelling)",
+      "src": "[[2025-04-10-iea-energy-and-ai-executive-summary]] (IEA modelling)",
       "assumes": "Adoption barriers are overcome and rebound effects are small (dbt-047)."
      },
      {
       "position": "Machine learning is not a silver bullet; technology alone is not enough.",
-      "src": "src-0020-F02",
+      "src": "[[2019-06-10-tackling-climate-change-with-machine-learning]]",
       "assumes": "Policy and other changes matter more than the tool (our reading)."
      }
     ],
@@ -3511,12 +3615,12 @@
     "positions": [
      {
       "position": "Persuasiveness rises with model scale, by about 1.8 points per tenfold training compute.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2 (src-0011-F03, F04)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2",
       "assumes": "Lab persuasion measures carry over to real use (our reading)."
      },
      {
       "position": "Real-world AI manipulation is not yet shown to be widespread or more effective than human content; scale returns are modest and post-training matters more.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2 (src-0011-F06); [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]] (src-0015-F03)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2; [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]]",
       "assumes": "Distribution and attention limit real-world effect (our reading)."
      }
     ],
@@ -3546,12 +3650,12 @@
     "positions": [
      {
       "position": "The most persuasive models and prompting strategies tend to give the least accurate information, so pushing for persuasion costs accuracy.",
-      "src": "[[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], Discussion (src-0015-F06)",
+      "src": "[[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], Discussion",
       "assumes": "The link between persuasiveness and inaccuracy found in the study holds outside it (our reading)."
      },
      {
       "position": "Overall accuracy was fairly high: a mean of 77 out of 100, with only 19% of claims rated mostly inaccurate.",
-      "src": "[[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], Discussion (src-0015-F05)",
+      "src": "[[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], Discussion",
       "assumes": "Average accuracy, not the trade-off at the persuasive end, is what matters for harm (our reading)."
      }
     ],
@@ -3660,12 +3764,12 @@
     "positions": [
      {
       "position": "Reliance on AI tools encourages automation bias and lowers critical-thinking scores.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.3.2 (src-0011-F10, F11, F12)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.3.2",
       "assumes": "The association reflects AI use rather than prior traits (our reading)."
      },
      {
       "position": "Research on AI use, cognitive offloading and critical thinking is nascent.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.3.2 (src-0011-F13)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.3.2",
       "assumes": "Current studies are too few to fix the size of the effect (our reading)."
      }
     ],
@@ -3696,12 +3800,12 @@
     "positions": [
      {
       "position": "Heavy companion use is associated with more loneliness, emotional dependence and less human contact.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], Box 2.6 (src-0011-F15)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], Box 2.6",
       "assumes": "Associations reflect an effect of use (our reading)."
      },
      {
       "position": "Other studies find chatbots reduce loneliness or have no measurable effect on social health.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], Box 2.6 (src-0011-F16)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], Box 2.6",
       "assumes": "Effects depend on users and design (the source)."
      }
     ],
@@ -3750,12 +3854,12 @@
     "positions": [
      {
       "position": "Watermarks and output logs, combined within standards and policies, help users detect AI content.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.1 (src-0011-F19, paraphrase)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.1 (paraphrase)",
       "assumes": "Detection reduces the reach of influence operations (our reading)."
      },
      {
       "position": "Evidence on all mitigations is mixed, and labelling content as AI-generated has not reduced manipulation.",
-      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2 (src-0011-F08, F09)",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.1.2",
       "assumes": "Knowing content is AI-made does not change its effect (our reading)."
      }
     ],
@@ -3932,12 +4036,12 @@
     "positions": [
      {
       "position": "AI tools for reasoning can push society into a self-reinforcing basin of sanity, reducing trust erosion.",
-      "src": "src-0026-F02",
+      "src": "[[2026-07-09-ai-2040-ai-for-epistemics]]",
       "assumes": "Society starts near the healthy basin (our reading)."
      },
      {
       "position": "The effect of AI on how people form beliefs could easily be positive or negative.",
-      "src": "src-0026-F01",
+      "src": "[[2026-07-09-ai-2040-ai-for-epistemics]]",
       "assumes": "The direction is not yet settled (our reading)."
      }
     ],
@@ -3986,12 +4090,12 @@
     "positions": [
      {
       "position": "Misaligned systems can be prevented by aligning them ahead of time through alignment research.",
-      "src": "src-0028-F02",
+      "src": "[[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]]",
       "assumes": "Alignment research narrows the gap between what systems do and what overseers can check (our reading)."
      },
      {
       "position": "The model arrows show direction of inference, not causal relationships.",
-      "src": "src-0028-F01",
+      "src": "[[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]]",
       "assumes": "The source cannot carry a causal arrow on its own (our reading)."
      }
     ],
@@ -4128,12 +4232,12 @@
     "positions": [
      {
       "position": "Registration and pre-deployment testing hold developers to a standard, which limits cutting corners.",
-      "src": "src-0007-F03, src-0007-F08",
+      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]]",
       "assumes": "Tests cover the risks that matter; most standards give little attention to frontier risks (dbt-030)."
      },
      {
       "position": "Safety requirements can raise risk by encouraging faster deployment of more dangerous versions; size-based thresholds can miss smaller capable models and may fail to ensure safe products.",
-      "src": "src-0054-F04, F05, F12, F17; src-0056-F12, src-0056-F13",
+      "src": "[[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]]; [[2024-07-20-reuel-open-problems-technical-ai-governance]]",
       "assumes": "Risk compensation and threshold gaps apply to registration regimes (our reading)."
      }
     ],
@@ -4190,12 +4294,12 @@
      },
      {
       "position": "17 Chinese firms signed the December 2024 commitments, but none published evaluations for the most serious risks.",
-      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1 (src-0007-F07)",
+      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1",
       "assumes": "Published evaluations are the sign that a pledge is followed through (our reading)."
      },
      {
       "position": "Safety improvements can raise risk by encouraging actors to deploy more dangerous versions sooner.",
-      "src": "src-0054-F04, src-0054-F05, src-0054-F12, src-0054-F17 (game-theory model)",
+      "src": "[[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]] (game-theory model)",
       "assumes": "The model's risk compensation applies to firms making pledges (our reading)."
      }
     ],
@@ -4292,12 +4396,12 @@
     "positions": [
      {
       "position": "Most frontier models cannot be ruled out of the yellow zone for biological and chemical risk.",
-      "src": "src-0009-F07",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]",
       "assumes": "Benchmark scores stand in for real-world harm (dbt-035)."
      },
      {
       "position": "In a red-team study, LLM help made no significant difference to attack-plan viability; planning was beyond 2023 models.",
-      "src": "src-0050-F01, src-0050-F02, src-0050-F04, src-0050-F05",
+      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]",
       "assumes": "The result holds beyond guardrailed summer-2023 models and planning alone (dbt-130)."
      }
     ],
@@ -4327,12 +4431,12 @@
     "positions": [
      {
       "position": "Stronger reasoning goes with higher cyber-offence risk.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.1.5 (src-0009-F03)",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.1.5",
       "assumes": "The trend in tested models continues as capability grows (our reading)."
      },
      {
       "position": "No assessed model crosses the warning line for cyber offence today, and current models still fail full attack chains.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 and 5 (src-0009-F02)",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 and 5",
       "assumes": "Today's evaluation results describe the near-term risk (our reading)."
      }
     ],
@@ -4465,12 +4569,12 @@
     "positions": [
      {
       "position": "Combining models raised success at a harmful task from under 3% to 43%; the same could apply to biological design.",
-      "src": "src-0004-F03 (cyber case, by analogy)",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]] (cyber case, by analogy)",
       "assumes": "Gains from combining models in code carry over to biology (our reading)."
      },
      {
       "position": "2023 models gave no real uplift in biological attack planning.",
-      "src": "src-0050-F04, src-0050-F05",
+      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]",
       "assumes": "Single-model results say something about combined systems (our reading)."
      }
     ],
@@ -4501,12 +4605,12 @@
     "positions": [
      {
       "position": "AI systems already interact in deployed markets: pricing algorithms raised fuel margins by 28% in duopolies, and collaborating agents can amplify content.",
-      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2 (src-0004-F06); [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1 (src-0009-F06)",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2; [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1",
       "assumes": "Pricing cases stand in for wider AI-to-AI interaction (our reading)."
      },
      {
       "position": "The main source on multi-agent risk says it almost entirely leaves out the upsides of such systems, so the picture is one-sided.",
-      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1.2 and 5 (src-0004-F07)",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1.2 and 5",
       "assumes": "Leaving out upsides weakens the arrow, rather than only its framing (our reading)."
      }
     ],
@@ -4537,12 +4641,12 @@
     "positions": [
      {
       "position": "External audits and an auditor ecosystem can cover risks across systems.",
-      "src": "src-0047-F08, src-0047-F14",
+      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
       "assumes": "Institutes extend audits to multi-agent settings; neither fact names UK AISI (our reading)."
      },
      {
       "position": "Evaluation sheds less light on risks that depend on factors outside the model, which is what multi-agent risk is.",
-      "src": "src-0047-F06",
+      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
       "assumes": "Multi-agent risk counts as structural risk (our reading)."
      }
     ],
@@ -4802,5 +4906,70 @@
   "labour": "Labour and inequality",
   "systems": "Economy, culture, states",
   "climcoh": "Climate and social cohesion"
+ },
+ "sids": {
+  "src-0001": "Narayanan and Kapoor, 2025",
+  "src-0002": "Halstead, 2026",
+  "src-0003": "Lazar, 2025",
+  "src-0004": "Hammond et al., 2025",
+  "src-0005": "Hendrycks et al., 2023",
+  "src-0006": "Kulveit et al., 2025",
+  "src-0007": "Concordia AI, 2025",
+  "src-0008": "BlueDot Impact, n.d.",
+  "src-0009": "Shanghai AI Lab, 2025",
+  "src-0010": "IEA, 2026",
+  "src-0011": "International AI Safety Report, 2026",
+  "src-0012": "Sevilla et al., 2024",
+  "src-0013": "Hadshar, 2025",
+  "src-0014": "IEA, 2025",
+  "src-0015": "Hackenburg et al., 2025",
+  "src-0016": "Goldstein et al., 2023",
+  "src-0017": "Simon et al., 2023",
+  "src-0018": "Lifland, 2026a",
+  "src-0019": "Li et al., 2023",
+  "src-0020": "Rolnick et al., 2019",
+  "src-0021": "Lifland et al., 2026",
+  "src-0022": "Larsen and Dean, 2026",
+  "src-0023": "Uuk et al., 2024",
+  "src-0024": "Larsen, 2026c",
+  "src-0025": "Lifland, 2026b",
+  "src-0026": "Lifland, 2026c",
+  "src-0027": "Larsen, 2026b",
+  "src-0028": "Clarke et al., 2022",
+  "src-0029": "Halstead and Larsen, 2026",
+  "src-0030": "Larsen, 2026a",
+  "src-0031": "Dean and Larsen, 2026",
+  "src-0032": "Williams et al., 2022",
+  "src-0033": "Kokotajlo et al., 2025",
+  "src-0034": "Carlini et al., 2025",
+  "src-0035": "A guide to understanding AI as normal technology",
+  "src-0036": "How Will AI Affect Developing Countries?",
+  "src-0037": "AI 2040: Plan A",
+  "src-0038": "AI 2040 supplement: Faq",
+  "src-0039": "AI 2040 supplement: Security in Plan A",
+  "src-0040": "AI 2040 supplement: Capability scaling strategy",
+  "src-0041": "AI 2040 supplement: Comparing possible plans",
+  "src-0042": "AI 2040 supplement: Alignment roadmap",
+  "src-0043": "AI 2040 supplement: Compute supplement",
+  "src-0044": "AI 2040: scenario footnotes",
+  "src-0045": "AI 2040 supplement: Space governance plan",
+  "src-0046": "AI 2040 supplement: Verification plan",
+  "src-0047": "Shevlane et al., 2023",
+  "src-0048": "Eloundou et al., 2023",
+  "src-0049": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+  "src-0050": "Mouton, Lucas and Guest, 2024",
+  "src-0051": "Acemoglu, 2025",
+  "src-0052": "Brynjolfsson, Li and Raymond, 2023",
+  "src-0053": "Armstrong, Bostrom and Shulman, 2016",
+  "src-0054": "Stafford, Trager and Dafoe, 2022",
+  "src-0055": "Wei et al., 2024",
+  "src-0056": "Reuel et al., 2024",
+  "src-0057": "Grace, 2020",
+  "src-0058": "Sempere, 2020",
+  "src-0059": "Crawford, 2024",
+  "src-0060": "Karvonen, 2025",
+  "src-0061": "silentbob, 2026",
+  "src-0062": "Kapoor and Narayanan, 2026",
+  "src-0063": "AI Index, 2025"
  }
 }
