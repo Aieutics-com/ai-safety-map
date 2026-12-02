@@ -1,5 +1,5 @@
 {
- "version": 8.4,
+ "version": 8.5,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -694,6 +694,7 @@
     "R2",
     "R5"
    ],
+   "scope": "Covers accident safety in civilian AI; weapons are not covered by this source.",
    "magnitude": "Chinese labs today sit about 3 to 9 months behind the frontier (AI Futures Project view) [src: [[2026-07-09-ai-2040-covert-ai-projects]], \"Will covert projects be able to stay 3–9 months behind\", in passing]. Defecting from a deal in secret would need about 1.5M H100e, around 7% of the expected end-2028 Chinese stock, judged very hard (AI Futures Project view) [src: [[2026-07-09-ai-2040-covert-ai-projects]], opening section]. A slowdown deal has about a 37% chance of decline within 5 years and 48% within 10 (AI Futures Project view) [src: [[2026-07-09-ai-2040-deal-decline]], Overview]",
    "horizon": "[UNSOURCED]",
    "severity": "Nations feel they must rapidly build and deploy AI (paraphrase) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], section 3 intro]",
@@ -2199,7 +2200,7 @@
    "facts": [
     "src-0005-F01"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-019: Section 3 names nations and corporations as joint drivers; it does not say the corporate race feeds the state race (interpretation)"
@@ -2282,7 +2283,14 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-018: src-0005 written for a wide audience; mechanisms rest on argument and analogy (assumed impact)"
+   "doubt": "dbt-018: src-0005 written for a wide audience; mechanisms rest on argument and analogy (assumed impact)",
+   "evidence_note": "a model of rival teams",
+   "model_result_facts": [
+    "src-0053-F01",
+    "src-0053-F05",
+    "src-0053-F14",
+    "src-0053-F15"
+   ]
   },
   {
    "source": "safety-corners-cut",
@@ -2297,7 +2305,7 @@
    "facts": [
     "src-0005-F02"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2433,7 +2441,15 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "evidence_note": "a model of rival teams",
+   "model_result_facts": [
+    "src-0053-F02",
+    "src-0053-F10",
+    "src-0054-F07",
+    "src-0054-F15",
+    "src-0054-F16"
+   ]
   },
   {
    "source": "frontier-labs",
@@ -2464,7 +2480,7 @@
     "src-0006-F02",
     "src-0010-F01"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "none"
@@ -2584,7 +2600,7 @@
    "facts": [
     "src-0005-F04"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2602,7 +2618,7 @@
    "facts": [
     "src-0005-F04"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2618,7 +2634,7 @@
    "facts": [
     "src-0005-F04"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2636,7 +2652,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2654,7 +2670,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2670,7 +2686,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2686,7 +2702,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2702,7 +2718,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2718,7 +2734,7 @@
    "facts": [
     "src-0005-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2810,7 +2826,7 @@
    "facts": [
     "src-0005-F01"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2826,7 +2842,7 @@
    "facts": [
     "src-0005-F08"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2844,7 +2860,7 @@
    "facts": [
     "src-0005-F07"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2862,7 +2878,7 @@
    "facts": [
     "src-0005-F07"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2878,7 +2894,7 @@
    "facts": [
     "src-0005-F07"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -2901,7 +2917,14 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-018: src-0005 written for a wide audience; mechanisms rest on argument and analogy (assumed impact)"
+   "doubt": "dbt-018: src-0005 written for a wide audience; mechanisms rest on argument and analogy (assumed impact)",
+   "evidence_note": "a model of rival teams",
+   "model_result_facts": [
+    "src-0053-F07",
+    "src-0053-F09",
+    "src-0054-F08",
+    "src-0054-F09"
+   ]
   },
   {
    "source": "ai-cyberdefence",
@@ -3025,7 +3048,7 @@
     "src-0006-F02",
     "src-0008-F01"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "none"
@@ -3090,7 +3113,7 @@
    "facts": [
     "src-0005-F05"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-022",
    "doubt": "dbt-020: The paper says enfeeblement follows from dependence even when the unemployed are provided for (interpretation)"
@@ -3125,7 +3148,7 @@
    "facts": [
     "src-0006-F04"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3143,7 +3166,7 @@
    "facts": [
     "src-0006-F10"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3161,7 +3184,7 @@
    "facts": [
     "src-0006-F06"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3180,7 +3203,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3196,7 +3219,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3214,7 +3237,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3230,7 +3253,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3246,7 +3269,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3265,7 +3288,7 @@
    "facts": [
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3282,7 +3305,7 @@
     "src-0006-F09",
     "src-0006-F11"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
@@ -3298,7 +3321,7 @@
    "facts": [
     "src-0006-F05"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3315,7 +3338,7 @@
     "src-0006-F05",
     "src-0006-F09"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "none"
@@ -3331,7 +3354,7 @@
    "facts": [
     "src-0006-F08"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3347,7 +3370,7 @@
    "facts": [
     "src-0006-F08"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3365,7 +3388,7 @@
    "facts": [
     "src-0006-F10"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3383,7 +3406,7 @@
    "facts": [
     "src-0006-F10"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -3728,7 +3751,8 @@
    "strength": "institutional-report",
    "doubt": "dbt-048: IASR states trust erosion as possible, not measured; the effect is the map's step (assumed impact)",
    "basis": "full-text",
-   "decision": "dec-015"
+   "decision": "dec-015",
+   "evidence_note": "our reading: the source shows persuasion gains at the cost of accuracy; the effect on trust is our step."
   },
   {
    "source": "trust-erosion",
@@ -3930,7 +3954,8 @@
    "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact); dbt-061: Claim is about training a superhuman AI researcher, not internal models as such (interpretation)"
+   "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact); dbt-061: Claim is about training a superhuman AI researcher, not internal models as such (interpretation)",
+   "evidence_note": "our reading: the source is about stealing the work of a superhuman AI researcher, not internal models as such."
   },
   {
    "source": "recipe-theft",
@@ -3979,7 +4004,8 @@
    "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-010",
-   "doubt": "dbt-005: The source says software progress leaks to covert projects. It does not say the recipes are stolen. (interpretation)"
+   "doubt": "dbt-005: The source says software progress leaks to covert projects. It does not say the recipes are stolen. (interpretation)",
+   "evidence_note": "our reading: the source says software progress leaks to covert projects; it does not say the recipes are stolen."
   },
   {
    "source": "international-coordination",
@@ -3995,7 +4021,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-067: What the authors' own plan would achieve if adopted; a design claim (dec-009: may be an assumption, not an arrow) (assumed impact)"
+   "doubt": "dbt-067: What the authors' own plan would achieve if adopted; a design claim (dec-009: may be an assumption, not an arrow) (assumed impact)",
+   "lever": "proposed"
   },
   {
    "source": "compute-destruction-clause",
@@ -4011,7 +4038,8 @@
    "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-068: Recommended mitigation; effect on coordination is argued (dec-009 may apply) (assumed impact)"
+   "doubt": "dbt-068: Recommended mitigation; effect on coordination is argued (dec-009 may apply) (assumed impact)",
+   "lever": "proposed"
   },
   {
    "source": "ai-for-epistemics",
@@ -4065,7 +4093,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-071: Intended effect of the proposal; racing on compute or talent not addressed (assumed impact)"
+   "doubt": "dbt-071: Intended effect of the proposal; racing on compute or talent not addressed (assumed impact)",
+   "lever": "proposed"
   },
   {
    "source": "alignment-research",
@@ -4242,7 +4271,13 @@
      }
     ],
     "would_settle": "Comparison of release practices under registration regimes and without them (our reading)."
-   }
+   },
+   "model_result_facts": [
+    "src-0054-F04",
+    "src-0054-F05",
+    "src-0054-F12",
+    "src-0054-F17"
+   ]
   },
   {
    "source": "international-coordination",
@@ -4274,7 +4309,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)"
+   "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)",
+   "evidence_note": "our reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours."
   },
   {
    "source": "industry-safety-commitments",
@@ -4441,7 +4477,8 @@
      }
     ],
     "would_settle": "Repeated evaluations of full-chain attacks on successive model generations (our reading)."
-   }
+   },
+   "evidence_note": "our reading: the source reports cyber evaluations of models; declining safety scores is our wording, and no model crossed the cyber yellow line."
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4680,7 +4717,7 @@
    "facts": [
     "src-0006-F07"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
@@ -4696,7 +4733,7 @@
    "facts": [
     "src-0005-F12"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
@@ -4748,7 +4785,6 @@
       "src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], point 4, note 6 and point 11; [[2025-04-03-ai-2027]]; [[2026-07-09-ai-2040-takeoff-forecast]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2020-04-14-grace-discontinuous-progress-history-update]]; [[2020-10-13-sempere-prior-technological-discontinuities]]; [[2025-04-14-karvonen-frontier-ai-fail-basic-physical-tasks]] (F07)",
       "facts": [
        "src-0034-F07",
-       "src-0034-F13",
        "src-0033-F01",
        "src-0002-F02",
        "src-0002-F04",
@@ -4811,7 +4847,10 @@
      "Capability on tests moves fast: SWE-bench from 4.4% to 71.7% in a year; a 142-fold cut in model size for the same MMLU score (src-0063-F01, F06; added dec-026)"
     ],
     "agreed_src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], points 1 to 5"
-   }
+   },
+   "assumptions": [
+    "src-0034-F13: rapid capability gains made in secret would be dangerous, because secrecy blocks oversight and coordination; a judgement both teams share, recorded as an assumption, not an arrow or evidence (dec-040)"
+   ]
   },
   {
    "source": "real-world-adoption",
@@ -4907,6 +4946,33 @@
   "systems": "Economy, culture, states",
   "climcoh": "Climate and social cohesion"
  },
+ "methods": [
+  {
+   "key": "method:numbers-on-risk",
+   "title": "Should anyone put numbers on AI risk?",
+   "status": "open",
+   "positions": [
+    {
+     "position": "AI risk probabilities have no meaningful basis: there is no reference class and no precise model, so estimates are subjective and vary by orders of magnitude. Policy should not rest on expected-value sums built from them.",
+     "src": "[[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part IV, \"The Challenge of Policy Making Under Uncertainty\"",
+     "facts": [
+      "src-0001-F19"
+     ],
+     "assumes": "Without a reference class, a number adds false precision rather than information (our reading)."
+    },
+    {
+     "position": "Forecasts can be stated as dates and medians, anchored to measured trends and revised as the trends move; the scenario aims at predictive accuracy.",
+     "src": "[[2025-04-03-ai-2027]], \"What is this?\" and the timelines note",
+     "facts": [
+      "src-0033-F03",
+      "src-0033-F12"
+     ],
+     "assumes": "Trend extrapolation plus explicit revision gives estimates useful enough to plan around (our reading)."
+    }
+   ],
+   "would_settle": "A track record: whether published AI forecasts, scored against what happened, beat simple baselines (our reading)."
+  }
+ ],
  "sids": {
   "src-0001": "Narayanan and Kapoor, 2025",
   "src-0002": "Halstead, 2026",

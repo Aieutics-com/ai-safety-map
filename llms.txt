@@ -38,6 +38,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 8.2 (2 December 2026): Network view simplified. A loop drop-down replaces the loop buttons; filters, path finder, focus setting and brakes sit in a closed "More tools" panel; doubt and dispute marks show only once a loop, path or card is selected.
 - Version 8.3 (2 December 2026): Approach tab opens on version 8; version 7 notes moved into a closed "Earlier versions" panel.
 - Version 8.4 (2 December 2026): tour button first; Approach tab lists the version 8 sources (speed of change, work and testing) and counts every source type; Ripple Canvas example updated for loop R4.
+- Version 8.5 (2 December 2026): the State race card notes its scope (accident safety in civilian AI; weapons not covered by its source); a disagreement about method (whether to put numbers on AI risk) is recorded on the Approach tab; three plans that sources propose show as proposed levers, with a new style for a lever that strengthens a brake; links resting partly on game-theory models carry a "Model result" label.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 
