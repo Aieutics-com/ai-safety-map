@@ -36,6 +36,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 8 (2 December 2026): 120 of 128 links record the facts they rest on, quoted and matched to the source text; these sit in map-v3.json and are not yet shown on the page. 24 links are disputed. Three links were removed after a check of their sources, one was re-pointed and one added (wider use of AI feeding concentration of power, Lazar, 2025). Seven sources widen the speed debate (Grace, 2020; Sempere, 2020; Crawford, 2024; Karvonen, 2025; silentbob, 2026; Kapoor and Narayanan, 2026; AI Index, 2025).
 - Version 8.1 (2 December 2026): every source in dispute entries and link notes shows as a numbered reference; eight references added (49 in all); internal working codes removed from the page.
 - Version 8.2 (2 December 2026): Network view simplified. A loop drop-down replaces the loop buttons; filters, path finder, focus setting and brakes sit in a closed "More tools" panel; doubt and dispute marks show only once a loop, path or card is selected.
+- Version 8.3 (2 December 2026): Approach tab opens on version 8; version 7 notes moved into a closed "Earlier versions" panel.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository subdomain labels are unverified.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 
