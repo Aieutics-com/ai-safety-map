@@ -1,5 +1,5 @@
 {
- "version": 8.7,
+ "version": 8.8,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -2535,7 +2535,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-033: Text describes governments joining a race labs started, not the state race driving labs (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source shows governments view AGI as strategic advantage; does not say this pushes labs to race faster."
   },
   {
    "source": "lab-race",
@@ -2554,7 +2555,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-019: Section 3 names nations and corporations as joint drivers; it does not say the corporate race feeds the state race (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source says the race is driven by nations and corporations, but never that corporate racing pushes state racing; direction between the two actors missing."
   },
   {
    "source": "lab-race",
@@ -2573,7 +2575,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-698: one fact shows labs racing, one fact shows spending; no fact says the race drives the spending (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: one fact shows labs racing, one fact shows spending; no fact says the race drives the spending."
   },
   {
    "source": "investment-and-compute",
@@ -2615,7 +2618,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-684: Shows race pressure driving a lab toward recursive self-improvement (reverse direction); progress feeding back into the race is not stated (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source shows race pressure driving a lab toward recursive self-improvement (reverse direction); progress feeding back into the race is not stated."
   },
   {
    "source": "lab-race",
@@ -2666,7 +2670,8 @@
    "model_result_facts": [
     "src-0053-F01",
     "src-0053-F05"
-   ]
+   ],
+   "reader": "Our reading: under competition teams skimp on safety to finish first; no source measures that skipped safety work speeds capability itself."
   },
   {
    "source": "safety-corners-cut",
@@ -2675,7 +2680,7 @@
    "loops": [
     "B1"
    ],
-   "src": "Interpretive: incidents followed by regulators redoubling efforts (Concordia AI, 2026) and early warning shots prompting slowdown (MTAIR, 2022) point this way; no source states the whole loop. Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]] (interpretive: Concordia AI 2026 reports incidents followed by regulators redoubling efforts, and early warning shots prompting slowdown, point this way; no source states the whole loop). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "policy-capture",
    "facts": [
@@ -2686,7 +2691,8 @@
    "basis": "full-text",
    "decision": "dec-087",
    "doubt": "dbt-670: Facts show incidents followed by regulation and warning shots prompting slowdown; none says cut corners produce rules (interpretation)",
-   "confidence": "strong"
+   "confidence": "strong",
+   "reader": "Our reading: incidents were followed by regulators redoubling efforts, and warning shots may prompt slowdown; none says cut corners produce rules."
   },
   {
    "source": "capability-progress",
@@ -2725,7 +2731,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: economic weight turns into political influence, and AI firms are incentivised to resist regulation; nothing ties lobbying growth to wider adoption."
   },
   {
    "source": "lab-lobbying",
@@ -2867,7 +2874,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: a quote from the US President shows the US stance only; no statement that US government action intensifies the state race."
   },
   {
    "source": "chinese-government",
@@ -2904,7 +2912,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-674: shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress."
   },
   {
    "source": "automated-ai-rd",
@@ -2966,7 +2975,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-692: Facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation."
   },
   {
    "source": "automated-ai-rd",
@@ -3021,7 +3031,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-685: Selection favours competitive AIs, but no statement that this accelerates capability progress (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: selection favours competitive AIs, but no statement that this accelerates capability progress."
   },
   {
    "source": "evolutionary-selection",
@@ -3055,7 +3066,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-699: Competitive selection favours looser-constrained AIs; no statement that constraint-skirting leads developers to cut safety corners (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: competitive selection favours looser-constrained AIs; no statement that constraint-skirting leads developers to cut safety corners."
   },
   {
    "source": "constraint-skirting-ais",
@@ -3072,7 +3084,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-675: looser-constraint AIs outcompete and those bypassing safety undetected spread, but deception is implied, not stated (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: looser-constraint AIs outcompete and those bypassing safety undetected spread, but deception is implied, not stated."
   },
   {
    "source": "deceptive-ais",
@@ -3089,7 +3102,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-686: AIs evading safety measures undetected may spread; no explicit link from deception to a wider oversight gap (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: AIs evading safety measures undetected may spread; no explicit link from deception to a wider oversight gap."
   },
   {
    "source": "energy-supply",
@@ -3149,7 +3163,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: data scarcity may constrain scaling (hedged); does not state the effect on investment and compute spending."
   },
   {
    "source": "latency-wall",
@@ -3168,7 +3183,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: latency wall constrains scaling; the step to constraining investment and compute spending is not stated."
   },
   {
    "source": "state-race",
@@ -3187,7 +3203,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-693: Race drives rapid deployment generally; the fact does not mention weapons or link the state race to autonomous weapons (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: race drives rapid deployment generally; the fact does not mention weapons or link the state race to autonomous weapons."
   },
   {
    "source": "state-race",
@@ -3204,7 +3221,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-700: Covers AI and cyberattacks (offence vs defence unclear); no fact ties the state race to cyberwarfare (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source covers AI and cyberattacks (offence vs defence unclear); no fact ties the state race to cyberwarfare."
   },
   {
    "source": "autonomous-weapons",
@@ -3223,7 +3241,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-676: AI speeds war and militaries cede decisions to AIs (flash war), but autonomous weapons are not named as the driver (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: AI speeds war and militaries cede decisions to AIs (flash war), but autonomous weapons are not named as the driver."
   },
   {
    "source": "automated-warfare",
@@ -3242,7 +3261,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-687: Warfare pushes militaries to cede decisions to AI and risks flash war; no statement that it intensifies the inter-state race (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: warfare pushes militaries to cede decisions to AI and risks flash war; no statement that it intensifies the inter-state race."
   },
   {
    "source": "automated-warfare",
@@ -3314,7 +3334,8 @@
    "basis": "full-text",
    "decision": "dec-087",
    "doubt": "dbt-671: One source says AI for defenders often favours defence; others leave attack against defence open (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: one source says AI for defenders often favours defence; others leave attack against defence open."
   },
   {
    "source": "real-world-adoption",
@@ -3361,7 +3382,8 @@
     ],
     "would_settle": "Measured productivity statistics over the next years against the two estimates (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "verb": "drives growth in the"
   },
   {
    "source": "economy",
@@ -3495,7 +3517,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-688: Describes route to absolute disempowerment via AI outcompeting humans; relative disempowerment not named as the driver (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source describes route to absolute disempowerment via AI outcompeting humans; relative disempowerment not named as the driver."
   },
   {
    "source": "mass-unemployment",
@@ -3717,7 +3740,9 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-677: one fact shows incentives to adopt AI companions, not their effect on culture; one fact has no AI adoption arrow (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "verb": "reshapes",
+   "reader": "Our reading: one fact shows incentives to adopt AI companions, not their effect on culture; one fact has no AI adoption arrow."
   },
   {
    "source": "state-race",
@@ -3751,7 +3776,9 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-694: Describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "verb": "adds to the power of",
+   "reader": "Our reading: the cited source describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power."
   },
   {
    "source": "states",
@@ -3789,7 +3816,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-678: Regulating AI-driven culture gives states power over citizens; that this backfires on culture itself is the map's step (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: regulating AI-driven culture gives states power over citizens; that this backfires on culture itself is the map's step."
   },
   {
    "source": "investment-and-compute",
@@ -3806,7 +3834,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-689: Capex surge shown and demand growth shown separately; no statement that investment drives electricity demand (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: capex surge shown and demand growth shown separately; no statement that investment drives electricity demand."
   },
   {
    "source": "real-world-adoption",
@@ -3823,7 +3852,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-695: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated."
   },
   {
    "source": "efficiency-rebound",
@@ -3858,7 +3888,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-679: local impacts larger and competition for electricity could delay grid connections (hedged); grid strain itself not stated as the outcome (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: local impacts larger and competition for electricity could delay grid connections (hedged); grid strain itself not stated as the outcome."
   },
   {
    "source": "grid-strain",
@@ -3877,7 +3908,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-040: Bottlenecks brake build-out; whether they cut investment or only delay projects is open (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: energy and grid bottlenecks tightened; does not say they limit investment or compute build-out."
   },
   {
    "source": "datacentre-electricity",
@@ -3930,7 +3962,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-680: shows carbon and water trade-off in timing of solar use; does not state how supply mix as a whole shifts water use (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source shows carbon and water trade-off in timing of solar use; does not state how supply mix as a whole shifts water use."
   },
   {
    "source": "power-supply-mix",
@@ -3948,7 +3981,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-039: Text read shows demand going to renewables contracts and onsite gas; the emissions step is the map's (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly."
   },
   {
    "source": "ai-for-climate",
@@ -4001,7 +4035,8 @@
     ],
     "would_settle": "Measured emission cuts from deployed AI applications, net of rebound (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "verb": "eases pressure on the"
   },
   {
    "source": "capability-progress",
@@ -4151,7 +4186,8 @@
    "basis": "full-text",
    "decision": "dec-015",
    "evidence_note": "our reading: the source shows persuasion gains at the cost of accuracy; the effect on trust is our step.",
-   "confidence": "strong"
+   "confidence": "strong",
+   "reader": "Our reading: manipulative content could erode trust, and detected campaigns make people suspicious; the step from accuracy loss is missing, and AI manipulation is not yet shown to be widespread."
   },
   {
    "source": "trust-erosion",
@@ -4168,7 +4204,8 @@
    "basis": "full-text",
    "decision": "dec-087",
    "doubt": "dbt-672: Distrust may deepen division; hedged, no measured effect (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: distrust of authentic sources may deepen division; hedged, no measured effect."
   },
   {
    "source": "ai-cultural-adoption",
@@ -4303,7 +4340,8 @@
     ],
     "would_settle": "Measured reach of influence operations with and without provenance tools (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "reader": "Our reading: detection tools help users spot AI content but no fact says they reduce influence operations; evidence is mixed."
   },
   {
    "source": "compute-pacing",
@@ -4322,7 +4360,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-681: pacing via compute reallocation delays the explosion, but effect on investment and compute is not stated (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: pacing via compute reallocation delays the explosion, but effect on investment and compute is not stated."
   },
   {
    "source": "vcad",
@@ -4391,7 +4430,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-682: says China will probably steal recipe and weights; does not state the effect on the state race (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source says China will probably steal recipe and weights; does not state the effect on the state race."
   },
   {
    "source": "software-overhang",
@@ -4426,7 +4466,8 @@
    "decision": "dec-010",
    "doubt": "dbt-005: The source says software progress leaks to covert projects. It does not say the recipes are stolen. (interpretation)",
    "evidence_note": "our reading: the source says software progress leaks to covert projects; it does not say the recipes are stolen.",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source shows software progress leaking to covert projects; does not state that software overhang increases theft or distillation."
   },
   {
    "source": "international-coordination",
@@ -4444,7 +4485,8 @@
    "decision": "dec-019",
    "doubt": "dbt-701: Plan A prevents WW3 by ending race winner-take-all effects; \"flash war\" not named and coordination-to-flash-war step missing (interpretation)",
    "lever": "proposed",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the source's Plan A prevents a third world war by ending race winner-take-all effects; \"flash war\" not named and coordination-to-flash-war step missing."
   },
   {
    "source": "compute-destruction-clause",
@@ -4462,7 +4504,8 @@
    "decision": "dec-019",
    "doubt": "dbt-683: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination (interpretation)",
    "lever": "proposed",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination."
   },
   {
    "source": "ai-for-epistemics",
@@ -4498,7 +4541,8 @@
     ],
     "would_settle": "Evidence on whether AI reasoning tools raise or lower polarisation and trust in use (our reading)."
    },
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source describes self-reinforcing loops either way; does not say AI for epistemics reduces trust erosion (a fact against says the effect could go either way)."
   },
   {
    "source": "total-research-transparency",
@@ -4556,7 +4600,8 @@
     ],
     "would_settle": "A causal study of alignment techniques on oversight failures (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "reader": "Our reading: aligning ahead of time prevents misalignment, read from an inference diagram; no source measures the gap."
   },
   {
    "source": "capability-progress",
@@ -4613,7 +4658,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-690: Electorate economic irrelevance erodes governments' incentive to represent people; state AI adoption is not named as the cause (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: electorate economic irrelevance erodes governments' incentive to represent people; state AI adoption is not named as the cause."
   },
   {
    "source": "power-concentration",
@@ -4633,7 +4679,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-046: Source says power holders entrench with AI; the return to compute spending is the map's step (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: those in power use their AI advantage to entrench themselves; the return to compute comes only from a forecast scenario."
   },
   {
    "source": "chinese-government",
@@ -4702,7 +4749,8 @@
     "src-0054-F12",
     "src-0054-F17"
    ],
-   "confidence": "contested"
+   "confidence": "contested",
+   "reader": "Our reading: mandatory pre-deployment testing exists, but no fact shows it reduces corner-cutting; standards are weak and one fact against points to risk compensation."
   },
   {
    "source": "international-coordination",
@@ -4739,7 +4787,8 @@
    "decision": "dec-018",
    "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)",
    "evidence_note": "our reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours.",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: argument and opinion that limiting access concentrates the market and risks lock-in; no measured effect."
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4773,7 +4822,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-696: Describes autonomous replication risk in a test; does not state it widens the oversight gap (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source describes autonomous replication risk in a test; does not state it widens the oversight gap."
   },
   {
    "source": "red-and-yellow-lines",
@@ -4790,7 +4840,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-702: Zones define deployment protocols; no statement that this reduces safety corner-cutting (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: zones define deployment protocols; no statement that this reduces safety corner-cutting."
   },
   {
    "source": "deceptive-ais",
@@ -4847,7 +4898,8 @@
     ],
     "would_settle": "A repeat of the red-team study with current frontier models (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "reader": "Our reading: the cited source cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift, and several facts point the other way."
   },
   {
    "source": "capability-progress",
@@ -4959,7 +5011,8 @@
     ],
     "would_settle": "Escalation rates of AI-advised versus human-only crisis decisions in matched war-game simulations (our reading)."
    },
-   "confidence": "contested"
+   "confidence": "contested",
+   "reader": "Our reading: Language models escalate in war games; flash war outcome and interaction-failure mechanism not stated."
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4976,7 +5029,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "doubt": "dbt-697: Shows information degrading through AI rewrite chains; trust erosion itself not shown (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: the cited source shows information degrading through AI rewrite chains; trust erosion itself not shown."
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4994,7 +5048,8 @@
    "decision": "dec-010",
    "evidence_note": "market power over customers counts as power concentration (dec-008)",
    "doubt": "dbt-673: The one fact covers market power (algorithmic pricing); political power is the map's step (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: algorithmic pricing raised margins in duopoly markets; covers market power only, not political power."
   },
   {
    "source": "data",
@@ -5012,7 +5067,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)",
-   "confidence": "strong"
+   "confidence": "strong",
+   "reader": "A systemic-risk taxonomy lists incomplete or biased training data as a risk; no study of the link was found."
   },
   {
    "source": "state-ai-adoption",
@@ -5063,7 +5119,9 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-703: Taxonomy lists financial instability as an economic risk dimension; no study of financial instability worsening the economy (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "verb": "endangers the",
+   "reader": "Our reading: the taxonomy lists financial instability as an economic risk; no study of the link was found."
   },
   {
    "source": "capability-progress",
@@ -5165,7 +5223,8 @@
    "assumptions": [
     "src-0034-F13: rapid capability gains made in secret would be dangerous, because secrecy blocks oversight and coordination; a judgement both teams share, recorded as an assumption, not an arrow or evidence (dec-040)"
    ],
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: past a threshold, models help build the tools that make them useful; disputed: adoption may take decades whatever the progress."
   },
   {
    "source": "real-world-adoption",
@@ -5281,7 +5340,8 @@
    "basis": "full-text",
    "decision": "dec-079",
    "doubt": "dbt-633: The text gives two shares of world population for Africa (15% and 18%) and relays the data-centre figure second-hand (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: the cited source shows unequal distribution of data centres and supercomputers; no statement that investment and compute drive the divide."
   },
   {
    "source": "ai-divide",
@@ -5298,7 +5358,8 @@
    "basis": "full-text",
    "decision": "dec-079",
    "doubt": "dbt-641: The source speaks of a widening inequality gap between economies; reading it as concentration of power is ours (interpretation)",
-   "confidence": "weak"
+   "confidence": "weak",
+   "reader": "Our reading: widening global inequality (hedged) is not stated as power concentration."
   },
   {
    "source": "ai-divide",
@@ -5333,7 +5394,8 @@
    "basis": "full-text",
    "decision": "dec-081",
    "doubt": "dbt-642: The source names monetising personal data as an industry priority, not measured harm (interpretation)",
-   "confidence": "strong"
+   "confidence": "strong",
+   "reader": "Our reading: industry priority on monetising personal data and training on personal data without consent; neither says adoption increases exploitation."
   },
   {
    "source": "ai-divide",
@@ -5368,7 +5430,8 @@
    "basis": "full-text",
    "decision": "dec-081",
    "doubt": "dbt-644: Covers workplace monitoring shifting power to employers; one research source plus one opinion piece (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: surveillance shifts bargaining power to managers, but data exploitation to concentration of power is not stated."
   },
   {
    "source": "data",
@@ -5404,7 +5467,8 @@
    "basis": "full-text",
    "decision": "dec-081",
    "doubt": "dbt-663: Market dilution for creators is argued, not measured; creative livelihoods are a narrow part of mass unemployment (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: market dilution reduces sales of human creators; no link to employment loss at scale or to uncompensated use specifically."
   },
   {
    "source": "uncompensated-creative-work",
@@ -5422,7 +5486,8 @@
    "basis": "full-text",
    "decision": "dec-081",
    "doubt": "dbt-664: Value capture by large AI firms is argued from licensing costs and value sharing, not measured (interpretation)",
-   "confidence": "strong"
+   "confidence": "strong",
+   "reader": "Our reading: licensing favours deep-pocketed firms, but no fact reaches extreme power concentration."
   },
   {
    "source": "capability-progress",
@@ -5440,7 +5505,8 @@
    "basis": "full-text",
    "decision": "dec-082",
    "doubt": "dbt-667: The report shows fakes are hard to spot, not that better models raise the volume of harm (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: deepfakes are AI-generated and people barely detect them; no fact says better models produce more deepfakes."
   },
   {
    "source": "deepfakes",
@@ -5457,7 +5523,8 @@
    "basis": "full-text",
    "decision": "dec-082",
    "doubt": "dbt-668: The sharing study is one experiment; the report records that distribution, not content, may be the bottleneck (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: fabricated content can go viral, but no statement that deepfakes boost influence operations; one fact says distribution, not content, is the bottleneck."
   },
   {
    "source": "deepfakes",
@@ -5475,20 +5542,21 @@
    "basis": "full-text",
    "decision": "dec-082",
    "doubt": "dbt-669: The 96% figure comes from a single 2019 study the report cites (interpretation)",
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Our reading: deepfake abuse falls on women and girls; does not frame this as bias and exclusion at scale in model outputs."
   }
  ],
  "loops": {
   "R1": "Lab race, investment, capability (reinforcing)",
   "R2": "Lab and state race (reinforcing)",
   "R3": "Capability, economy, investment (reinforcing)",
-  "R4": "Capability, lobbying, weaker regulation, corners cut, faster capability (reinforcing; two links [UNSOURCED] or interpretive)",
+  "R4": "Capability, lobbying, weaker regulation, corners cut, faster capability (reinforcing; two links are my reading)",
   "R5": "State race, autonomous weapons, automated warfare (reinforcing)",
   "R6": "Lab race, evolutionary selection, capability (reinforcing)",
   "R7": "Automated AI research and development and capability (reinforcing)",
   "R8": "Economy, culture, states, economy: cross-system misalignment (reinforcing)",
   "R9": "Unemployment weakens tax-representation, states, economy, investment, capability (reinforcing; closure interpretive)",
-  "B1": "Corners cut prompt regulation, which dampens corners cut (balancing; return link [UNSOURCED])",
+  "B1": "Corners cut prompt regulation, which dampens corners cut (balancing; return link is my reading)",
   "B5": "States control culture, which backfires on states through culture (shifted burden)",
   "K2": "Brake, not a loop: power caps compute (weak)",
   "K3": "Brake, not a loop: coordination dampens the state race",
