@@ -1,5 +1,5 @@
 {
- "version": 8.6,
+ "version": 8.7,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -538,19 +538,6 @@
    "observed_period": "",
    "geo": "",
    "kind": ""
-  },
-  "2023-05-24-shevlane-model-evaluation-extreme-risks": {
-   "short": "Shevlane et al., 2023",
-   "full": "Shevlane, T. et al. (2023). Model evaluation for extreme risks. arXiv:2305.15324.",
-   "url": "https://arxiv.org/abs/2305.15324",
-   "genre": "research-preprint",
-   "coverage": "full-copy",
-   "year": "2023",
-   "published": "2023-05-24",
-   "published_basis": "document date",
-   "observed_period": "",
-   "geo": "mixed",
-   "kind": "team"
   },
   "2023-03-17-eloundou-gpts-are-gpts": {
    "short": "Eloundou et al., 2023",
@@ -2538,7 +2525,7 @@
    "loops": [
     "R2"
    ],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\"",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\" (interpretive: Shows governments view AGI as strategic advantage; does not say this pushes labs to race faster). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "lab-race",
    "facts": [
@@ -2557,7 +2544,7 @@
    "loops": [
     "R2"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], section 3 intro",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], section 3 intro (interpretive: Says the race is driven by nations and corporations, but never that corporate racing pushes state racing; direction between the two actors missing). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "lab-race",
    "to_card": "state-race",
    "facts": [
@@ -2576,17 +2563,16 @@
    "loops": [
     "R1"
    ],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], spending section",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], spending section (interpretive: one fact shows labs racing, one fact shows spending; no fact says the race drives the spending). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "lab-race",
    "to_card": "engine",
    "facts": [
-    "src-0008-F01",
     "src-0008-F03"
    ],
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none",
+   "doubt": "dbt-698: one fact shows labs racing, one fact shows spending; no fact says the race drives the spending (interpretation)",
    "confidence": "weak"
   },
   {
@@ -2603,7 +2589,6 @@
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
-    "src-0008-F02",
     "src-0052-F11"
    ],
    "strength": "research",
@@ -2620,7 +2605,7 @@
     "R1",
     "R6"
    ],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], RSI quote",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], RSI quote (interpretive: Shows race pressure driving a lab toward recursive self-improvement (reverse direction); progress feeding back into the race is not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "lab-race",
    "facts": [
@@ -2629,7 +2614,7 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none",
+   "doubt": "dbt-684: Shows race pressure driving a lab toward recursive self-improvement (reverse direction); progress feeding back into the race is not stated (interpretation)",
    "confidence": "weak"
   },
   {
@@ -2644,8 +2629,7 @@
     "src-0005-F02",
     "src-0053-F01",
     "src-0053-F05",
-    "src-0053-F14",
-    "src-0053-F15"
+    "src-0053-F14"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -2655,8 +2639,7 @@
    "model_result_facts": [
     "src-0053-F01",
     "src-0053-F05",
-    "src-0053-F14",
-    "src-0053-F15"
+    "src-0053-F14"
    ],
    "confidence": "strong"
   },
@@ -2667,17 +2650,23 @@
    "loops": [
     "R4"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1 (interpretive: skipping safety work speeds release)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1 (interpretive: skipping safety work speeds release) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "engine",
    "facts": [
-    "src-0005-F02"
+    "src-0005-F02",
+    "src-0053-F01",
+    "src-0053-F05"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "moderate"
+   "confidence": "strong",
+   "model_result_facts": [
+    "src-0053-F01",
+    "src-0053-F05"
+   ]
   },
   {
    "source": "safety-corners-cut",
@@ -2686,29 +2675,35 @@
    "loops": [
     "B1"
    ],
-   "src": "[UNSOURCED]: harms prompting regulation is not stated in the sources read (interpretive, dec-024: our reading: rules have usually followed visible harm in other industries; slow and uncertain)",
+   "src": "Interpretive: incidents followed by regulators redoubling efforts (Concordia AI, 2026) and early warning shots prompting slowdown (MTAIR, 2022) point this way; no source states the whole loop. Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
-   "to_card": "policy-capture"
+   "to_card": "policy-capture",
+   "facts": [
+    "src-0103-F08",
+    "src-0028-F12"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-087",
+   "doubt": "dbt-670: Facts show incidents followed by regulation and warning shots prompting slowdown; none says cut corners produce rules (interpretation)",
+   "confidence": "strong"
   },
   {
    "source": "capability-progress",
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[UNSOURCED]",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]]; [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (capability outpaces oversight and review; facts linked 3 Dec, dec-019)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
-    "src-0047-F02",
     "src-0047-F03",
-    "src-0047-F09",
-    "src-0056-F02",
-    "src-0056-F06",
-    "src-0056-F07"
+    "src-0023-F14",
+    "src-0021-F13"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-018",
+   "decision": "dec-019",
    "doubt": "dbt-126: Most authors work at frontier labs; the case for evaluations as the central governance tool comes from the actors who would run them (interpretation)",
    "confidence": "strong"
   },
@@ -2719,12 +2714,13 @@
    "loops": [
     "R4"
    ],
-   "src": "[UNSOURCED], inferred from [[2025-01-29-gradual-disempowerment]], 5.3",
+   "src": "[[2025-01-29-gradual-disempowerment]], 5.3 and Figure 2 (economic weight turns into political influence; that wider adoption drives lobbying is interpretive). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "policy-capture",
    "doubt": "dbt-012: This link was already unsourced and inferred. It could equally start from model progress. (assumed impact)",
    "facts": [
-    "src-0055-F03"
+    "src-0006-F09",
+    "src-0006-F11"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -2805,10 +2801,7 @@
    "to_card": "state-race",
    "facts": [
     "src-0005-F11",
-    "src-0053-F02",
     "src-0053-F10",
-    "src-0054-F07",
-    "src-0054-F15",
     "src-0054-F16",
     "src-0091-F11"
    ],
@@ -2818,10 +2811,7 @@
    "doubt": "none",
    "evidence_note": "a model of rival teams",
    "model_result_facts": [
-    "src-0053-F02",
     "src-0053-F10",
-    "src-0054-F07",
-    "src-0054-F15",
     "src-0054-F16"
    ],
    "confidence": "strong"
@@ -2867,7 +2857,7 @@
    "target": "state-race",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\"",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\" (interpretive: Trump quote shows US stance only; no statement that US government action intensifies the state race). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
@@ -2900,67 +2890,11 @@
    "confidence": "moderate"
   },
   {
-   "source": "uk-aisi",
-   "target": "oversight-gap",
-   "type": "dampens",
-   "loops": [],
-   "src": "[UNSOURCED]",
-   "from_card": "oversight",
-   "to_card": "oversight",
-   "facts": [
-    "src-0047-F07",
-    "src-0047-F08",
-    "src-0047-F14"
-   ],
-   "against": [
-    "src-0047-F10",
-    "src-0047-F13"
-   ],
-   "strength": "research",
-   "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "dbt-126: Most src-0047 authors work at frontier labs, the actors who would run the evaluations (interpretation)",
-   "disagreement": {
-    "status": "open",
-    "positions": [
-     {
-      "position": "External evaluation and audit can close the oversight gap: concerning results should delay or pause training.",
-      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
-      "assumes": "A safety institute acts as the external auditor the paper describes; the paper predates UK AISI (our reading)."
-     },
-     {
-      "position": "Evaluation is not a panacea, and too much faith in it can lead to risky models deployed under false security.",
-      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
-      "assumes": "Over-trust in evaluation offsets some of the gap it closes (our reading)."
-     }
-    ],
-    "would_settle": "Records of training runs delayed or releases changed after institute evaluations (our reading)."
-   },
-   "confidence": "contested"
-  },
-  {
-   "source": "lab-governance-structures",
-   "target": "frontier-labs",
-   "type": "constrains",
-   "loops": [],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"",
-   "from_card": "lab-race",
-   "to_card": "lab-race",
-   "facts": [
-    "src-0008-F04"
-   ],
-   "strength": "opinion",
-   "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "dbt-034: Structures are linked to funding research, not to steering the labs (assumed impact)",
-   "confidence": "weak"
-  },
-  {
    "source": "internal-frontier-models",
    "target": "capability-progress",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\" (interpretive: shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -2969,7 +2903,7 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none",
+   "doubt": "dbt-674: shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress (interpretation)",
    "confidence": "weak"
   },
   {
@@ -3021,17 +2955,18 @@
    "loops": [
     "R7"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 (interpretive: Facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
-    "src-0005-F04"
+    "src-0033-F11",
+    "src-0115-F09"
    ],
-   "strength": "research",
+   "strength": "normative",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "moderate"
+   "doubt": "dbt-692: Facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "automated-ai-rd",
@@ -3076,7 +3011,7 @@
    "loops": [
     "R6"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3 (interpretive: Selection favours competitive AIs, but no statement that this accelerates capability progress). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "engine",
    "facts": [
@@ -3085,7 +3020,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-685: Selection favours competitive AIs, but no statement that this accelerates capability progress (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3110,7 +3045,7 @@
    "target": "safety-corners-cut",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3 (interpretive: Competitive selection favours looser-constrained AIs; no statement that constraint-skirting leads developers to cut safety corners). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "safety-erosion",
    "facts": [
@@ -3119,7 +3054,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-699: Competitive selection favours looser-constrained AIs; no statement that constraint-skirting leads developers to cut safety corners (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3127,7 +3062,7 @@
    "target": "deceptive-ais",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3 (interpretive: looser-constraint AIs outcompete and those bypassing safety undetected spread, but deception is implied, not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "safety-erosion",
    "facts": [
@@ -3136,7 +3071,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-675: looser-constraint AIs outcompete and those bypassing safety undetected spread, but deception is implied, not stated (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3144,7 +3079,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3 (interpretive: AIs evading safety measures undetected may spread; no explicit link from deception to a wider oversight gap). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -3153,7 +3088,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-686: AIs evading safety measures undetected may spread; no explicit link from deception to a wider oversight gap (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3189,7 +3124,6 @@
    "facts": [
     "src-0012-F02",
     "src-0012-F04",
-    "src-0102-F17",
     "src-0102-F16"
    ],
    "strength": "research",
@@ -3205,7 +3139,7 @@
    "loops": [
     "K4"
    ],
-   "src": "[[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction",
+   "src": "[[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction (interpretive: data scarcity may constrain scaling (hedged); does not state the effect on investment and compute spending). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -3224,7 +3158,7 @@
    "loops": [
     "K4"
    ],
-   "src": "[[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction",
+   "src": "[[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction (interpretive: Latency wall constrains scaling; the step to constraining investment and compute spending is not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -3243,7 +3177,7 @@
    "loops": [
     "R5"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1 intro",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1 intro (interpretive: Race drives rapid deployment generally; the fact does not mention weapons or link the state race to autonomous weapons). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "military-ai",
    "facts": [
@@ -3252,7 +3186,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-693: Race drives rapid deployment generally; the fact does not mention weapons or link the state race to autonomous weapons (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3260,7 +3194,7 @@
    "target": "ai-cyberwarfare",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1 intro",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1 intro (interpretive: Covers AI and cyberattacks (offence vs defence unclear); no fact ties the state race to cyberwarfare). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "military-ai",
    "facts": [
@@ -3269,7 +3203,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-700: Covers AI and cyberattacks (offence vs defence unclear); no fact ties the state race to cyberwarfare (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3279,7 +3213,7 @@
    "loops": [
     "R5"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3 (interpretive: AI speeds war and militaries cede decisions to AIs (flash war), but autonomous weapons are not named as the driver). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "military-ai",
    "to_card": "military-ai",
    "facts": [
@@ -3288,7 +3222,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-676: AI speeds war and militaries cede decisions to AIs (flash war), but autonomous weapons are not named as the driver (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3298,7 +3232,7 @@
    "loops": [
     "R5"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3 (interpretive: Warfare pushes militaries to cede decisions to AI and risks flash war; no statement that it intensifies the inter-state race). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "military-ai",
    "to_card": "state-race",
    "facts": [
@@ -3307,7 +3241,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "doubt": "dbt-687: Warfare pushes militaries to cede decisions to AI and risks flash war; no statement that it intensifies the inter-state race (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3337,10 +3271,7 @@
    "to_card": "flash-war",
    "facts": [
     "src-0005-F09",
-    "src-0053-F07",
-    "src-0053-F09",
-    "src-0054-F08",
-    "src-0054-F09"
+    "src-0054-F08"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3348,10 +3279,7 @@
    "doubt": "dbt-018: src-0005 written for a wide audience; mechanisms rest on argument and analogy (assumed impact)",
    "evidence_note": "a model of rival teams",
    "model_result_facts": [
-    "src-0053-F07",
-    "src-0053-F09",
-    "src-0054-F08",
-    "src-0054-F09"
+    "src-0054-F08"
    ],
    "confidence": "strong"
   },
@@ -3360,7 +3288,7 @@
    "target": "ai-cyberwarfare",
    "type": "dampens",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-022: open question; src-0005-F08 asks whether attack or defence gains more without answering; revisit when the offence-defence and cyber-risk sources are enrolled)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-022: open question; src-0005-F08 asks whether attack or defence gains more without answering; revisit when the offence-defence and cyber-risk sources are enrolled) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "military-ai",
    "to_card": "military-ai",
    "disagreement": {
@@ -3378,43 +3306,15 @@
      }
     ],
     "would_settle": "Measured time to exploit against time to patch for AI-assisted attack versus AI-assisted defence (our reading)."
-   }
-  },
-  {
-   "source": "access-limits",
-   "target": "ai-cyberwarfare",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro (interpretive, dec-024: our reading, contested: fewer attackers with strong tools, but limits also take tools from defenders (src-0001-F16 points the other way))",
-   "from_card": "military-ai",
-   "to_card": "military-ai"
-  },
-  {
-   "source": "human-oversight-requirement",
-   "target": "automated-warfare",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-024: our reading: a human step slows decisions if obeyed; speed pressure may wear it down (src-0005-F07))",
-   "from_card": "oversight",
-   "to_card": "military-ai"
-  },
-  {
-   "source": "human-oversight-requirement",
-   "target": "oversight-gap",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-024: our reading: close to true by definition; the doubt is whether firms keep to it under competition (src-0001-F14, src-0006-F01))",
-   "from_card": "oversight",
-   "to_card": "oversight"
-  },
-  {
-   "source": "public-control-of-gpai",
-   "target": "lab-race",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-024: our reading, contested: one public owner removes the company race but may move it to states and concentrate power (src-0041-F05))",
-   "from_card": "lab-race",
-   "to_card": "lab-race"
+   },
+   "facts": [
+    "src-0001-F16"
+   ],
+   "strength": "opinion",
+   "basis": "full-text",
+   "decision": "dec-087",
+   "doubt": "dbt-671: One source says AI for defenders often favours defence; others leave attack against defence open (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "real-world-adoption",
@@ -3475,8 +3375,7 @@
    "from_card": "misalignment",
    "to_card": "engine",
    "facts": [
-    "src-0006-F02",
-    "src-0008-F01"
+    "src-0006-F02"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3523,17 +3422,17 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (F03); technical feasibility does not guarantee outcomes (F06); authors mostly OpenAI staff (interpretation); dbt-234: ILO and IMF exposure indices measure potential, not job loss; IMF and ILO authors say so themselves (interpretation)",
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (a fact); technical feasibility does not guarantee outcomes (a fact); authors mostly OpenAI staff (interpretation); dbt-234: ILO and IMF exposure indices measure potential, not job loss; IMF and ILO authors say so themselves (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "About 80% of US workers could have at least 10% of their tasks affected by LLMs, and 19% at least half; firms that do not adopt are out-competed; some groups face falling real wages. Almost 40% of global employment is exposed to AI (IMF); where AI completes tasks autonomously, labour demand and wages may fall; a horse-history essay argues no economic law prevents permanent mass unemployment if AGI arrives.",
+      "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment.",
       "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]",
       "assumes": "Exposure to LLMs translates into displacement (our reading)."
      },
      {
-      "position": "Exposure does not separate augmenting from displacing work; feasibility does not guarantee automation; diffusion is slow; at one firm the tool cut staff attrition, and the study does not speak to aggregate jobs. ILO global indices (2023, 2025) find augmentation, not automation, the likely main effect, stress that exposure is not impact, and find no alarming net job loss estimate.",
+      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss.",
       "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (our reading)."
      }
@@ -3570,7 +3469,6 @@
    "to_card": "disempowerment",
    "facts": [
     "src-0006-F03",
-    "src-0051-F10",
     "src-0051-F11",
     "src-0051-F12",
     "src-0068-F17",
@@ -3587,7 +3485,7 @@
    "target": "absolute-disempowerment",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-gradual-disempowerment]], 2.4.3",
+   "src": "[[2025-01-29-gradual-disempowerment]], 2.4.3 (interpretive: Describes route to absolute disempowerment via AI outcompeting humans; relative disempowerment not named as the driver). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "disempowerment",
    "to_card": "disempowerment",
    "facts": [
@@ -3596,7 +3494,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "doubt": "dbt-688: Describes route to absolute disempowerment via AI outcompeting humans; relative disempowerment not named as the driver (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3667,7 +3565,7 @@
     "R8",
     "R9"
    ],
-   "src": "[[2025-01-29-gradual-disempowerment]], Figure 2 (regulation); loop closure interpretive",
+   "src": "[[2025-01-29-gradual-disempowerment]], Figure 2 (states to economy by regulation and policy)",
    "from_card": "misalignment",
    "to_card": "misalignment",
    "facts": [
@@ -3809,17 +3707,16 @@
    "target": "culture",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-gradual-disempowerment]], 3.4",
+   "src": "[[2025-01-29-gradual-disempowerment]], 3.4 (interpretive: one fact shows incentives to adopt AI companions, not their effect on culture; one fact has no AI adoption arrow). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "cultural-reliance",
    "to_card": "misalignment",
    "facts": [
-    "src-0006-F05",
-    "src-0006-F09"
+    "src-0006-F05"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none",
+   "doubt": "dbt-677: one fact shows incentives to adopt AI companions, not their effect on culture; one fact has no AI adoption arrow (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3844,7 +3741,7 @@
    "target": "states",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-gradual-disempowerment]], 4.3",
+   "src": "[[2025-01-29-gradual-disempowerment]], 4.3 (interpretive: Describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-adoption",
    "to_card": "misalignment",
    "facts": [
@@ -3853,7 +3750,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "doubt": "dbt-694: Describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3882,7 +3779,7 @@
    "loops": [
     "B5"
    ],
-   "src": "[[2025-01-29-gradual-disempowerment]], 5.2",
+   "src": "[[2025-01-29-gradual-disempowerment]], 5.2 (interpretive: Regulating AI-driven culture gives states power over citizens; that this backfires on culture itself is the map's step). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-adoption",
    "to_card": "misalignment",
    "facts": [
@@ -3891,7 +3788,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "doubt": "dbt-678: Regulating AI-driven culture gives states power over citizens; that this backfires on culture itself is the map's step (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3899,17 +3796,16 @@
    "target": "datacentre-electricity",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], executive summary (capital expenditure surge)",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], executive summary (capital expenditure surge) (interpretive: Capex surge shown and demand growth shown separately; no statement that investment drives electricity demand). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "resource-draw",
    "facts": [
-    "src-0010-F01",
-    "src-0010-F04"
+    "src-0010-F01"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none",
+   "doubt": "dbt-689: Capex surge shown and demand growth shown separately; no statement that investment drives electricity demand (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3917,7 +3813,7 @@
    "target": "efficiency-rebound",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"Energy consumption per AI query has declined massively\" (new capabilities unlock energy-intensive uses)",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"Energy consumption per AI query has declined massively\" (new capabilities unlock energy-intensive uses) (interpretive: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "resource-draw",
    "facts": [
@@ -3926,7 +3822,7 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none",
+   "doubt": "dbt-695: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3938,7 +3834,6 @@
    "from_card": "resource-draw",
    "to_card": "resource-draw",
    "facts": [
-    "src-0010-F02",
     "src-0010-F03"
    ],
    "strength": "institutional-report",
@@ -3952,7 +3847,7 @@
    "target": "grid-strain",
    "type": "causes",
    "loops": [],
-   "src": "[[2025-04-10-iea-energy-and-ai-executive-summary]], \"local impacts are far more pronounced\"",
+   "src": "[[2025-04-10-iea-energy-and-ai-executive-summary]], \"local impacts are far more pronounced\" (interpretive: local impacts larger and competition for electricity could delay grid connections (hedged); grid strain itself not stated as the outcome). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "resource-draw",
    "to_card": "resource-draw",
    "facts": [
@@ -3962,7 +3857,7 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none",
+   "doubt": "dbt-679: local impacts larger and competition for electricity could delay grid connections (hedged); grid strain itself not stated as the outcome (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -3972,7 +3867,7 @@
    "loops": [
     "K5"
    ],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"a scramble for electricity, grid connections\"",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"a scramble for electricity, grid connections\" (interpretive: Energy and grid bottlenecks tightened; does not say they limit investment or compute build-out). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "resource-draw",
    "to_card": "engine",
    "facts": [
@@ -4025,7 +3920,7 @@
    "target": "water-use",
    "type": "influences",
    "loops": [],
-   "src": "[[2023-04-06-making-ai-less-thirsty-water-footprint]], 4.3 (carbon and water trade-off)",
+   "src": "[[2023-04-06-making-ai-less-thirsty-water-footprint]], 4.3 (carbon and water trade-off) (interpretive: shows carbon and water trade-off in timing of solar use; does not state how supply mix as a whole shifts water use). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "resource-draw",
    "to_card": "resource-draw",
    "facts": [
@@ -4034,7 +3929,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none",
+   "doubt": "dbt-680: shows carbon and water trade-off in timing of solar use; does not state how supply mix as a whole shifts water use (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -4042,10 +3937,11 @@
    "target": "climate",
    "type": "influences",
    "loops": [],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], PPA and gas sections (emissions depend on the mix)",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], PPA and gas sections (emissions depend on the mix) (interpretive: Facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "resource-draw",
    "to_card": "climate",
    "facts": [
+    "src-0014-F04",
     "src-0014-F05"
    ],
    "strength": "institutional-report",
@@ -4116,7 +4012,6 @@
    "from_card": "engine",
    "to_card": "persuasion",
    "facts": [
-    "src-0011-F02",
     "src-0011-F03",
     "src-0011-F04",
     "src-0015-F02"
@@ -4244,27 +4139,36 @@
    "target": "trust-erosion",
    "type": "amplifies",
    "loops": [],
-   "src": "[UNSOURCED]: interpretive, from [[2025-07-18-levers-of-political-persuasion-with-conversational-ai]], Discussion",
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]]; [[2023-01-10-generative-language-models-and-automated-influence-operations]] (manipulative content could erode trust; the step from persuasion-over-accuracy is interpretive; the same report finds little evidence AI manipulation is widespread yet). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "persuasion",
    "to_card": "cohesion",
    "facts": [
-    "src-0011-F01"
+    "src-0011-F01",
+    "src-0016-F06"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "doubt": "dbt-048: IASR states trust erosion as possible, not measured; the effect is the map's step (assumed impact)",
    "basis": "full-text",
    "decision": "dec-015",
    "evidence_note": "our reading: the source shows persuasion gains at the cost of accuracy; the effect on trust is our step.",
-   "confidence": "moderate"
+   "confidence": "strong"
   },
   {
    "source": "trust-erosion",
    "target": "social-cohesion",
    "type": "dampens",
    "loops": [],
-   "src": "[UNSOURCED]: interpretive, no source read links trust to cohesion directly (interpretive, dec-024: our reading: trust is usually treated as part of social cohesion; source to be found)",
+   "src": "[[2023-01-10-generative-language-models-and-automated-influence-operations]] (distrust of authentic sources may deepen division; hedged, so interpretive). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "cohesion",
-   "to_card": "cohesion"
+   "to_card": "cohesion",
+   "facts": [
+    "src-0016-F17"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-087",
+   "doubt": "dbt-672: Distrust may deepen division; hedged, no measured effect (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-cultural-adoption",
@@ -4275,7 +4179,6 @@
    "from_card": "cultural-reliance",
    "to_card": "cultural-reliance",
    "facts": [
-    "src-0011-F10",
     "src-0011-F11",
     "src-0011-F12",
     "src-0150-F29"
@@ -4314,7 +4217,6 @@
    "from_card": "cultural-reliance",
    "to_card": "cohesion",
    "facts": [
-    "src-0011-F14",
     "src-0011-F15",
     "src-0146-F06",
     "src-0146-F15",
@@ -4371,7 +4273,7 @@
    "target": "influence-operations",
    "type": "dampens",
    "loops": [],
-   "src": "[[2023-01-10-generative-language-models-and-automated-influence-operations]], section 5; [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.1",
+   "src": "[[2023-01-10-generative-language-models-and-automated-influence-operations]], section 5; [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.1 (interpretive: Detection tools help users spot AI content but fact does not say they reduce influence operations; evidence mixed (AGAINST a fact, a fact)). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "persuasion",
    "to_card": "persuasion",
    "facts": [
@@ -4382,7 +4284,7 @@
     "src-0011-F09"
    ],
    "strength": "institutional-report",
-   "doubt": "dbt-124: Labelling has not reduced manipulation; watermark and log combinations help detection; src-0016-F04 waits until src-0016 is extracted (interpretation)",
+   "doubt": "dbt-124: Labelling has not reduced manipulation; watermark and log combinations help detection; a fact waits until src-0016 is extracted (interpretation)",
    "basis": "full-text",
    "decision": "dec-015",
    "disagreement": {
@@ -4410,7 +4312,7 @@
    "loops": [
     "K6"
    ],
-   "src": "[[2026-11-18-pacing-ai-via-compute-reallocation]], opening section",
+   "src": "[[2026-11-18-pacing-ai-via-compute-reallocation]], opening section (interpretive: pacing via compute reallocation delays the explosion, but effect on investment and compute is not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -4419,7 +4321,7 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-064: A rough model estimate of delay, not evidence about investment (assumed impact)",
+   "doubt": "dbt-681: pacing via compute reallocation delays the explosion, but effect on investment and compute is not stated (interpretation)",
    "confidence": "weak"
   },
   {
@@ -4479,18 +4381,17 @@
    "target": "state-race",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section",
+   "src": "[[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section (interpretive: says China will probably steal recipe and weights; does not state the effect on the state race). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
-    "src-0021-F03",
-    "src-0056-F10"
+    "src-0021-F03"
    ],
-   "strength": "research",
+   "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact)",
-   "confidence": "moderate"
+   "doubt": "dbt-682: says China will probably steal recipe and weights; does not state the effect on the state race (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "software-overhang",
@@ -4514,7 +4415,7 @@
    "target": "recipe-theft",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool]], \"Slowing software progress\"",
+   "src": "[[2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool]], \"Slowing software progress\" (interpretive: Shows software progress leaking to covert projects; does not state that software overhang increases theft or distillation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "state-race",
    "facts": [
@@ -4532,7 +4433,7 @@
    "target": "flash-war",
    "type": "dampens",
    "loops": [],
-   "src": "[[2026-07-09-ai-2040-how-plan-a-solves-our-5-biggest-problems]], Problem #3",
+   "src": "[[2026-07-09-ai-2040-how-plan-a-solves-our-5-biggest-problems]], Problem #3 (interpretive: Plan A prevents WW3 by ending race winner-take-all effects; \"flash war\" not named and coordination-to-flash-war step missing). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "flash-war",
    "facts": [
@@ -4541,7 +4442,7 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-067: What the authors' own plan would achieve if adopted; a design claim (dec-009: may be an assumption, not an arrow) (assumed impact)",
+   "doubt": "dbt-701: Plan A prevents WW3 by ending race winner-take-all effects; \"flash war\" not named and coordination-to-flash-war step missing (interpretation)",
    "lever": "proposed",
    "confidence": "weak"
   },
@@ -4550,7 +4451,7 @@
    "target": "international-coordination",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-07-09-ai-2040-deal-decline]], Overview",
+   "src": "[[2026-07-09-ai-2040-deal-decline]], Overview (interpretive: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
@@ -4559,7 +4460,7 @@
    "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-068: Recommended mitigation; effect on coordination is argued (dec-009 may apply) (assumed impact)",
+   "doubt": "dbt-683: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination (interpretation)",
    "lever": "proposed",
    "confidence": "weak"
   },
@@ -4568,7 +4469,7 @@
    "target": "trust-erosion",
    "type": "dampens",
    "loops": [],
-   "src": "[[2026-07-09-ai-2040-ai-for-epistemics]], Summary",
+   "src": "[[2026-07-09-ai-2040-ai-for-epistemics]], Summary (interpretive: Describes self-reinforcing loops either way; does not say AI for epistemics reduces trust erosion (against fact says effect could go either way)). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "cohesion",
    "to_card": "cohesion",
    "facts": [
@@ -4625,11 +4526,12 @@
    "target": "oversight-gap",
    "type": "dampens",
    "loops": [],
-   "src": "[[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3 (\"HLMI is aligned ahead of time\"; inference link read as causal here, interpretive)",
+   "src": "[[2022-06-19-modeling-transformative-ai-risks-mtair-summary-report]], 1.2.3 (\"HLMI is aligned ahead of time\"; inference link read as causal here, interpretive) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
-    "src-0028-F02"
+    "src-0028-F02",
+    "src-0090-F19"
    ],
    "against": [
     "src-0028-F01"
@@ -4701,7 +4603,7 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], economic forces route (governments lose the incentive to represent an economically irrelevant electorate)",
+   "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], economic forces route (governments lose the incentive to represent an economically irrelevant electorate) (interpretive: Electorate economic irrelevance erodes governments' incentive to represent people; state AI adoption is not named as the cause). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "state-adoption",
    "to_card": "power-concentration",
    "facts": [
@@ -4710,7 +4612,7 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-044: Problem profile arguing a case; mechanisms stated as likely, not evidenced (assumed impact)",
+   "doubt": "dbt-690: Electorate economic irrelevance erodes governments' incentive to represent people; state AI adoption is not named as the cause (interpretation)",
    "confidence": "weak"
   },
   {
@@ -4720,13 +4622,14 @@
    "loops": [
     "R10"
    ],
-   "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], Summary \"Scale\" (those in power use their AI advantage to entrench themselves; return to compute interpretive)",
+   "src": "[[2025-04-24-80000-hours-extreme-power-concentration]], Summary \"Scale\" (those in power use their AI advantage to entrench themselves; return to compute interpretive) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "power-concentration",
    "to_card": "engine",
    "facts": [
-    "src-0013-F02"
+    "src-0013-F02",
+    "src-0033-F27"
    ],
-   "strength": "opinion",
+   "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-046: Source says power holders entrench with AI; the return to compute spending is the map's step (interpretation)",
@@ -4755,32 +4658,14 @@
    "confidence": "strong"
   },
   {
-   "source": "cnaisda",
-   "target": "oversight-gap",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 2.4.1 (positioned as a safety institute counterpart; effect on the gap interpretive)",
-   "from_card": "oversight",
-   "to_card": "oversight",
-   "facts": [
-    "src-0007-F05"
-   ],
-   "strength": "institutional-report",
-   "basis": "full-text",
-   "decision": "dec-018",
-   "doubt": "dbt-029: Its domestic role is uncertain; any effect on the gap is assumed (assumed impact)",
-   "confidence": "moderate"
-  },
-  {
    "source": "registration-and-standards",
    "target": "safety-corners-cut",
    "type": "dampens",
    "loops": [],
-   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 1.2 and 1.3 (mandatory pre-deployment testing; standards mostly near-term, so weak today)",
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 1.2 and 1.3 (mandatory pre-deployment testing; standards mostly near-term, so weak today) (interpretive: Mandatory pre-deployment testing exists, but no fact shows it reduces corner-cutting; standards are weak and AGAINST cites risk compensation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "safety-erosion",
    "facts": [
-    "src-0007-F03",
     "src-0007-F08"
    ],
    "against": [
@@ -4841,11 +4726,13 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3 (Chinese expert view: open source reduces concentration of power; access limits carry that cost, interpretive)",
+   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3 (Chinese expert view: open source reduces concentration of power; access limits carry that cost, interpretive) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "military-ai",
    "to_card": "power-concentration",
    "facts": [
-    "src-0007-F06"
+    "src-0007-F06",
+    "src-0001-F21",
+    "src-0132-F21"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -4853,36 +4740,6 @@
    "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)",
    "evidence_note": "our reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours.",
    "confidence": "moderate"
-  },
-  {
-   "source": "industry-safety-commitments",
-   "target": "safety-corners-cut",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1 (voluntary pledges; limited published evaluations) (interpretive, dec-022: our reading; pledges signed but not followed through, src-0007-F07, and safety gains can encourage reckless deployment, src-0054; see disagreement entry)",
-   "from_card": "safety-erosion",
-   "to_card": "safety-erosion",
-   "disagreement": {
-    "status": "open",
-    "positions": [
-     {
-      "position": "Voluntary industry safety commitments are a lever against cutting corners on safety.",
-      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1 (our reading of the pledges' purpose)",
-      "assumes": "Firms keep to what they sign (our reading)."
-     },
-     {
-      "position": "17 Chinese firms signed the December 2024 commitments, but none published evaluations for the most serious risks.",
-      "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 5.1.1",
-      "assumes": "Published evaluations are the sign that a pledge is followed through (our reading)."
-     },
-     {
-      "position": "Safety improvements can raise risk by encouraging actors to deploy more dangerous versions sooner.",
-      "src": "[[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]] (game-theory model)",
-      "assumes": "The model's risk compensation applies to firms making pledges (our reading)."
-     }
-    ],
-    "would_settle": "Whether signatories publish evaluations and change release decisions after signing, compared with non-signatories (our reading)."
-   }
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4906,7 +4763,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 (replication without human supervision)",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 (replication without human supervision) (interpretive: Describes autonomous replication risk in a test; does not state it widens the oversight gap). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
@@ -4915,7 +4772,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none",
+   "doubt": "dbt-696: Describes autonomous replication risk in a test; does not state it widens the oversight gap (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -4923,7 +4780,7 @@
    "target": "safety-corners-cut",
    "type": "dampens",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction (zones define deployment protocols)",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction (zones define deployment protocols) (interpretive: Zones define deployment protocols; no statement that this reduces safety corner-cutting). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "safety-erosion",
    "to_card": "safety-erosion",
    "facts": [
@@ -4932,7 +4789,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-037: Zones define this lab's deployment protocols; uptake by developers not shown (assumed impact)",
+   "doubt": "dbt-702: Zones define deployment protocols; no statement that this reduces safety corner-cutting (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -4957,7 +4814,7 @@
    "target": "bio-chem-uplift",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "safety-erosion",
    "facts": [
@@ -5072,7 +4929,7 @@
    "target": "flash-war",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 \"Military Domains\", case study 3; 3.4.2 \"Feedback Loops\"; 3.5.2 (LLMs controlling nation-states escalated in war games)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 \"Military Domains\", case study 3; 3.4.2 \"Feedback Loops\"; 3.5.2 (LLMs controlling nation-states escalated in war games) (interpretive: LLMs escalate in war games; flash war outcome and interaction-failure mechanism not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "flash-war",
    "facts": [
@@ -5085,7 +4942,7 @@
    "basis": "full-text",
    "decision": "dec-010",
    "evidence_note": "indirect (dec-007)",
-   "doubt": "dbt-007: The finding comes from a war-game simulation in a study the report cites. Real escalation has not been shown. (assumed impact)",
+   "doubt": "dbt-691: LLMs escalate in war games; flash war outcome and interaction-failure mechanism not stated (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -5109,7 +4966,7 @@
    "target": "trust-erosion",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.2.2 \"Error Propagation\", case study 7, and 4.3 \"Epistemic Destablisation\" (information degrades through chains of AI rewrites; authors' own small experiment)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.2.2 \"Error Propagation\", case study 7, and 4.3 \"Epistemic Destablisation\" (information degrades through chains of AI rewrites; authors' own small experiment) (interpretive: Shows information degrading through AI rewrite chains; trust erosion itself not shown). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "cohesion",
    "facts": [
@@ -5118,7 +4975,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
-   "doubt": "dbt-008: This is one small experiment on an older model, and accuracy after rewriting stands in for trust. (assumed impact)",
+   "doubt": "dbt-697: Shows information degrading through AI rewrite chains; trust erosion itself not shown (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -5126,7 +4983,7 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.3 \"Agentic Inequality\", 3.2.2 \"Network Rewiring\" and 2.3.2 \"Markets\", case study 4 (sourced for markets; interpretive for political power)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.3 \"Agentic Inequality\", 3.2.2 \"Network Rewiring\" and 2.3.2 \"Markets\", case study 4 (sourced for markets; interpretive for political power) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "power-concentration",
    "facts": [
@@ -5136,119 +4993,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "evidence_note": "market power over customers counts as power concentration (dec-008)",
-   "doubt": "none",
+   "doubt": "dbt-673: The one fact covers market power (algorithmic pricing); political power is the map's step (interpretation)",
    "confidence": "moderate"
-  },
-  {
-   "source": "ai-to-ai-interaction",
-   "target": "bio-chem-uplift",
-   "type": "amplifies",
-   "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.6.2 \"Emergent Capabilities\" and 4.1 (combined narrow systems could design dangerous compounds; interpretive, 3.6 has no case study)",
-   "from_card": "oversight",
-   "to_card": "safety-erosion",
-   "facts": [
-    "src-0004-F03"
-   ],
-   "against": [
-    "src-0050-F04",
-    "src-0050-F05"
-   ],
-   "strength": "research",
-   "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "none",
-   "disagreement": {
-    "status": "open",
-    "positions": [
-     {
-      "position": "Combining models raised success at a harmful task from under 3% to 43%; the same could apply to biological design.",
-      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]] (cyber case, by analogy)",
-      "assumes": "Gains from combining models in code carry over to biology (our reading)."
-     },
-     {
-      "position": "2023 models gave no real uplift in biological attack planning.",
-      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]",
-      "assumes": "Single-model results say something about combined systems (our reading)."
-     }
-    ],
-    "would_settle": "A test of combined models on biological planning tasks (our reading)."
-   },
-   "confidence": "contested"
-  },
-  {
-   "source": "real-world-adoption",
-   "target": "ai-to-ai-interaction",
-   "type": "amplifies",
-   "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1 Introduction and 3.4.2; 2.1 footnote 7 (wider deployment of more capable agents means more interaction; collusion and conflict may worsen with capability)",
-   "from_card": "engine",
-   "to_card": "oversight",
-   "doubt": "dbt-011: The source says wider use means more interaction, and also that collusion worsens as models improve, so this could start from both nodes. (interpretation)",
-   "facts": [
-    "src-0004-F06",
-    "src-0009-F06"
-   ],
-   "against": [
-    "src-0004-F07"
-   ],
-   "strength": "research",
-   "basis": "full-text",
-   "decision": "dec-019",
-   "disagreement": {
-    "status": "open",
-    "positions": [
-     {
-      "position": "AI systems already interact in deployed markets: pricing algorithms raised fuel margins by 28% in duopolies, and collaborating agents can amplify content.",
-      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2; [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.7.1",
-      "assumes": "Pricing cases stand in for wider AI-to-AI interaction (our reading)."
-     },
-     {
-      "position": "The main source on multi-agent risk says it almost entirely leaves out the upsides of such systems, so the picture is one-sided.",
-      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 1.2 and 5",
-      "assumes": "Leaving out upsides weakens the arrow, rather than only its framing (our reading)."
-     }
-    ],
-    "would_settle": "A count of deployed AI-to-AI interactions with measured good and bad effects (our reading)."
-   },
-   "confidence": "contested"
-  },
-  {
-   "source": "uk-aisi",
-   "target": "ai-to-ai-interaction",
-   "type": "dampens",
-   "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 4.2 \"Multi-Agent Evaluations\" and 3.7.3 (interpretive: safety institutes could coordinate multi-agent testing; today testing covers individual systems)",
-   "from_card": "oversight",
-   "to_card": "oversight",
-   "facts": [
-    "src-0047-F08",
-    "src-0047-F14"
-   ],
-   "against": [
-    "src-0047-F06"
-   ],
-   "strength": "research",
-   "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "none",
-   "disagreement": {
-    "status": "open",
-    "positions": [
-     {
-      "position": "External audits and an auditor ecosystem can cover risks across systems.",
-      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
-      "assumes": "Institutes extend audits to multi-agent settings; neither fact names UK AISI (our reading)."
-     },
-     {
-      "position": "Evaluation sheds less light on risks that depend on factors outside the model, which is what multi-agent risk is.",
-      "src": "[[2023-05-24-shevlane-model-evaluation-extreme-risks]]",
-      "assumes": "Multi-agent risk counts as structural risk (our reading)."
-     }
-    ],
-    "would_settle": "Whether safety institutes publish multi-agent evaluations (our reading)."
-   },
-   "confidence": "contested"
   },
   {
    "source": "data",
@@ -5307,7 +5053,7 @@
    "target": "economy",
    "type": "amplifies",
    "loops": [],
-   "src": "[TAXONOMY-ONLY] [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4, Economy (instability in the financial system; taxonomy, no study of the link)",
+   "src": "[TAXONOMY-ONLY] [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4, Economy (instability in the financial system; taxonomy, no study of the link) (interpretive: Taxonomy lists financial instability as an economic risk dimension; no study of financial instability worsening the economy). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "labour-shock",
    "to_card": "misalignment",
    "facts": [
@@ -5316,7 +5062,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)",
+   "doubt": "dbt-703: Taxonomy lists financial instability as an economic risk dimension; no study of financial instability worsening the economy (interpretation)",
    "confidence": "moderate"
   },
   {
@@ -5328,17 +5074,20 @@
     "R4",
     "R9"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 (interpretive: the source treats capability and economic impact as one step)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 (interpretive: the source treats capability and economic impact as one step) Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "engine",
-   "facts": [],
+   "facts": [
+    "src-0048-F17",
+    "src-0048-F19"
+   ],
    "against": [
     "src-0001-F01",
     "src-0001-F04",
     "src-0001-F05",
     "src-0001-F07"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-005",
    "doubt": "dbt-001: The only support for this step is an older source that treats better models and economic impact as one step. No claim behind it has been checked against the source text yet. (assumed impact)",
@@ -5416,7 +5165,7 @@
    "assumptions": [
     "src-0034-F13: rapid capability gains made in secret would be dangerous, because secrecy blocks oversight and coordination; a judgement both teams share, recorded as an assumption, not an arrow or evidence (dec-040)"
    ],
-   "confidence": "weak"
+   "confidence": "moderate"
   },
   {
    "source": "real-world-adoption",
@@ -5433,9 +5182,7 @@
     "src-0003-F07",
     "src-0003-F15",
     "src-0003-F17",
-    "src-0003-F19",
-    "src-0003-F23",
-    "src-0003-F25"
+    "src-0003-F19"
    ],
    "against": [
     "src-0003-F08",
@@ -5446,7 +5193,7 @@
    "strength": "normative",
    "basis": "full-text",
    "decision": "dec-026",
-   "doubt": "dbt-103: real-world adoption as the cause of concentration is our step; F17 (\"Thus far\") describes past platforms, not LLM adoption. (assumed impact)",
+   "doubt": "dbt-103: real-world adoption as the cause of concentration is our step; a fact (\"Thus far\") describes past platforms, not LLM adoption. (assumed impact)",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -5523,7 +5270,7 @@
    "target": "ai-divide",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4",
+   "src": "[[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4 (interpretive: Shows unequal distribution of data centres and supercomputers; no statement that investment and compute drive the divide). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "power-concentration",
    "facts": [
@@ -5541,7 +5288,7 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1",
+   "src": "[[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1 (interpretive: widening global inequality (hedged) is not stated as power concentration). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "power-concentration",
    "to_card": "power-concentration",
    "facts": [
@@ -5575,7 +5322,7 @@
    "target": "personal-data-exploitation",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5",
+   "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5 (interpretive: Industry priority on monetising personal data and training on personal data without consent; neither says adoption increases exploitation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "privacy",
    "facts": [
@@ -5611,12 +5358,11 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]; [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]]",
+   "src": "[[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]; [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]] (interpretive: surveillance shifts bargaining power to managers, but data exploitation to concentration of power is not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "privacy",
    "to_card": "power-concentration",
    "facts": [
-    "src-0076-F19",
-    "src-0032-F11"
+    "src-0076-F19"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5647,7 +5393,7 @@
    "target": "mass-unemployment",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65",
+   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65 (interpretive: Market dilution reduces sales of human creators; no link to employment loss at scale or to uncompensated use specifically). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "copyright",
    "to_card": "labour-shock",
    "facts": [
@@ -5665,13 +5411,12 @@
    "target": "power-concentration",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 75; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.6; [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 43",
+   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 75; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.6; [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 43 (interpretive: Licensing favours deep-pocketed firms, but no fact reaches extreme power concentration). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "copyright",
    "to_card": "power-concentration",
    "facts": [
     "src-0167-F19",
-    "src-0166-F19",
-    "src-0168-F07"
+    "src-0166-F19"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -5684,11 +5429,11 @@
    "target": "deepfakes",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1",
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1 (interpretive: Deepfakes are AI-generated and people barely detect them; no fact says better models produce more deepfakes). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "persuasion",
    "facts": [
-    "src-0166-F26",
+    "src-0166-F25",
     "src-0166-F33"
    ],
    "strength": "institutional-report",
@@ -5702,12 +5447,11 @@
    "target": "influence-operations",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.2",
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.2 (interpretive: Fabricated content can go viral, but no statement that deepfakes boost influence operations; one fact says distribution, not content, is the bottleneck). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "persuasion",
    "to_card": "persuasion",
    "facts": [
-    "src-0166-F40",
-    "src-0166-F36"
+    "src-0166-F40"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -5720,7 +5464,7 @@
    "target": "biased-outputs",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1",
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1 (interpretive: Deepfake abuse falls on women and girls; does not frame this as bias and exclusion at scale in model outputs). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "persuasion",
    "to_card": "discrimination",
    "facts": [
