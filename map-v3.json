@@ -1,5 +1,5 @@
 {
- "version": 8.5,
+ "version": 8.6,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -642,6 +642,240 @@
    "observed_period": "",
    "geo": "mixed",
    "kind": "team"
+  },
+  "2026-06-15-hackenburg-ai-out-persuades-expert-humans": {
+   "short": "Hackenburg et al., 2026",
+   "full": "Hackenburg, K., Wagner, C., Hewitt, L., Tappin, B. M., Saunders, E., Kirk, H. R., Margetts, H. and Summerfield, C. (2026). AI out-persuades expert humans in text-based dialogue. arXiv:2606.16475.",
+   "url": "https://arxiv.org/abs/2606.16475",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-06-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "team"
+  },
+  "2026-11-10-maiei-state-of-ai-ethics-report-volume-8": {
+   "short": "MAIEI, 2026",
+   "full": "Butalid, R. and Wright, C. (eds) (2026). The state of AI ethics report, volume 8: power, fracture, resistance. Montreal: Montreal AI Ethics Institute.",
+   "url": "https://doi.org/10.5281/zenodo.23666309",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-11-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Canada",
+   "kind": "team"
+  },
+  "2026-11-01-uscc-2026-annual-report-to-congress": {
+   "short": "USCC, 2026",
+   "full": "US-China Economic and Security Review Commission (2026). 2026 annual report to Congress, chapter 8: silicon to sovereignty. Washington, DC: USCC.",
+   "url": "https://www.uscc.gov/annual-report/2026-annual-report-congress",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-11-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2024-07-01-african-union-continental-ai-strategy": {
+   "short": "African Union, 2024",
+   "full": "African Union (2024). Continental artificial intelligence strategy. Addis Ababa: African Union.",
+   "url": "https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2024",
+   "published": "2024-07-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Africa",
+   "kind": "team"
+  },
+  "2025-03-01-kenya-national-ai-strategy-2025-2030": {
+   "short": "Government of Kenya, 2025",
+   "full": "Ministry of Information, Communications and the Digital Economy (2025). Kenya artificial intelligence strategy 2025-2030. Nairobi: Government of Kenya.",
+   "url": "https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-03-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Kenya",
+   "kind": "team"
+  },
+  "2025-07-15-chen-luo-unified-ontological-framework-ai-risks-news-data": {
+   "short": "Chen et al., 2025",
+   "full": "Chen, C., Luo, P., Zhao, H., Wei, M., Zhang, P., Liu, Z. and Meng, L. (2025). A unified ontological and explainable framework for decoding AI risks from news data. Scientific Reports.",
+   "url": "https://www.nature.com/articles/s41598-025-10675-x",
+   "genre": "research-peer-reviewed",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-07-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "team"
+  },
+  "2025-01-01-world-bank-digital-progress-and-trends-report": {
+   "short": "World Bank, 2025",
+   "full": "World Bank (2025). Digital progress and trends report 2025: strengthening AI foundations. Washington, DC: World Bank.",
+   "url": "https://www.worldbank.org/en/publication/digital-progress-and-trends-report",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-11-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "International",
+   "kind": "team"
+  },
+  "2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai": {
+   "short": "Acemoglu, Autor and Johnson, 2026",
+   "full": "Acemoglu, D., Autor, D. and Johnson, S. (2026). Building pro-worker artificial intelligence. NBER Working Paper 34854.",
+   "url": "https://www.nber.org/system/files/working_papers/w34854/w34854.pdf",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-02-23",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections": {
+   "short": "International AI Safety Report, 2025",
+   "full": "Bengio, Y. et al. (2025). International AI safety report 2025. Sections 2.3.5, 2.3.6 and 3.4.3.",
+   "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-01-29",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "International",
+   "kind": "team"
+  },
+  "2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training": {
+   "short": "US Copyright Office, 2025",
+   "full": "US Copyright Office (2025). Copyright and artificial intelligence, part 3: generative AI training (pre-publication version). Washington, DC.",
+   "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-05-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "team"
+  },
+  "2024-12-17-uk-government-copyright-and-ai-consultation": {
+   "short": "UK government, 2024",
+   "full": "UK Intellectual Property Office, DSIT and DCMS (2024). Copyright and artificial intelligence. Consultation CP 1205.",
+   "url": "https://www.gov.uk/government/consultations/copyright-and-artificial-intelligence/copyright-and-artificial-intelligence",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2024",
+   "published": "2024-12-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "team"
+  },
+  "2024-01-14-imf-gen-ai-and-the-future-of-work": {
+   "short": "Cazzaniga et al., 2024",
+   "full": "Cazzaniga, M., Jaumotte, F., Li, L. et al. (2024). Gen-AI: Artificial Intelligence and the Future of Work. IMF Staff Discussion Note 2024/001.",
+   "url": "https://www.imf.org/en/Publications/staff-discussion-notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-01-14",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "international",
+   "kind": "team"
+  },
+  "2023-08-21-ilo-generative-ai-and-jobs-global-analysis": {
+   "short": "Gmyrek, Berg and Bescond, 2023",
+   "full": "Gmyrek, P., Berg, J. and Bescond, D. (2023). Generative AI and Jobs: a global analysis of potential effects on job quantity and quality. International Labour Organization.",
+   "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2023",
+   "published": "2023-08-21",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "international",
+   "kind": "team"
+  },
+  "2025-05-20-ilo-generative-ai-and-jobs-refined-global-index": {
+   "short": "Gmyrek et al., 2025",
+   "full": "Gmyrek, P., Berg, J., Kaminski, K. et al. (2025). Generative AI and Jobs: a refined global index of occupational exposure. International Labour Organization and NASK.",
+   "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-05-20",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "international",
+   "kind": "team"
+  },
+  "2025-06-01-drago-laine-the-intelligence-curse": {
+   "short": "Drago and Laine, 2025",
+   "full": "Drago, L. and Laine, R. (2025). The Intelligence Curse.",
+   "url": "https://intelligence-curse.ai/",
+   "genre": "essay",
+   "coverage": "partial-copy",
+   "year": "",
+   "published": "2025-04-28",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK / US, per author affiliations, unverified",
+   "kind": ""
+  },
+  "2025-05-23-tim-h-learning-from-horse-employment-history": {
+   "short": "Tim H, 2025",
+   "full": "Tim H (2025). Learning (more) from horse employment history. LessWrong.",
+   "url": "https://www.lesswrong.com/posts/nZbxQgLWhKCASApEe",
+   "genre": "field-framing",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-05-23",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unverified",
+   "kind": "individual"
+  },
+  "2026-11-18-openai-research-acceleration-the-jagged-frontier": {
+   "short": "OpenAI, 2026",
+   "full": "OpenAI (2026). Research acceleration: the jagged frontier.",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "",
+   "published": "2026-11-18",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic": {
+   "short": "METR, 2026",
+   "full": "Cunningham, T., Rush, N., Whitfill, P. and Wijk, H. (2026). Independent assessment of AI R&D acceleration at Anthropic in October 2026. METR.",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "",
+   "published": "2026-11-05",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
   }
  },
  "tiers": [
@@ -867,7 +1101,8 @@
    "members": [
     "ai-persuasion",
     "persuasion-over-accuracy",
-    "influence-operations"
+    "influence-operations",
+    "deepfakes"
    ],
    "brakes": [
     "attention-limit",
@@ -898,7 +1133,8 @@
     "efficiency-rebound",
     "grid-strain",
     "power-supply-mix",
-    "water-use"
+    "water-use",
+    "local-opposition"
    ],
    "brakes": [
     "ai-for-climate"
@@ -951,8 +1187,7 @@
    "members": [
     "ai-companions",
     "ai-cultural-adoption",
-    "automation-bias",
-    "biased-outputs"
+    "automation-bias"
    ],
    "brakes": []
   },
@@ -1125,7 +1360,8 @@
     "slows": "Few are working on it; named levers include alignment audits and internal information security (forecast or advocacy source) [src: [[2025-04-24-80000-hours-extreme-power-concentration]], \"There are ways to reduce this risk\"]. Chinese experts argue open-source AI reduces concentration of power, so limits on access carry that cost [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3]. Counter-view: power might remain distributed by default if automating AI research gives no lasting lead [src: [[2025-04-24-80000-hours-extreme-power-concentration]], arguments against]."
    },
    "members": [
-    "power-concentration"
+    "power-concentration",
+    "ai-divide"
    ],
    "brakes": []
   },
@@ -1154,6 +1390,72 @@
     "economy",
     "culture",
     "states"
+   ],
+   "brakes": []
+  },
+  {
+   "id": "discrimination",
+   "tier": 3,
+   "title": "Discrimination and exclusion",
+   "kicker": "Outcome, accumulative",
+   "returns": [],
+   "magnitude": "[UNSOURCED]",
+   "horizon": "Already happening [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 5.1]",
+   "severity": "Incomplete or biased training data can lead to discriminatory outputs [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4]",
+   "how": "AI treats people unequally, and leaves whole groups out.",
+   "story": "AI systems trained on incomplete or skewed data produce discriminatory outputs, and the harm repeats at the scale of every decision they touch [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4; [[2025-07-15-chen-luo-unified-ontological-framework-ai-risks-news-data]]]. Data drawn mostly from rich countries leaves whole languages and contexts out [src: [[2024-07-01-african-union-continental-ai-strategy]], Executive Summary and s1.4.4].",
+   "blurbs": {
+    "drives": "Training data skew [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4; [[2025-07-15-chen-luo-unified-ontological-framework-ai-risks-news-data]]] and the global AI divide [src: [[2024-07-01-african-union-continental-ai-strategy]], Executive Summary].",
+    "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
+    "loops": "No loop in the sources read returns from this card to the tiers above.",
+    "slows": "Audits, debiasing and anti-discrimination law (our reading; no source read measures their effect)."
+   },
+   "members": [
+    "biased-outputs"
+   ],
+   "brakes": []
+  },
+  {
+   "id": "privacy",
+   "tier": 2,
+   "title": "Privacy and personal data",
+   "kicker": "Channel",
+   "returns": [],
+   "magnitude": "[UNSOURCED]",
+   "horizon": "[UNSOURCED]",
+   "severity": "Foreign data centres expose citizens' data to foreign access [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]]]",
+   "how": "Personal data flows to whoever runs the models and the data centres.",
+   "story": "Monetising personal data is a priority for the tech industry [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]]. Countries that rely on foreign data centres put their citizens' data under foreign law and access [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]]; [[2025-03-01-kenya-national-ai-strategy-2025-2030]]]. At work, monitoring lets managers enforce compliance instead of earning it [src: [[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]].",
+   "blurbs": {
+    "drives": "Real-world adoption [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]] and the global AI divide [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]]; [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.8].",
+    "passes": "Into power concentration, through workplace monitoring [src: [[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]; [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]]].",
+    "loops": "No loop in the sources read returns from this card to the tiers above.",
+    "slows": "Data protection law and privacy-preserving technology (our reading; no source read measures their effect)."
+   },
+   "members": [
+    "personal-data-exploitation"
+   ],
+   "brakes": []
+  },
+  {
+   "id": "copyright",
+   "tier": 2,
+   "title": "Copyright and creative work",
+   "kicker": "Channel",
+   "returns": [],
+   "magnitude": "[UNSOURCED]",
+   "horizon": "[UNSOURCED]",
+   "severity": "Creators often do not share in the value generated [src: [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 43]",
+   "how": "Models are trained on creative work, mostly without pay or consent.",
+   "story": "Works taken from the internet are often not licensed for AI training, and their creators are not paid [src: [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 42]. AI output can dilute markets for the works it learned from [src: [[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65], and licensing favours firms with deeper pockets [src: [[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 75].",
+   "blurbs": {
+    "drives": "Training data demand [src: [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 42; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5].",
+    "passes": "Into the labour shock, through market dilution for creators [src: [[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65], and into power concentration, because licensing favours firms with deeper pockets [src: [[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 75; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.6].",
+    "loops": "No loop in the sources read returns from this card to the tiers above.",
+    "slows": "Licensing and transparency over training data are the options governments are weighing [src: [[2024-12-17-uk-government-copyright-and-ai-consultation]], consultation]."
+   },
+   "members": [
+    "uncompensated-creative-work"
    ],
    "brakes": []
   }
@@ -1929,12 +2231,12 @@
   },
   {
    "id": "recipe-theft",
-   "label": "Recipe and weight theft",
+   "label": "Recipe and weight theft, and distillation",
    "v2_cluster": "core",
    "type": "risk",
    "mit_subdomain_unverified": "6.4 Competitive dynamics",
    "iasr": "malicious use",
-   "body": "If a superhuman AI researcher is trained soon, China will probably be able to steal the training recipe and maybe the weights (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section].",
+   "body": "If a superhuman AI researcher is trained soon, China will probably be able to steal the training recipe and maybe the weights (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]. Large-scale distillation campaigns attributed to Chinese developers let them acquire capabilities with far less time, compute and cost than building them independently [src: [[2026-11-01-uscc-2026-annual-report-to-congress]], Model Lag section].",
    "card": "state-race",
    "role": "member",
    "reason": "Mechanism: frontier recipes and weights leak to the rival state; climbs back up from the engine without a named loop."
@@ -2097,13 +2399,13 @@
   },
   {
    "id": "biased-outputs",
-   "label": "Bias at scale",
+   "label": "Bias and exclusion at scale",
    "v2_cluster": "climcoh",
    "type": "risk",
    "mit_subdomain_unverified": "1.1 Unfair discrimination and misrepresentation",
    "iasr": "malfunctions",
-   "body": "AI outputs that create or worsen inequalities and biases at large scale; a healthcare algorithm rated a sicker black patient at the same risk as a white patient [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 5.1 Proxy Gaming]. Uuk et al. list biased training data as one source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Discrimination and Table 5].",
-   "card": "cultural-reliance",
+   "body": "AI outputs that create or worsen inequalities and biases at large scale; a healthcare algorithm rated a sicker black patient at the same risk as a white patient [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 5.1 Proxy Gaming]. Uuk et al. list biased training data as one source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Discrimination and Table 5]. Training data come mostly from developed countries, so whole languages and contexts are missing: models built elsewhere may not be fit for purpose in Africa [src: [[2024-07-01-african-union-continental-ai-strategy]], Executive Summary and s1.4.4].",
+   "card": "discrimination",
    "role": "member",
    "reason": "Large-scale bias in outputs that people rely on; fed by training data (taxonomy-only link)."
   },
@@ -2166,6 +2468,66 @@
    "card": "policy-capture",
    "role": "member",
    "reason": "Regulation falling behind development; node only, no link sourced yet."
+  },
+  {
+   "id": "local-opposition",
+   "label": "Local opposition to data centres",
+   "v2_cluster": "climcoh",
+   "type": "dynamic",
+   "mit_subdomain_unverified": "6.6 Environmental harm",
+   "iasr": "systemic",
+   "body": "Organised community groups more than doubled to 833 across 49 US states in the first half of 2026, blocking or delaying $130 billion of projects [src: [[2026-11-10-maiei-state-of-ai-ethics-report-volume-8]], s9.4]; 68% of Canadians would oppose a large AI data centre near their home (Angus Reid, June 2026) [src: [[2026-11-10-maiei-state-of-ai-ethics-report-volume-8]], s9.3]; local protests create political challenges to continued buildout [src: [[2026-11-01-uscc-2026-annual-report-to-congress]], Energy Constraints].",
+   "card": "resource-draw",
+   "role": "member",
+   "reason": "Brake: local resistance slows data-centre buildout."
+  },
+  {
+   "id": "ai-divide",
+   "label": "Global AI divide",
+   "v2_cluster": "systems",
+   "type": "dynamic",
+   "mit_subdomain_unverified": "6.1 Power centralisation and unfair distribution of benefits",
+   "iasr": "systemic",
+   "body": "Africa, with 15% of the world's population, held 1.8% of large-scale data centres in 2023, and all the world's supercomputers sit in 30 nations [src: [[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4]; economies with weaker digital infrastructure could struggle to use AI, widening the global inequality gap [src: [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1].",
+   "card": "power-concentration",
+   "role": "member",
+   "reason": "Power concentration between regions, not only between firms and states."
+  },
+  {
+   "id": "personal-data-exploitation",
+   "label": "Personal data exploitation",
+   "v2_cluster": "systems",
+   "type": "risk",
+   "mit_subdomain_unverified": "2.1 Compromise of privacy by obtaining, leaking or correctly inferring sensitive information",
+   "iasr": "systemic",
+   "body": "Monetising personal data is a priority area for the tech industry [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]]; countries that rely on foreign data centres subject their citizens' data to foreign laws and access [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]]]; Kenya fears loss of control over critical data held abroad [src: [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.8]; at work, surveillance lets managers enforce compliance [src: [[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]].",
+   "card": "privacy",
+   "role": "member",
+   "reason": "Channel: personal data flows to whoever runs the models and data centres."
+  },
+  {
+   "id": "uncompensated-creative-work",
+   "label": "Creative work taken without pay or consent",
+   "v2_cluster": "labour",
+   "type": "risk",
+   "mit_subdomain_unverified": "6.3 Economic and cultural devaluation of human effort",
+   "iasr": "systemic",
+   "body": "Works taken from the internet are often not licensed for AI training, and their creators are not paid [src: [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 42]; many systems train on personal and proprietary web content without consent [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5]. The US Copyright Office warns AI output can dilute markets for the works it learned from [src: [[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65].",
+   "card": "copyright",
+   "role": "member",
+   "reason": "Channel: creative work feeds training and the models compete with it."
+  },
+  {
+   "id": "deepfakes",
+   "label": "Deepfakes and digital replicas",
+   "v2_cluster": "cohesion",
+   "type": "risk",
+   "mit_subdomain_unverified": "4.3 Fraud, scams and targeted manipulation",
+   "iasr": "malicious-use",
+   "body": "Fake audio, images or video of real people, used to extort, scam, manipulate or sabotage [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1]. Abuse with fake intimate content overwhelmingly targets women and girls [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1]. The report also says reliable statistics on how often this causes harm are lacking [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1].",
+   "card": "persuasion",
+   "role": "member",
+   "reason": "Channel: cheap realistic fakes of real people feed fraud, abuse and influence campaigns."
   }
  ],
  "edges": [
@@ -2185,7 +2547,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-033: Text describes governments joining a race labs started, not the state race driving labs (interpretation)"
+   "doubt": "dbt-033: Text describes governments joining a race labs started, not the state race driving labs (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "lab-race",
@@ -2203,7 +2566,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-019: Section 3 names nations and corporations as joint drivers; it does not say the corporate race feeds the state race (interpretation)"
+   "doubt": "dbt-019: Section 3 names nations and corporations as joint drivers; it does not say the corporate race feeds the state race (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "lab-race",
@@ -2222,7 +2586,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "weak"
   },
   {
    "source": "investment-and-compute",
@@ -2244,7 +2609,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "capability-progress",
@@ -2263,7 +2629,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "weak"
   },
   {
    "source": "lab-race",
@@ -2290,7 +2657,8 @@
     "src-0053-F05",
     "src-0053-F14",
     "src-0053-F15"
-   ]
+   ],
+   "confidence": "strong"
   },
   {
    "source": "safety-corners-cut",
@@ -2308,7 +2676,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "safety-corners-cut",
@@ -2340,7 +2709,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-126: Most authors work at frontier labs; the case for evaluations as the central governance tool comes from the actors who would run them (interpretation)"
+   "doubt": "dbt-126: Most authors work at frontier labs; the case for evaluations as the central governance tool comes from the actors who would run them (interpretation)",
+   "confidence": "strong"
   },
   {
    "source": "real-world-adoption",
@@ -2358,7 +2728,8 @@
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-018"
+   "decision": "dec-018",
+   "confidence": "moderate"
   },
   {
    "source": "lab-lobbying",
@@ -2398,7 +2769,8 @@
      }
     ],
     "would_settle": "Cases comparing draft and final AI rules against recorded lobbying positions (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "safety-regulation",
@@ -2418,7 +2790,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "evidence_note": "by analogy (dec-006)",
-   "doubt": "dbt-004: The evidence comes from cars and older industries, and the authors leave military AI out. Applying it to frontier AI labs is our step, not theirs. (interpretation)"
+   "doubt": "dbt-004: The evidence comes from cars and older industries, and the authors leave military AI out. Applying it to frontier AI labs is our step, not theirs. (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "international-coordination",
@@ -2436,7 +2809,8 @@
     "src-0053-F10",
     "src-0054-F07",
     "src-0054-F15",
-    "src-0054-F16"
+    "src-0054-F16",
+    "src-0091-F11"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -2449,7 +2823,8 @@
     "src-0054-F07",
     "src-0054-F15",
     "src-0054-F16"
-   ]
+   ],
+   "confidence": "strong"
   },
   {
    "source": "frontier-labs",
@@ -2465,7 +2840,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "weak"
   },
   {
    "source": "investors",
@@ -2483,7 +2859,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "strong"
   },
   {
    "source": "us-government",
@@ -2499,7 +2876,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)"
+   "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "chinese-government",
@@ -2510,12 +2888,16 @@
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
-    "src-0008-F06"
+    "src-0008-F06",
+    "src-0078-F01",
+    "src-0078-F02",
+    "src-0078-F13"
    ],
-   "strength": "opinion",
+   "strength": "primary-document",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)"
+   "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "uk-aisi",
@@ -2553,7 +2935,8 @@
      }
     ],
     "would_settle": "Records of training runs delayed or releases changed after institute evaluations (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "lab-governance-structures",
@@ -2569,7 +2952,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-034: Structures are linked to funding research, not to steering the labs (assumed impact)"
+   "doubt": "dbt-034: Structures are linked to funding research, not to steering the labs (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "internal-frontier-models",
@@ -2585,7 +2969,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "weak"
   },
   {
    "source": "automated-ai-rd",
@@ -2598,12 +2983,36 @@
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
-    "src-0005-F04"
+    "src-0005-F04",
+    "src-0122-F04"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "contested",
+   "against": [
+    "src-0122-F05",
+    "src-0122-F20",
+    "src-0123-F03",
+    "src-0123-F19"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI systems doing AI research speed up capability progress, a feedback loop that can run faster than human research.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]",
+      "assumes": "Automated research output turns into capability gains at the frontier (our reading)."
+     },
+     {
+      "position": "Measured acceleration at frontier labs may come largely from non-AI factors; uplift is uneven, humans remain central, and more research activity does not necessarily mean faster progress.",
+      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2026-11-18-openai-research-acceleration-the-jagged-frontier]]",
+      "assumes": "Lab-reported activity and indices are a fair window on research progress (our reading)."
+     }
+    ],
+    "would_settle": "Independent, unredacted measurement of research output at frontier labs with AI and non-AI factors separated (our reading)."
+   }
   },
   {
    "source": "capability-progress",
@@ -2621,7 +3030,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "automated-ai-rd",
@@ -2637,7 +3047,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "lab-race",
@@ -2655,7 +3066,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "evolutionary-selection",
@@ -2673,7 +3085,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "evolutionary-selection",
@@ -2689,7 +3102,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "constraint-skirting-ais",
@@ -2705,7 +3119,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "constraint-skirting-ais",
@@ -2721,7 +3136,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "deceptive-ais",
@@ -2737,7 +3153,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "energy-supply",
@@ -2756,7 +3173,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)"
+   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "chips",
@@ -2770,12 +3188,15 @@
    "to_card": "engine",
    "facts": [
     "src-0012-F02",
-    "src-0012-F04"
+    "src-0012-F04",
+    "src-0102-F17",
+    "src-0102-F16"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)"
+   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "data",
@@ -2793,7 +3214,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)"
+   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "latency-wall",
@@ -2811,7 +3233,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)"
+   "doubt": "dbt-042: Source treats them as limits on training-run size; effect on investment is out of its scope (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "state-race",
@@ -2829,7 +3252,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "state-race",
@@ -2845,7 +3269,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "autonomous-weapons",
@@ -2863,7 +3288,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "automated-warfare",
@@ -2881,7 +3307,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "automated-warfare",
@@ -2897,7 +3324,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "state-race",
@@ -2924,7 +3352,8 @@
     "src-0053-F09",
     "src-0054-F08",
     "src-0054-F09"
-   ]
+   ],
+   "confidence": "strong"
   },
   {
    "source": "ai-cyberdefence",
@@ -3031,7 +3460,8 @@
      }
     ],
     "would_settle": "Measured productivity statistics over the next years against the two estimates (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "economy",
@@ -3051,7 +3481,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "real-world-adoption",
@@ -3068,7 +3499,10 @@
     "src-0048-F01",
     "src-0048-F08",
     "src-0048-F09",
-    "src-0051-F13"
+    "src-0051-F13",
+    "src-0068-F01",
+    "src-0068-F09",
+    "src-0072-F12"
    ],
    "against": [
     "src-0048-F03",
@@ -3079,28 +3513,35 @@
     "src-0052-F12",
     "src-0052-F13",
     "src-0052-F14",
-    "src-0052-F17"
+    "src-0052-F17",
+    "src-0066-F02",
+    "src-0066-F07",
+    "src-0066-F28",
+    "src-0071-F04",
+    "src-0071-F23"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (F03); technical feasibility does not guarantee outcomes (F06); authors mostly OpenAI staff (interpretation)",
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (F03); technical feasibility does not guarantee outcomes (F06); authors mostly OpenAI staff (interpretation); dbt-234: ILO and IMF exposure indices measure potential, not job loss; IMF and ILO authors say so themselves (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "About 80% of US workers could have at least 10% of their tasks affected by LLMs, and 19% at least half; firms that do not adopt are out-competed; some groups face falling real wages.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]",
+      "position": "About 80% of US workers could have at least 10% of their tasks affected by LLMs, and 19% at least half; firms that do not adopt are out-competed; some groups face falling real wages. Almost 40% of global employment is exposed to AI (IMF); where AI completes tasks autonomously, labour demand and wages may fall; a horse-history essay argues no economic law prevents permanent mass unemployment if AGI arrives.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]",
       "assumes": "Exposure to LLMs translates into displacement (our reading)."
      },
      {
-      "position": "Exposure does not separate augmenting from displacing work; feasibility does not guarantee automation; diffusion is slow; at one firm the tool cut staff attrition, and the study does not speak to aggregate jobs.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]",
+      "position": "Exposure does not separate augmenting from displacing work; feasibility does not guarantee automation; diffusion is slow; at one firm the tool cut staff attrition, and the study does not speak to aggregate jobs. ILO global indices (2023, 2025) find augmentation, not automation, the likely main effect, stress that exposure is not impact, and find no alarming net job loss estimate.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (our reading)."
      }
     ],
     "would_settle": "Employment and wage data for highly exposed occupations over the next years (our reading)."
-   }
+   },
+   "confidence": "contested",
+   "evidence_note": "the evidence shows exposure of jobs to AI, not lost jobs"
   },
   {
    "source": "real-world-adoption",
@@ -3116,7 +3557,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-022",
-   "doubt": "dbt-020: The paper says enfeeblement follows from dependence even when the unemployed are provided for (interpretation)"
+   "doubt": "dbt-020: The paper says enfeeblement follows from dependence even when the unemployed are provided for (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "economy",
@@ -3130,12 +3572,15 @@
     "src-0006-F03",
     "src-0051-F10",
     "src-0051-F11",
-    "src-0051-F12"
+    "src-0051-F12",
+    "src-0068-F17",
+    "src-0068-F18"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: src-0006 argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: src-0006 argued from history and economics; no new data (assumed impact)",
+   "confidence": "strong"
   },
   {
    "source": "relative-disempowerment",
@@ -3151,7 +3596,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "mass-unemployment",
@@ -3164,12 +3610,35 @@
    "from_card": "labour-shock",
    "to_card": "labour-shock",
    "facts": [
-    "src-0006-F10"
+    "src-0006-F10",
+    "src-0073-F14",
+    "src-0073-F17"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact); dbt-235: The rentier analogy is contested in the authors' own cited study: established democracies avoided the oil curse (interpretation)",
+   "against": [
+    "src-0073-F20"
+   ],
+   "confidence": "moderate",
+   "evidence_note": "applies to states without strong democratic institutions; the cited study found established democracies avoided the oil curse",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "When state and company revenue comes from AI rather than people, they lose the return on investing in people (education, public funding), weakening the tie between taxpayers and representation.",
+      "src": "[[2025-01-29-gradual-disempowerment]]; [[2025-06-01-drago-laine-the-intelligence-curse]]",
+      "assumes": "Labour-replacing AI arrives and actors follow incentives (our reading)."
+     },
+     {
+      "position": "Resource-curse evidence shows states with existing high democracy avoided becoming less democratic after oil discoveries.",
+      "src": "[[2025-06-01-drago-laine-the-intelligence-curse]]",
+      "assumes": "The oil-rent analogy carries over to AI rents (our reading)."
+     }
+    ],
+    "would_settle": "Revenue mix and public spending in economies with high AI-driven output (our reading)."
+   }
   },
   {
    "source": "tax-representation-link",
@@ -3187,7 +3656,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "states",
@@ -3206,7 +3676,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "economy",
@@ -3222,7 +3693,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "economy",
@@ -3240,7 +3712,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "culture",
@@ -3256,7 +3729,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "states",
@@ -3272,7 +3746,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "culture",
@@ -3291,7 +3766,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "economy",
@@ -3308,7 +3784,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)"
+   "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-companions",
@@ -3324,7 +3801,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-cultural-adoption",
@@ -3341,7 +3819,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "state-race",
@@ -3357,7 +3836,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "state-ai-adoption",
@@ -3373,7 +3853,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "states",
@@ -3391,7 +3872,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "state-control-of-culture",
@@ -3409,7 +3891,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "investment-and-compute",
@@ -3426,7 +3909,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "real-world-adoption",
@@ -3442,7 +3926,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "efficiency-rebound",
@@ -3459,7 +3944,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "datacentre-electricity",
@@ -3470,12 +3956,14 @@
    "from_card": "resource-draw",
    "to_card": "resource-draw",
    "facts": [
-    "src-0014-F02"
+    "src-0014-F02",
+    "src-0102-F12"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "grid-strain",
@@ -3493,7 +3981,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-040: Bottlenecks brake build-out; whether they cut investment or only delay projects is open (interpretation)"
+   "doubt": "dbt-040: Bottlenecks brake build-out; whether they cut investment or only delay projects is open (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "datacentre-electricity",
@@ -3505,12 +3994,14 @@
    "to_card": "resource-draw",
    "facts": [
     "src-0010-F07",
-    "src-0014-F04"
+    "src-0014-F04",
+    "src-0114-F25"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "strong"
   },
   {
    "source": "datacentre-electricity",
@@ -3526,7 +4017,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-057: Water figure for 2027 is a projection built on an electricity forecast (assumed impact)"
+   "doubt": "dbt-057: Water figure for 2027 is a projection built on an electricity forecast (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "power-supply-mix",
@@ -3542,7 +4034,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "power-supply-mix",
@@ -3558,7 +4051,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-039: Text read shows demand going to renewables contracts and onsite gas; the emissions step is the map's (interpretation)"
+   "doubt": "dbt-039: Text read shows demand going to renewables contracts and onsite gas; the emissions step is the map's (interpretation)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-for-climate",
@@ -3574,7 +4068,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-058: 2019 map of opportunities; no measured emission cuts (assumed impact)"
+   "doubt": "dbt-058: 2019 map of opportunities; no measured emission cuts (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-for-climate",
@@ -3609,7 +4104,8 @@
      }
     ],
     "would_settle": "Measured emission cuts from deployed AI applications, net of rebound (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "capability-progress",
@@ -3648,7 +4144,8 @@
      }
     ],
     "would_settle": "Field measures of persuasion by model generation outside the lab (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "ai-persuasion",
@@ -3683,7 +4180,8 @@
      }
     ],
     "would_settle": "Accuracy of the most persuasive deployed systems measured in real use, not only in study conditions (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "ai-persuasion",
@@ -3711,15 +4209,18 @@
    },
    "facts": [
     "src-0016-F01",
-    "src-0016-F02"
+    "src-0016-F02",
+    "src-0162-F05"
    ],
    "against": [
-    "src-0017-F01"
+    "src-0017-F01",
+    "src-0162-F23"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-051: Forecast judgement from a 2021 workshop; real-world uptake not evidenced in text read (assumed impact)"
+   "doubt": "dbt-051: Forecast judgement from a 2021 workshop; real-world uptake not evidenced in text read (assumed impact)",
+   "confidence": "contested"
   },
   {
    "source": "influence-operations",
@@ -3735,7 +4236,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "persuasion-over-accuracy",
@@ -3752,7 +4254,8 @@
    "doubt": "dbt-048: IASR states trust erosion as possible, not measured; the effect is the map's step (assumed impact)",
    "basis": "full-text",
    "decision": "dec-015",
-   "evidence_note": "our reading: the source shows persuasion gains at the cost of accuracy; the effect on trust is our step."
+   "evidence_note": "our reading: the source shows persuasion gains at the cost of accuracy; the effect on trust is our step.",
+   "confidence": "moderate"
   },
   {
    "source": "trust-erosion",
@@ -3774,12 +4277,13 @@
    "facts": [
     "src-0011-F10",
     "src-0011-F11",
-    "src-0011-F12"
+    "src-0011-F12",
+    "src-0150-F29"
    ],
    "against": [
     "src-0011-F13"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "doubt": "dbt-121: IASR text quotable from pages 50 to 100 only; critical-thinking evidence is one study and called nascent (interpretation)",
    "basis": "full-text",
    "decision": "dec-015",
@@ -3798,7 +4302,8 @@
      }
     ],
     "would_settle": "Longitudinal studies of skills before and after sustained AI use (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "ai-companions",
@@ -3810,12 +4315,16 @@
    "to_card": "cohesion",
    "facts": [
     "src-0011-F14",
-    "src-0011-F15"
+    "src-0011-F15",
+    "src-0146-F06",
+    "src-0146-F15",
+    "src-0146-F17"
    ],
    "against": [
-    "src-0011-F16"
+    "src-0011-F16",
+    "src-0146-F23"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "doubt": "dbt-123: Evidence mixed; heavy use linked to loneliness, other studies find reduced loneliness or no effect (interpretation)",
    "basis": "full-text",
    "decision": "dec-015",
@@ -3834,7 +4343,9 @@
      }
     ],
     "would_settle": "Randomised or longitudinal studies of companion use and social ties (our reading)."
-   }
+   },
+   "confidence": "contested",
+   "evidence_note": "ChatGPT affective-use facts are about a general chatbot, not companion products, and about individual socialisation rather than social cohesion: they support this arrow by analogy only."
   },
   {
    "source": "attention-limit",
@@ -3852,7 +4363,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-053: An essay resting on pre-2023 social media studies; filed as opinion (interpretation)"
+   "doubt": "dbt-053: An essay resting on pre-2023 social media studies; filed as opinion (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "influence-mitigations",
@@ -3888,7 +4400,8 @@
      }
     ],
     "would_settle": "Measured reach of influence operations with and without provenance tools (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "compute-pacing",
@@ -3906,7 +4419,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-064: A rough model estimate of delay, not evidence about investment (assumed impact)"
+   "doubt": "dbt-064: A rough model estimate of delay, not evidence about investment (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "vcad",
@@ -3922,7 +4436,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-055: Policy argument at the author's own medium confidence; no evidence VCAD leads to pacing (assumed impact)"
+   "doubt": "dbt-055: Policy argument at the author's own medium confidence; no evidence VCAD leads to pacing (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "vcad",
@@ -3938,7 +4453,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-063: \"Race to the top\" stated as a possibility; authors not confident in details (assumed impact)"
+   "doubt": "dbt-063: \"Race to the top\" stated as a possibility; authors not confident in details (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "internal-frontier-models",
@@ -3955,7 +4471,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact); dbt-061: Claim is about training a superhuman AI researcher, not internal models as such (interpretation)",
-   "evidence_note": "our reading: the source is about stealing the work of a superhuman AI researcher, not internal models as such."
+   "evidence_note": "our reading: the source is about stealing the work of a superhuman AI researcher, not internal models as such.",
+   "confidence": "weak"
   },
   {
    "source": "recipe-theft",
@@ -3972,7 +4489,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact)"
+   "doubt": "dbt-060: Forecast claim stated without evidence in the opening; whole post read 2 Dec 2026 (dec-025), no evidence found later either (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "software-overhang",
@@ -3988,7 +4506,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "weak"
   },
   {
    "source": "software-overhang",
@@ -4005,7 +4524,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "doubt": "dbt-005: The source says software progress leaks to covert projects. It does not say the recipes are stolen. (interpretation)",
-   "evidence_note": "our reading: the source says software progress leaks to covert projects; it does not say the recipes are stolen."
+   "evidence_note": "our reading: the source says software progress leaks to covert projects; it does not say the recipes are stolen.",
+   "confidence": "weak"
   },
   {
    "source": "international-coordination",
@@ -4022,7 +4542,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-067: What the authors' own plan would achieve if adopted; a design claim (dec-009: may be an assumption, not an arrow) (assumed impact)",
-   "lever": "proposed"
+   "lever": "proposed",
+   "confidence": "weak"
   },
   {
    "source": "compute-destruction-clause",
@@ -4039,7 +4560,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-068: Recommended mitigation; effect on coordination is argued (dec-009 may apply) (assumed impact)",
-   "lever": "proposed"
+   "lever": "proposed",
+   "confidence": "weak"
   },
   {
    "source": "ai-for-epistemics",
@@ -4074,7 +4596,8 @@
      }
     ],
     "would_settle": "Evidence on whether AI reasoning tools raise or lower polarisation and trust in use (our reading)."
-   }
+   },
+   "confidence": "weak"
   },
   {
    "source": "total-research-transparency",
@@ -4094,7 +4617,8 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-071: Intended effect of the proposal; racing on compute or talent not addressed (assumed impact)",
-   "lever": "proposed"
+   "lever": "proposed",
+   "confidence": "weak"
   },
   {
    "source": "alignment-research",
@@ -4129,7 +4653,8 @@
      }
     ],
     "would_settle": "A causal study of alignment techniques on oversight failures (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "capability-progress",
@@ -4148,7 +4673,8 @@
    ],
    "strength": "opinion",
    "basis": "full-text",
-   "decision": "dec-019"
+   "decision": "dec-019",
+   "confidence": "weak"
   },
   {
    "source": "mass-unemployment",
@@ -4159,12 +4685,16 @@
    "from_card": "labour-shock",
    "to_card": "power-concentration",
    "facts": [
-    "src-0013-F01"
+    "src-0013-F01",
+    "src-0073-F10",
+    "src-0073-F11",
+    "src-0073-F22"
    ],
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-044: Problem profile arguing a case; mechanisms stated as likely, not evidenced (assumed impact)"
+   "doubt": "dbt-044: Problem profile arguing a case; mechanisms stated as likely, not evidenced (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "state-ai-adoption",
@@ -4180,7 +4710,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-044: Problem profile arguing a case; mechanisms stated as likely, not evidenced (assumed impact)"
+   "doubt": "dbt-044: Problem profile arguing a case; mechanisms stated as likely, not evidenced (assumed impact)",
+   "confidence": "weak"
   },
   {
    "source": "power-concentration",
@@ -4198,7 +4729,8 @@
    "strength": "opinion",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-046: Source says power holders entrench with AI; the return to compute spending is the map's step (interpretation)"
+   "doubt": "dbt-046: Source says power holders entrench with AI; the return to compute spending is the map's step (interpretation)",
+   "confidence": "weak"
   },
   {
    "source": "chinese-government",
@@ -4209,12 +4741,18 @@
    "from_card": "state-race",
    "to_card": "state-adoption",
    "facts": [
-    "src-0007-F01"
+    "src-0007-F01",
+    "src-0078-F06",
+    "src-0078-F17",
+    "src-0078-F18",
+    "src-0092-F10",
+    "src-0103-F06"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "strong"
   },
   {
    "source": "cnaisda",
@@ -4230,7 +4768,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-029: Its domestic role is uncertain; any effect on the gap is assumed (assumed impact)"
+   "doubt": "dbt-029: Its domestic role is uncertain; any effect on the gap is assumed (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "registration-and-standards",
@@ -4277,7 +4816,8 @@
     "src-0054-F05",
     "src-0054-F12",
     "src-0054-F17"
-   ]
+   ],
+   "confidence": "contested"
   },
   {
    "source": "international-coordination",
@@ -4293,7 +4833,8 @@
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "access-limits",
@@ -4310,7 +4851,8 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)",
-   "evidence_note": "our reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours."
+   "evidence_note": "our reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours.",
+   "confidence": "moderate"
   },
   {
    "source": "industry-safety-commitments",
@@ -4356,7 +4898,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "self-replication",
@@ -4372,7 +4915,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "red-and-yellow-lines",
@@ -4388,7 +4932,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-037: Zones define this lab's deployment protocols; uptake by developers not shown (assumed impact)"
+   "doubt": "dbt-037: Zones define this lab's deployment protocols; uptake by developers not shown (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "deceptive-ais",
@@ -4404,7 +4949,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "capability-progress",
@@ -4421,7 +4967,8 @@
     "src-0050-F01",
     "src-0050-F02",
     "src-0050-F04",
-    "src-0050-F05"
+    "src-0050-F05",
+    "src-0131-F06"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -4442,7 +4989,8 @@
      }
     ],
     "would_settle": "A repeat of the red-team study with current frontier models (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "capability-progress",
@@ -4457,7 +5005,10 @@
     "src-0009-F03"
    ],
    "against": [
-    "src-0009-F02"
+    "src-0009-F02",
+    "src-0161-F01",
+    "src-0161-F04",
+    "src-0133-F03"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -4478,7 +5029,8 @@
     ],
     "would_settle": "Repeated evaluations of full-chain attacks on successive model generations (our reading)."
    },
-   "evidence_note": "our reading: the source reports cyber evaluations of models; declining safety scores is our wording, and no model crossed the cyber yellow line."
+   "evidence_note": "our reading: the source reports cyber evaluations of models; declining safety scores is our wording, and no model crossed the cyber yellow line.",
+   "confidence": "contested"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4494,7 +5046,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4511,7 +5064,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "evidence_note": "indirect (dec-007)",
-   "doubt": "dbt-006: The figure comes from a lab task in a study the report cites. Writing vulnerable code is a long way from cyberwarfare. (assumed impact)"
+   "doubt": "dbt-006: The figure comes from a lab task in a study the report cites. Writing vulnerable code is a long way from cyberwarfare. (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4547,7 +5101,8 @@
      }
     ],
     "would_settle": "Escalation rates of AI-advised versus human-only crisis decisions in matched war-game simulations (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4563,7 +5118,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
-   "doubt": "dbt-008: This is one small experiment on an older model, and accuracy after rewriting stands in for trust. (assumed impact)"
+   "doubt": "dbt-008: This is one small experiment on an older model, and accuracy after rewriting stands in for trust. (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4580,7 +5136,8 @@
    "basis": "full-text",
    "decision": "dec-010",
    "evidence_note": "market power over customers counts as power concentration (dec-008)",
-   "doubt": "none"
+   "doubt": "none",
+   "confidence": "moderate"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -4616,7 +5173,8 @@
      }
     ],
     "would_settle": "A test of combined models on biological planning tasks (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "real-world-adoption",
@@ -4652,7 +5210,8 @@
      }
     ],
     "would_settle": "A count of deployed AI-to-AI interactions with measured good and bad effects (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "uk-aisi",
@@ -4688,7 +5247,8 @@
      }
     ],
     "would_settle": "Whether safety institutes publish multi-agent evaluations (our reading)."
-   }
+   },
+   "confidence": "contested"
   },
   {
    "source": "data",
@@ -4697,14 +5257,16 @@
    "loops": [],
    "src": "[TAXONOMY-ONLY] [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, \"Incomplete or biased training data\" (taxonomy, no study of the link)",
    "from_card": "engine",
-   "to_card": "cultural-reliance",
+   "to_card": "discrimination",
    "facts": [
-    "src-0023-F03"
+    "src-0023-F03",
+    "src-0152-F20"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)"
+   "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)",
+   "confidence": "strong"
   },
   {
    "source": "state-ai-adoption",
@@ -4720,7 +5282,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)"
+   "doubt": "dbt-024: Argued from history and economics; no new data (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "surveillance",
@@ -4736,7 +5299,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)"
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "financial-instability",
@@ -4752,7 +5316,8 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)"
+   "doubt": "dbt-065: Definitions only; the review does not study the links (assumed impact)",
+   "confidence": "moderate"
   },
   {
    "source": "capability-progress",
@@ -4850,7 +5415,8 @@
    },
    "assumptions": [
     "src-0034-F13: rapid capability gains made in secret would be dangerous, because secrecy blocks oversight and coordination; a judgement both teams share, recorded as an assumption, not an arrow or evidence (dec-040)"
-   ]
+   ],
+   "confidence": "weak"
   },
   {
    "source": "real-world-adoption",
@@ -4913,7 +5479,259 @@
      }
     ],
     "would_settle": "Whether adoption of AI platforms is followed by measurable concentration of economic or political power among their owners, and whether accountability measures change that (our reading)."
-   }
+   },
+   "confidence": "weak"
+  },
+  {
+   "source": "ai-persuasion",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-06-15-hackenburg-ai-out-persuades-expert-humans]], p. 11, Discussion",
+   "from_card": "persuasion",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0162-F17",
+    "src-0162-F19"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-073",
+   "doubt": "dbt-628: The source discusses where persuasive power could flow, not measured concentration (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "local-opposition",
+   "target": "investment-and-compute",
+   "type": "constrains",
+   "loops": [],
+   "src": "[[2026-11-10-maiei-state-of-ai-ethics-report-volume-8]], s9.4",
+   "from_card": "resource-draw",
+   "to_card": "engine",
+   "facts": [
+    "src-0114-F30",
+    "src-0102-F13"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-073",
+   "doubt": "dbt-630: Blocked or delayed projects are counted; the effect on total compute investment is not measured (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "investment-and-compute",
+   "target": "ai-divide",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4",
+   "from_card": "engine",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0137-F18",
+    "src-0137-F14"
+   ],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-079",
+   "doubt": "dbt-633: The text gives two shares of world population for Africa (15% and 18%) and relays the data-centre figure second-hand (interpretation)",
+   "confidence": "weak"
+  },
+  {
+   "source": "ai-divide",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1",
+   "from_card": "power-concentration",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0145-F10"
+   ],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-079",
+   "doubt": "dbt-641: The source speaks of a widening inequality gap between economies; reading it as concentration of power is ours (interpretation)",
+   "confidence": "weak"
+  },
+  {
+   "source": "ai-divide",
+   "target": "biased-outputs",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2024-07-01-african-union-continental-ai-strategy]], Executive Summary",
+   "from_card": "power-concentration",
+   "to_card": "discrimination",
+   "facts": [
+    "src-0137-F01"
+   ],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-632: The African Union states its own strategy: risk claims are asserted as policy framing (interpretation)",
+   "confidence": "weak"
+  },
+  {
+   "source": "real-world-adoption",
+   "target": "personal-data-exploitation",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5",
+   "from_card": "engine",
+   "to_card": "privacy",
+   "facts": [
+    "src-0051-F16",
+    "src-0166-F02"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-642: The source names monetising personal data as an industry priority, not measured harm (interpretation)",
+   "confidence": "strong"
+  },
+  {
+   "source": "ai-divide",
+   "target": "personal-data-exploitation",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-01-world-bank-digital-progress-and-trends-report]]; [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.8",
+   "from_card": "power-concentration",
+   "to_card": "privacy",
+   "facts": [
+    "src-0070-F21",
+    "src-0145-F25"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-643: Both sources describe exposure risk from foreign data centres, not observed breaches (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "personal-data-exploitation",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]]; [[2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai]]",
+   "from_card": "privacy",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0076-F19",
+    "src-0032-F11"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-644: Covers workplace monitoring shifting power to employers; one research source plus one opinion piece (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "data",
+   "target": "uncompensated-creative-work",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2024-12-17-uk-government-copyright-and-ai-consultation]], paras 42 to 43; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5",
+   "from_card": "engine",
+   "to_card": "copyright",
+   "facts": [
+    "src-0168-F05",
+    "src-0166-F02"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-662: Both describe training practice and consent; neither measures how much creative work is used (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "uncompensated-creative-work",
+   "target": "mass-unemployment",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65",
+   "from_card": "copyright",
+   "to_card": "labour-shock",
+   "facts": [
+    "src-0167-F12",
+    "src-0167-F13"
+   ],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-663: Market dilution for creators is argued, not measured; creative livelihoods are a narrow part of mass unemployment (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "uncompensated-creative-work",
+   "target": "power-concentration",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 75; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.6; [[2024-12-17-uk-government-copyright-and-ai-consultation]], para 43",
+   "from_card": "copyright",
+   "to_card": "power-concentration",
+   "facts": [
+    "src-0167-F19",
+    "src-0166-F19",
+    "src-0168-F07"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-081",
+   "doubt": "dbt-664: Value capture by large AI firms is argued from licensing costs and value sharing, not measured (interpretation)",
+   "confidence": "strong"
+  },
+  {
+   "source": "capability-progress",
+   "target": "deepfakes",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1",
+   "from_card": "engine",
+   "to_card": "persuasion",
+   "facts": [
+    "src-0166-F26",
+    "src-0166-F33"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-082",
+   "doubt": "dbt-667: The report shows fakes are hard to spot, not that better models raise the volume of harm (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "deepfakes",
+   "target": "influence-operations",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.2",
+   "from_card": "persuasion",
+   "to_card": "persuasion",
+   "facts": [
+    "src-0166-F40",
+    "src-0166-F36"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-082",
+   "doubt": "dbt-668: The sharing study is one experiment; the report records that distribution, not content, may be the bottleneck (interpretation)",
+   "confidence": "moderate"
+  },
+  {
+   "source": "deepfakes",
+   "target": "biased-outputs",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.1.1",
+   "from_card": "persuasion",
+   "to_card": "discrimination",
+   "facts": [
+    "src-0166-F29",
+    "src-0166-F30"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-082",
+   "doubt": "dbt-669: The 96% figure comes from a single 2019 study the report cites (interpretation)",
+   "confidence": "moderate"
   }
  ],
  "loops": {
@@ -5036,6 +5854,111 @@
   "src-0060": "Karvonen, 2025",
   "src-0061": "silentbob, 2026",
   "src-0062": "Kapoor and Narayanan, 2026",
-  "src-0063": "AI Index, 2025"
+  "src-0063": "AI Index, 2025",
+  "src-0064": "Can displaced labor be retrained? Evidence from quasi-random assignment to Trade Adjustment Assistance (Hyman)",
+  "src-0065": "OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic",
+  "src-0066": "Gmyrek, Berg and Bescond, 2023",
+  "src-0067": "Can we have pro-worker AI? (MIT policy memo)",
+  "src-0068": "Cazzaniga et al., 2024",
+  "src-0069": "Mind the AI Divide: Shaping a Global Perspective on the Future of Work",
+  "src-0070": "World Bank, 2025",
+  "src-0071": "Gmyrek et al., 2025",
+  "src-0072": "Tim H, 2025",
+  "src-0073": "Drago and Laine, 2025",
+  "src-0074": "Lessons from past trade adjustment policies to support displaced workers in the era of artificial intelligence (Equitable Growth)",
+  "src-0075": "An evidence review of worker retraining (Roodman and Massenkoff, Anthropic)",
+  "src-0076": "Acemoglu, Autor and Johnson, 2026",
+  "src-0077": "Data Workers' Inquiry",
+  "src-0078": "New Generation Artificial Intelligence Development Plan (国务院关于印发新一代人工智能发展规划的通知)",
+  "src-0079": "UAE National Strategy for Artificial Intelligence 2031",
+  "src-0080": "Dialogue with Liu Cixin: Is artificial intelligence a new human race?",
+  "src-0081": "Near-term Worries and Long-term Concerns of the Artificial Intelligence Revolution: An Analysis of Ethics and Ontology",
+  "src-0082": "Intelligence needs to be driven by mind, achieving a dynamic balance between mind and principle",
+  "src-0083": "Interim Measures for the Management of Generative Artificial Intelligence Services (生成式人工智能服务管理暂行办法)",
+  "src-0084": "Global AI Governance Initiative",
+  "src-0085": "IDAIS-Beijing consensus statement",
+  "src-0086": "China's Views on AI Safety Are Changing, Quickly",
+  "src-0087": "Artificial Intelligence Safety Commitments (China AI Industry Alliance)",
+  "src-0088": "AI Safety in China #19",
+  "src-0089": "Promising Topics for U.S.-China Dialogues on AI Risks and Governance",
+  "src-0090": "Super Co-alignment of Human and AI for Sustainable Symbiotic Society",
+  "src-0091": "IDAIS-Shanghai consensus statement",
+  "src-0092": "Global AI Governance Action Plan",
+  "src-0093": "How China Sees AI Safety",
+  "src-0094": "How China Views AI Risks and What to do About Them",
+  "src-0095": "MeitY Unveils India AI Governance Guidelines under IndiaAI Mission",
+  "src-0096": "Plural intelligence: Chinese philosophy, intercultural semantics, and the future of AI",
+  "src-0097": "Why a 500-Year-Old Chinese Philosopher Just Changed How We Train AI",
+  "src-0098": "Why the West Fears AI and China Doesn’t",
+  "src-0099": "What’s left for us after AI? China’s thinkers have very different answers",
+  "src-0100": "Chinese Perspectives on AI Safety",
+  "src-0101": "AI Safety Governance Framework 2.0",
+  "src-0102": "USCC, 2026",
+  "src-0103": "State of AI Safety in China (2026)",
+  "src-0104": "China first to ratify the agreement establishing the World AI Cooperation Organization (MFA regular press conference, 9 November 2026)",
+  "src-0105": "Secretary-General remarks to the Security Council open debate: Conflict resolution in an era of rapid technological change",
+  "src-0106": "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services",
+  "src-0107": "System Card: Claude Opus 5.5",
+  "src-0108": "Preparedness Framework, Version 2",
+  "src-0109": "Addressing Remote Access to Advanced Semiconductors (interim final rule, 91 FR 74970)",
+  "src-0110": "Complaint: The People of the State of California v. OpenAI Foundation and OpenAI Group PBC (Attorney General Bonta, cybersecurity incidents)",
+  "src-0111": "CMA statement on UK launch of Meta Muse",
+  "src-0112": "DRCF Joint Letter on Personal AI Agents sent to the Chancellor, Secretary of State for Digital, Culture, Media and Sport, Secretary of State for Business, Innovation, Science and Trade and the Minister for AI",
+  "src-0113": "Assessing the carbon emissions and energy consumption of US hyperscale data centres",
+  "src-0114": "MAIEI, 2026",
+  "src-0115": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
+  "src-0116": "An ordinance to amend Chapter 27, Article 4 and Article 9 of the Code of DeKalb County, Georgia, to add regulations for data centers (draft)",
+  "src-0117": "CAISI Evaluation of DeepSeek V4 Pro",
+  "src-0118": "MOFCOM and General Administration of Customs Announcement No. 63 of 2026: decision to impose export controls on certain legged-robot items",
+  "src-0119": "AI Safety in 2026 and Beyond: Recommendations for Legislative Enhancements to California's AI Safety Laws",
+  "src-0120": "Executive Order 14363: Launching the Genesis Mission",
+  "src-0121": "Letter from the House Select Committee on the Chinese Communist Party to the Secretary of Commerce on a rolling technology threshold",
+  "src-0122": "METR, 2026",
+  "src-0123": "OpenAI, 2026",
+  "src-0124": "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China",
+  "src-0125": "Attorney General Bonta Serves Investigative Subpoena on Nvidia",
+  "src-0126": "Why s-risks are the worst existential risks, and how to prevent them",
+  "src-0127": "Anatomy of an AI System",
+  "src-0128": "80,000 Hours: What are the most pressing world problems? (problem profiles index)",
+  "src-0129": "The longtermist AI governance landscape: a basic overview",
+  "src-0130": "What would a compute monitoring plan look like? [Linkpost]",
+  "src-0131": "Propaganda or Science: A Look at Open Source AI and Bioterrorism Risk",
+  "src-0132": "My techno-optimism [By Vitalik Buterin]",
+  "src-0133": "The Offense-Defense Balance Rarely Changes",
+  "src-0134": "Deep atheism and AI risk",
+  "src-0135": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
+  "src-0136": "Access to powerful AI might make computer security radically easier",
+  "src-0137": "African Union, 2024",
+  "src-0138": "Liability regimes for AI",
+  "src-0139": "Governing AI for Humanity: Final Report",
+  "src-0140": "Video and transcript of presentation on Otherness and control in the age of AGI",
+  "src-0141": "How I became 'collapse aware'",
+  "src-0142": "Analysis of Global AI Governance Strategies",
+  "src-0143": "The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race",
+  "src-0144": "AI Risk Ontology (AIRO)",
+  "src-0145": "Government of Kenya, 2025",
+  "src-0146": "Early methods for studying affective use and emotional well-being on ChatGPT",
+  "src-0147": "80,000 Hours: Gradual disempowerment (problem profile)",
+  "src-0148": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
+  "src-0149": "The Age of AI in the Life Sciences: Benefits and Biosecurity Considerations (National Academies, 2025)",
+  "src-0150": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "src-0151": "'AI for societal uplift' as a path to victory",
+  "src-0152": "Chen et al., 2025",
+  "src-0153": "80,000 Hours: Using AI to enhance societal decision making (problem profile)",
+  "src-0154": "100 Things to Do Now You Are Collapse-Aware",
+  "src-0155": "Use of generative AI chatbots and wellness applications for mental health (APA health advisory)",
+  "src-0156": "New Report: An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
+  "src-0157": "Revealing the details of how OpenAI agents hacked Hugging Face",
+  "src-0158": "AI found 12 of 12 OpenSSL zero-days (while curl cancelled its bug bounty)",
+  "src-0159": "How AI could create the world's biggest problems",
+  "src-0160": "We need more diversity in epistemics, worldviews & ways of knowing to tackle AI risk effectively",
+  "src-0161": "Models finding software vulnerabilities is not the primary source of cybersecurity risk",
+  "src-0162": "Hackenburg et al., 2026",
+  "src-0163": "Trustworthy artificial intelligence in the public sector (OECD Trust Survey 2026, chapter 5)",
+  "src-0164": "Mapping the risks and challenges of using AI for citizen participation (OECD, chapter 3)",
+  "src-0165": "The Introduction to Effective Altruism Handbook (EA Forum)",
+  "src-0166": "International AI Safety Report, 2025",
+  "src-0167": "US Copyright Office, 2025",
+  "src-0168": "UK government, 2024"
  }
 }
