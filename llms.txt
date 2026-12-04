@@ -1,6 +1,6 @@
 # The AI Safety Map — resources.aieutics.com/ai-safety-map
 
-> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, split into model progress and real-world adoption, which spreads through eight transmission channels into seven systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
+> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races (between AI labs, and between states) drive one compute and capability engine, split into model progress and real-world adoption, which spreads through ten transmission channels into eight systemic outcomes. Reinforcing loops carry effects back up to the races; brakes and levers slow them. Every link and figure cites its source; links no source supports are marked [UNSOURCED] rather than hidden. Single static page, client-side only.
 
 Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cited works and quoted passages keep their own terms. We ask that it not be used for AI model training; see /robots.txt. Citation is welcome when the citation string below is preserved.
 
@@ -54,6 +54,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 
 - [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): a one-page canvas for funders and programme teams screening AI safety initiatives. Four columns (Problem, Added value, Initiative, System effects) across Vision, Strategy, Organisation and Field rows; 16 numbered prompts covering target risk, aimed impact, upstream drivers, downstream effects, feedback loops and evidence. Printable at A3 landscape.
 - Ripple Canvas worked example: withdrawn for revision on 4 December 2026.
+- [How to fill the Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/guide/): one prompt per box, and a prompt for checking a filled canvas against the map with an AI assistant.
 - Cite as: Ripple Canvas | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/ripple-canvas/ | resources.aieutics.com
 
 ## Citation
