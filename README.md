@@ -72,7 +72,7 @@ A gap tells you where the evidence stops, so the gaps stay visible. Known blind 
 |---|---|
 | `index.html` | The map: one static page, client-side only, data embedded |
 | `map-v3.json` | The map data: nodes, cards, edges, loops, sources and the passage each link cites |
-| `ripple-canvas/` | The Ripple Canvas , its guide and a worked example |
+| `ripple-canvas/` | The Ripple Canvas, its guide and a worked example |
 | `uk-interest-map/` | UK search and YouTube demand per card |
 | `search-topics/` | Earlier copy of the UK Interest Map |
 | `llms.txt` | Summary for language-model crawlers |
