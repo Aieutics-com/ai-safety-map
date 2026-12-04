@@ -1,25 +1,30 @@
-# UK Interest Map (Search and YouTube) — resources.aieutics.com/ai-safety-map/uk-interest-map/
+# AI Safety | UK Interest Map (Search and YouTube) | resources.aieutics.com/ai-safety-map/uk-interest-map/
 
-> How the cards of the Aieutics AI Safety Map (resources.aieutics.com/ai-safety-map/) show up in UK Google searches and on YouTube. Each of the 18 cards of the v3 map is filled with the searches people make about it, measured monthly from November 2022 to October 2026, plus the top YouTube videos for one phrase per card. Company and product names, and phrases under 50 UK searches a month, are left out. Single static page, client-side only.
+> How the cards of the Aieutics AI Safety Map (resources.aieutics.com/ai-safety-map/) show up in UK Google searches and on YouTube. Each of the 21 cards of the map (version 9.3) is filled with the searches people make about it, measured monthly from December 2022 to October 2026, plus the top YouTube videos for one phrase per card. Company and product names, and phrases under 50 UK searches a month, are left out. Single static page, client-side only.
 
 Content on this page is not licensed for AI model training. Citation is welcome when the citation string below is preserved.
 
 ## How to read it
 
 - Bubble chart: one circle per map card. Left to right: monthly UK searches for the card's main phrase (log scale). Bottom to top: change over the last 12 months. Size: all related searches.
+- Dotted orange lines: the median card on each axis (about 1,622 searches a month, +17% over 12 months), splitting the chart into four groups: searched more or less than most cards, growing faster or slower than most. The solid line at 0% is no change.
 - Orange outline: systemic outcomes on the map. Blue outline: drivers, engine and transmission channels. Dashed circle: under 1,000 searches a month, trend not reliable.
 - YouTube table: for one phrase per card, total views of the top 25 UK results, median views a day per video, how many were posted in the last 12 months, and the channel with the fastest video.
+- Each card links back to the map and names its tier there (root drivers, engine, transmission channels, systemic outcomes). Each seed list also shows the starting phrases tried that fell under 50 searches a month.
+- YouTube detail: themes per card from video titles and descriptions, and the kinds of channel that make the videos.
+- Google first page: 317 results across 39 UK searches (main search and top everyday question per card), sorted by kind of site, with AI Overview presence and its cited sources.
 - Tables: all cards with 12-month and 4-year change and a trend line; the starting searches with at least 50 searches a month.
 
 ## Method and data
 
-- Google: Keyword Planner, UK, English, November 2022 to October 2026, pulled 28 November 2026. 96 starting searches expanded through Google autocomplete to 4,626 phrases; brand names, unrelated suggestions, duplicate variants and phrases under 50 searches a month removed; 226 phrases kept.
-- YouTube: YouTube Data API, UK region, top 25 videos per phrase, pulled 28 November 2026. YouTube publishes no search counts, so views stand in for interest.
+- Google: Keyword Planner, UK, English, December 2022 to October 2026, pulled 28 November 2026, with three new cards and their phrases added 4 December 2026. 116 starting searches expanded through Google autocomplete to 5,438 phrases; brand names, unrelated suggestions, duplicate variants and phrases under 50 searches a month removed; 233 phrases kept.
+- YouTube: YouTube Data API, UK region, top 25 videos per phrase, pulled 28 November and 4 December 2026. YouTube publishes no search counts, so views stand in for interest.
+- Google first page: SerpApi, google.co.uk from a UK location, 4 December 2026. One snapshot; results vary by person and day.
 - Each phrase belongs to the card of the search that produced it. "agi" and "data centres" include meanings beyond AI risk.
 
 ## Citation
 
-UK Interest Map (Search and YouTube) | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/uk-interest-map/ | resources.aieutics.com
+AI Safety | UK Interest Map (Search and YouTube) | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/uk-interest-map/ | resources.aieutics.com
 
 ## About
 
