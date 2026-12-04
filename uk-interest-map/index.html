@@ -214,13 +214,15 @@ summary{color:var(--fg)}
       <li>News: Irish News, Fortune (28 Sep 2026), Al Jazeera (23 Sep 2026), K24; read 28 November 2026.</li><li>&ldquo;agi&rdquo; also catches non-AI meanings and &ldquo;data centres&rdquo; includes local and job searches, so those two circles are larger than the concern behind them.</li><li>Google first page: SerpApi, google.co.uk from a UK location, 39 searches on 4 December 2026. Each site&#39;s kind was set from its address. YouTube themes and channel kinds: from titles, descriptions and channel descriptions, checked by hand.</li>
       <li>Each step to the right is ten times more searches. Google sometimes gives close variants one shared figure; identical figures are counted once.</li>
     </ul></div>
-    <div class="card" id="ai-use" style="grid-column:1/-1"><h2>AI tools helped build this page, and I am responsible for what it says</h2>
-<ul>
+    <details class="card aiuse" id="ai-use" style="grid-column:1/-1"><summary><h2>AI tools helped build this page, and I am responsible for what it says</h2></summary>
+<ul style="margin-top:12px">
 <li><b>Starting searches.</b> AI (Anthropic's Claude) drafted the starting searches for each card from the map's own wording and from everyday questions. I checked them against the cards.</li>
 <li><b>Data.</b> Scripts pull the figures from Google Keyword Planner, the YouTube Data API and SerpApi. No AI produces or changes a number.</li>
 <li><b>Sorting.</b> AI agents sorted YouTube channels by kind and angle, and counted video themes from titles and descriptions. Websites on Google's first page are sorted by fixed rules on their address. Samples were checked by hand: two of 368 channels were corrected, and 16 of 20 randomly chosen phrases fit their card.</li>
 <li><b>Writing.</b> AI drafted the findings. Every figure was checked against the data files, and I chose and edited the readings.</li>
-</ul></div>
+</ul></details>
+<style>.aiuse{border-bottom:1px solid var(--border)}.aiuse summary{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0}.aiuse summary::-webkit-details-marker{display:none}.aiuse summary::after{content:"+";font:500 18px var(--mono);color:var(--accent)}.aiuse[open] summary::after{content:"\2212"}.aiuse summary h2{margin:0}</style>
+<script>(function(){const d=document.getElementById('ai-use');const o=()=>{if(location.hash==='#ai-use'){d.open=true;d.scrollIntoView()}};document.querySelectorAll('a[href="#ai-use"]').forEach(a=>a.addEventListener('click',()=>{d.open=true}));window.addEventListener('hashchange',o);o()})();</script>
 
   </section>
   <footer>Prepared by Alexandra Najdanovic | Aieutics · Made with AI tools under my review: <a href="#ai-use">how AI was used</a> · &copy; 2026 Alexandra Najdanovic, Aieutics. Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license">CC BY-NC-ND 4.0</a>. Internal use by organisations is permitted; use in paid client work or resale requires a licence: <a href="https://www.aieutics.com">contact us</a>. Search data from Google Keyword Planner, the YouTube Data API and SerpApi; cited sources remain their authors&#39;. Visits are counted with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>: no cookies, nothing that identifies you; to opt out, block goatcounter.com in your browser. Machine-readable summary: <a href="llms.txt">llms.txt</a>.</footer>
