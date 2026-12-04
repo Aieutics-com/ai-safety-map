@@ -3,7 +3,7 @@
 A cited sense-making map of how AI risks spread. Two races, between AI labs and between states, drive one compute and capability engine. Its effects travel through eight channels into seven systemic outcomes, and reinforcing loops carry them back up to the races. Every link and figure cites its source; links no source supports are marked `[UNSOURCED]` rather than hidden.
 
 - Live map: https://resources.aieutics.com/ai-safety-map/
-- Ripple Canvas, a one-page screening tool built on the map: https://resources.aieutics.com/ai-safety-map/ripple-canvas/ ([worked example](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/))
+- Ripple Canvas, a one-page screening tool built on the map: https://resources.aieutics.com/ai-safety-map/ripple-canvas/
 - UK Interest Map, how each card shows up in UK search and YouTube demand: https://resources.aieutics.com/ai-safety-map/uk-interest-map/
 
 By Alexandra Najdanovic, Aieutics. A side project and a work in progress.
@@ -72,7 +72,7 @@ A gap tells you where the evidence stops, so the gaps stay visible. Known blind 
 |---|---|
 | `index.html` | The map: one static page, client-side only, data embedded |
 | `map-v3.json` | The map data: nodes, cards, edges, loops, sources and the passage each link cites |
-| `ripple-canvas/` | The Ripple Canvas and its worked example |
+| `ripple-canvas/` | The Ripple Canvas (worked example withdrawn for revision, 4 Dec 2026) |
 | `uk-interest-map/` | UK search and YouTube demand per card |
 | `search-topics/` | Earlier copy of the UK Interest Map |
 | `llms.txt` | Summary for language-model crawlers |

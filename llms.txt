@@ -53,7 +53,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 ## Companion: Ripple Canvas
 
 - [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): a one-page canvas for funders and programme teams screening AI safety initiatives. Four columns (Problem, Added value, Initiative, System effects) across Vision, Strategy, Organisation and Field rows; 16 numbered prompts covering target risk, aimed impact, upstream drivers, downstream effects, feedback loops and evidence. Printable at A3 landscape.
-- [Worked example](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/): the canvas filled for an illustrative initiative (Compute Ledger, a verified compute-allocation disclosure pilot), every claim cited to the map's sources and gaps marked [UNSOURCED].
+- Ripple Canvas worked example: withdrawn for revision on 4 December 2026.
 - Cite as: Ripple Canvas | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/ripple-canvas/ | resources.aieutics.com
 
 ## Citation
