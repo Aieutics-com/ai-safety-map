@@ -1,5 +1,5 @@
 {
- "version": 9.3,
+ "version": 9.4,
  "bridges": [
   "How the races reach the engine: both pour money into compute, and capability gains feed the race back (R1, R2).",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -862,6 +862,266 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "",
+   "kind": ""
+  },
+  "2024-07-02-google-2024-environmental-report": {
+   "short": "Google, 2024",
+   "full": "Google (2024). 2024 Environmental Report. Google LLC.",
+   "url": "https://www.gstatic.com/gumdrop/sustainability/google-2024-environmental-report.pdf",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-07-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-06-11-data-center-watch-2023-q1-2025": {
+   "short": "Data Center Watch, 2025",
+   "full": "Data Center Watch (2025). $64 billion of data center projects have been blocked or delayed amid local opposition (2023 to Q1 2025).",
+   "url": "https://www.datacenterwatch.org/",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-06-11",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-04-10-iea-energy-and-ai-energy-security": {
+   "short": "IEA, 2025b",
+   "full": "International Energy Agency (2025). Energy and AI: AI and energy security. IEA, Paris. CC BY 4.0.",
+   "url": "https://www.iea.org/reports/energy-and-ai/ai-and-energy-security",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-04-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2023-11-28-luccioni-power-hungry-processing": {
+   "short": "Luccioni et al., 2024",
+   "full": "Luccioni, A. S., Jernite, Y. and Strubell, E. (2024). Power hungry processing: watts driving the cost of AI deployment? ACM FAccT 2024. arXiv:2311.16863.",
+   "url": "https://arxiv.org/abs/2311.16863",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2023",
+   "published": "2023-11-28",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-10-01-shift-project-ai-data-computing-infrastructures": {
+   "short": "The Shift Project, 2025",
+   "full": "The Shift Project (2025). AI, data and computing: shaping infrastructures for a decarbonised world. Paris.",
+   "url": "https://theshiftproject.org/en/publications/al-data-and-computing-shaping-infrastructures-for-a-decarbonised-world/",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-10-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-06-01-sipri-military-ai-nuclear-escalation-risk": {
+   "short": "SIPRI, 2025",
+   "full": "Chernavskikh, V. and Palayer, J. (2025). Impact of military artificial intelligence on nuclear escalation risk. SIPRI Insights on Peace and Security 2025/06. Stockholm: SIPRI.",
+   "url": "https://www.sipri.org/sites/default/files/2025-06/2025_6_ai_and_nuclear_risk.pdf",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-06-01",
+   "published_basis": "month stated, day not",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-02-01-public-citizen-generative-influence": {
+   "short": "Public Citizen, 2026",
+   "full": "Tanglis, M. and O'Grady, E. (2026). Generative Influence: More than one quarter of all federal lobbyists are now lobbying on AI issues. Washington, DC: Public Citizen.",
+   "url": "https://www.citizen.org/article/generative-influence",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2026",
+   "published": "2026-02-01",
+   "published_basis": "month stated, day not",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-10-29-corporate-europe-observatory-tech-lobbying-record": {
+   "short": "Corporate Europe Observatory, 2025a",
+   "full": "Corporate Europe Observatory and LobbyControl (2025). Revealed: Tech industry now spending record €151 million on lobbying the EU. Press release, 29 October.",
+   "url": "https://corporateeurope.org/en/2025/10/revealed-tech-industry-now-spending-record-eu151-million-lobbying-eu",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-10-29",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-04-30-corporate-europe-observatory-coded-for-privileged-access": {
+   "short": "Corporate Europe Observatory, 2025b",
+   "full": "Corporate Europe Observatory and LobbyControl (2025). EU under heavy Big Tech pressure to weaken rules on advanced AI. Press release, 30 April.",
+   "url": "https://corporateeurope.org/en/2025/04/eu-under-heavy-big-tech-pressure-weaken-rules-advanced-ai",
+   "genre": "institutional-report",
+   "coverage": "summary-note",
+   "year": "2025",
+   "published": "2025-04-30",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2024-06-03-rivera-escalation-risks-language-models-military": {
+   "short": "Rivera et al., 2024",
+   "full": "Rivera, J.-P., Mukobi, G., Reuel, A., Lamparth, M., Smith, C. and Schneider, J. (2024). Escalation risks from language models in military and diplomatic decision-making. ACM FAccT 2024. arXiv:2401.03408.",
+   "url": "https://arxiv.org/abs/2401.03408",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2024",
+   "published": "2024-06-03",
+   "published_basis": "conference date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-05-07-birhane-big-ai-regulatory-capture": {
+   "short": "Birhane et al., 2026",
+   "full": "Birhane, A., Angius, R., Agnew, W., Pandit, H. J., Mitra, B., Dobbe, R. and Talat, Z. (2026). Big AI's regulatory capture: mapping industry interference and government complicity. ACM FAccT 2026. arXiv:2605.06806.",
+   "url": "https://arxiv.org/abs/2605.06806",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2026",
+   "published": "2026-05-07",
+   "published_basis": "arXiv first version",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2012-01-01-goddard-automation-bias-systematic-review": {
+   "short": "Goddard et al., 2012",
+   "full": "Goddard, K., Roudsari, A. and Wyatt, J. C. (2012). Automation bias: a systematic review of frequency, effect mediators, and mitigators. Journal of the American Medical Informatics Association, 19(1), 121-127.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751/",
+   "genre": "research-peer-reviewed",
+   "coverage": "summary-note",
+   "year": "2012",
+   "published": "2012-01-01",
+   "published_basis": "year only",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-04-16-stix-ai-behind-closed-doors": {
+   "short": "Stix et al., 2025",
+   "full": "Stix, C., Pistillo, M., Sastry, G., Hobbhahn, M., Ortega, A., Balesni, M., Hallensleben, A., Goldowsky-Dill, N. and Sharkey, L. (2025). AI Behind Closed Doors: a Primer on The Governance of Internal Deployment. Apollo Research. arXiv:2504.12170.",
+   "url": "https://arxiv.org/abs/2504.12170",
+   "genre": "paper",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-04-16",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK / Europe, per author affiliations, unverified",
+   "kind": ""
+  },
+  "2025-03-11-forethought-preparing-for-the-intelligence-explosion": {
+   "short": "MacAskill and Moorhouse, 2025",
+   "full": "MacAskill, W. and Moorhouse, F. (2025). Preparing for the Intelligence Explosion. Forethought.",
+   "url": "https://www.forethought.org/research/preparing-for-the-intelligence-explosion",
+   "genre": "forecast-model",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-03-11",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": ""
+  },
+  "2026-08-21-oleart-flores-moleon-brussels-technosolutionism": {
+   "short": "Oleart and Flores Moleón, 2026",
+   "full": "Oleart, A. and Flores Moleón, R. (2026). How Brussels reproduces Silicon Valley technosolutionism: Sociotechnical imaginaries in the EU's regulatory approach to AI (2019-2025). Internet Policy Review, 15(3). doi:10.14763/2026.3.2111.",
+   "url": "https://policyreview.info/articles/analysis/brussels-technosolutionism-sociotechnical-imaginaries",
+   "genre": "research-peer-reviewed",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-08-21",
+   "published_basis": "document date",
+   "observed_period": "2019-2025",
+   "geo": "Europe",
+   "kind": ""
+  },
+  "2026-04-02-match-act-hr8170-bill-text": {
+   "short": "H.R. 8170 (MATCH Act), 2026",
+   "full": "H.R. 8170, Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, 119th Congress, introduced 2 April 2026.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-04-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "United States",
+   "kind": ""
+  },
+  "2026-04-02-baumgartner-match-act-press-release": {
+   "short": "Baumgartner, 2026",
+   "full": "Office of Rep. Michael Baumgartner (2026). Baumgartner introduces bipartisan bill to tighten controls on sensitive chipmaking equipment. Press release, 2 April 2026.",
+   "url": "https://baumgartner.house.gov/2026/04/02/baumgartner-introduces-bipartisan-bill-to-tighten-controls-on-sensitive-chipmaking-equipment",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-04-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "United States",
+   "kind": ""
+  },
+  "2026-12-02-cisa-joint-statement-advances-cryptographic-cybersecurity-capabilities": {
+   "short": "ONCD, NSA and CISA, 2026",
+   "full": "Office of the National Cyber Director, National Security Agency and Cybersecurity and Infrastructure Security Agency (2026). Joint statement on recent advances in cryptographic and cybersecurity capabilities, 2 December 2026.",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "United States",
+   "kind": ""
+  },
+  "2026-05-22-chen-community-governance-simulation-life-history": {
+   "short": "Chen et al., 2026",
+   "full": "Chen et al. (2026). Benchmarking LLMs for Community Governance Simulation with Life-history Narratives. Renmin University of China. arXiv:2605.23783.",
+   "url": "https://arxiv.org/abs/2605.23783",
+   "genre": "paper",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-05-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "China",
+   "kind": ""
+  },
+  "2026-12-01-aisi-gpt-6-astra-solve-zero-energy-cyber-range": {
+   "short": "UK AISI, 2026",
+   "full": "UK AI Security Institute (2026). GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date. Blog and technical report.",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "United Kingdom",
    "kind": ""
   }
  },
@@ -2720,18 +2980,22 @@
    "loops": [
     "R4"
    ],
-   "src": "[[2025-01-29-gradual-disempowerment]], 5.3 and Figure 2 (economic weight turns into political influence; that wider adoption drives lobbying is interpretive). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-01-29-gradual-disempowerment]], 5.3 and Figure 2 (economic weight turns into political influence; that wider adoption drives lobbying is interpretive). Reasoning: interpretations note in the vault, 3 Dec 2026.; [[2026-02-01-public-citizen-generative-influence]], key findings (AI issue lobbying grew with the industry, US); [[2025-10-29-corporate-europe-observatory-tech-lobbying-record]], key highlights (EU tech lobbying at a record)",
    "from_card": "engine",
    "to_card": "policy-capture",
    "doubt": "dbt-012: This link was already unsourced and inferred. It could equally start from model progress. (assumed impact)",
    "facts": [
     "src-0006-F09",
-    "src-0006-F11"
+    "src-0006-F11",
+    "src-0177-F01",
+    "src-0177-F02",
+    "src-0178-F01",
+    "src-0178-F02"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
-   "confidence": "moderate",
+   "confidence": "strong",
    "reader": "Our reading: economic weight turns into political influence, and AI firms are incentivised to resist regulation; nothing ties lobbying growth to wider adoption."
   },
   {
@@ -2741,14 +3005,20 @@
    "loops": [
     "R4"
    ],
-   "src": "[[2025-01-29-gradual-disempowerment]], 5.3",
+   "src": "[[2025-01-29-gradual-disempowerment]], 5.3; [[2026-05-07-birhane-big-ai-regulatory-capture]], abstract (249 capture mechanisms in 100 news articles around the EU AI Act and AI summits); [[2025-04-30-corporate-europe-observatory-coded-for-privileged-access]] (lobbying weakened the EU General-Purpose AI Code of Practice, advocacy judgement); [[2026-02-01-public-citizen-generative-influence]] (lobbying \"throttled\" US federal regulation, advocacy judgement); [[2026-08-21-oleart-flores-moleon-brussels-technosolutionism]] (EU AI Act and Code of Practice; authors' reading and cited literature, no traced lobbying contact)",
    "from_card": "policy-capture",
    "to_card": "policy-capture",
    "facts": [
     "src-0055-F01",
     "src-0055-F06",
     "src-0055-F09",
-    "src-0055-F10"
+    "src-0055-F10",
+    "src-0181-F01",
+    "src-0179-F01",
+    "src-0177-F03",
+    "src-0185-F07",
+    "src-0185-F10",
+    "src-0185-F16"
    ],
    "against": [
     "src-0006-F11"
@@ -2756,7 +3026,7 @@
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-027: Companies are incentivised to push against regulation; success is not shown (interpretation)",
+   "doubt": "dbt-027: Companies are incentivised to push against regulation; success is not shown (interpretation); dbt-721: Oleart and Flores Moleón assert lobbying shaped the AI Act through cited literature and a close reading of three texts; no contact traced to a text change (assumed impact)",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -2864,7 +3134,7 @@
    "target": "state-race",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\" (interpretive: Trump quote shows US stance only; no statement that US government action intensifies the state race). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"Beyond Silicon Valley\" (interpretive: Trump quote shows US stance only; no statement that US government action intensifies the state race). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-11-01-uscc-2026-annual-report-to-congress]] (US export controls 'may have added to the urgency' of China's drive, while not causing it). Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-04-02-match-act-hr8170-bill-text]] and [[2026-04-02-baumgartner-match-act-press-release]] (MATCH Act, introduced: US lawmakers frame chip-tool controls as winning the AI race against China; the release says the aim is to slow China, not that controls speed its race)",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
@@ -2902,18 +3172,20 @@
    "target": "capability-progress",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\" (interpretive: shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-11-27-bluedot-the-race-to-agi]], \"AI leaders are all-in on AGI\"; [[2025-04-16-stix-ai-behind-closed-doors]], 1.2 and 3.1(b) (a company deploying AI internally to multiply its researchers could dramatically accelerate its progress)",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
-    "src-0008-F04"
+    "src-0008-F04",
+    "src-0148-F05",
+    "src-0148-F08"
    ],
-   "strength": "opinion",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-674: shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress (interpretation)",
-   "confidence": "weak",
-   "reader": "Our reading: the cited source shows internal models run months ahead and compute goes to R&D, but not that internal models speed model progress."
+   "doubt": "dbt-674: the course reading shows internal models run months ahead, not that they speed progress; dbt-720: Stix and others argue the speed-up as a possibility the authors call speculative; nothing measured (interpretation)",
+   "confidence": "moderate",
+   "reader": "Stix and others argue that a company using its own unreleased models to multiply its researchers could dramatically speed up its progress. Argued, not measured."
   },
   {
    "source": "automated-ai-rd",
@@ -2964,19 +3236,42 @@
    "loops": [
     "R7"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 (interpretive: Facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]] (more capable models lead to further acceleration of AI research, hedged); [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3 (software feedback loop; the authors give it a roughly even chance)",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
     "src-0033-F11",
-    "src-0115-F09"
+    "src-0115-F09",
+    "src-0122-F07",
+    "src-0184-F02",
+    "src-0184-F12"
    ],
-   "strength": "normative",
+   "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-692: Facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation (interpretation)",
-   "confidence": "weak",
-   "reader": "Our reading: facts show capable models automating coding and a threshold where AI automates AI research; none states that general progress drives automation."
+   "doubt": "dbt-718: METR's assessment rests on evidence Anthropic largely redacted, and on staff self-reports (assumed impact); dbt-719: Forethought states the loop as possible, not observed, with a roughly even chance (interpretation)",
+   "confidence": "moderate",
+   "reader": "METR says more capable models lead to further acceleration of AI research; Forethought describes the same feedback loop as possible but not guaranteed.",
+   "against": [
+    "src-0184-F03",
+    "src-0184-F04"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "More capable models speed up AI research itself, a feedback loop.",
+      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3",
+      "assumes": "Gains on research tasks carry over into faster real research (our reading)."
+     },
+     {
+      "position": "A self-sustaining loop is not guaranteed; the authors give it roughly even odds and expect it to level off.",
+      "src": "[[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3",
+      "assumes": "Returns to better software can fall as the easy gains are used up (our reading)."
+     }
+    ],
+    "would_settle": "Measured research speed-up at labs over several model generations, with the underlying evidence published rather than redacted."
+   }
   },
   {
    "source": "automated-ai-rd",
@@ -3269,17 +3564,22 @@
    "target": "flash-war",
    "type": "causes",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3; [[2025-06-01-sipri-military-ai-nuclear-escalation-risk]], Summary and introduction (faster AI-driven decisions may raise miscalculation and nuclear escalation risk); [[2024-06-03-rivera-escalation-risks-language-models-military]], abstract and section 5 (all five models escalated in wargame simulations; rare nuclear use; no significant de-escalation)",
    "from_card": "military-ai",
    "to_card": "flash-war",
    "facts": [
-    "src-0005-F07"
+    "src-0005-F07",
+    "src-0176-F01",
+    "src-0176-F02",
+    "src-0180-F01",
+    "src-0180-F02",
+    "src-0180-F03"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "moderate"
+   "confidence": "strong"
   },
   {
    "source": "state-race",
@@ -3308,7 +3608,7 @@
    "target": "ai-cyberwarfare",
    "type": "dampens",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-022: open question; src-0005-F08 asks whether attack or defence gains more without answering; revisit when the offence-defence and cyber-risk sources are enrolled) Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (interpretive, dec-022: open question; src-0005-F08 asks whether attack or defence gains more without answering; revisit when the offence-defence and cyber-risk sources are enrolled) Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.3 (the same capabilities let defenders find and patch vulnerabilities first; the report is unsure who gains more). Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-12-02-cisa-joint-statement-advances-cryptographic-cybersecurity-capabilities]] (US agencies hardening with AI developers to meet adversaries' use: intent, no result)",
    "from_card": "military-ai",
    "to_card": "military-ai",
    "disagreement": {
@@ -3695,18 +3995,22 @@
    "target": "lab-lobbying",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-gradual-disempowerment]], Figure 2 (lobbying)",
+   "src": "[[2025-01-29-gradual-disempowerment]], Figure 2 (lobbying); [[2026-02-01-public-citizen-generative-influence]], key findings (AI issue lobbyists a quarter of US federal lobbyists in 2025, up nearly 170 percent in three years); [[2025-10-29-corporate-europe-observatory-tech-lobbying-record]], key highlights (EU tech lobbying €151 million a year; 378 meetings in six months)",
    "from_card": "misalignment",
    "to_card": "policy-capture",
    "facts": [
     "src-0006-F09",
-    "src-0006-F11"
+    "src-0006-F11",
+    "src-0177-F01",
+    "src-0177-F02",
+    "src-0178-F01",
+    "src-0178-F02"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-026: Rest on the note's transcription of Figure 2, not the image (interpretation)",
-   "confidence": "moderate"
+   "confidence": "strong"
   },
   {
    "source": "ai-companions",
@@ -3766,7 +4070,7 @@
    "target": "states",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-29-gradual-disempowerment]], 4.3 (interpretive: Describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-01-29-gradual-disempowerment]], 4.3 (interpretive: Describes what drives states to adopt AI (competition, efficiency, control); does not state that adoption amplifies the state's power). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-05-22-chen-community-governance-simulation-life-history]] (Renmin University: a local committee can pre-test policy on simulated residents; capacity gain, not measured)",
    "from_card": "state-adoption",
    "to_card": "misalignment",
    "facts": [
@@ -3842,18 +4146,19 @@
    "target": "efficiency-rebound",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"Energy consumption per AI query has declined massively\" (new capabilities unlock energy-intensive uses) (interpretive: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"Energy consumption per AI query has declined massively\" (new capabilities unlock energy-intensive uses); [[2023-11-28-luccioni-power-hungry-processing]], abstract (general generative models cost orders of magnitude more energy per task than task-specific ones) (interpretive: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "engine",
    "to_card": "resource-draw",
    "facts": [
-    "src-0010-F03"
+    "src-0010-F03",
+    "src-0171-F01"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-695: Demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated (interpretation)",
-   "confidence": "moderate",
-   "reader": "Our reading: demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated."
+   "confidence": "strong",
+   "reader": "Our reading: demand results from efficiency gains, uptake and new capabilities together; rebound named only implicitly, adoption as a cause of rebound not isolated. Generative models cost far more energy per task than single-task ones, but wider use is not measured."
   },
   {
    "source": "efficiency-rebound",
@@ -3898,18 +4203,20 @@
    "loops": [
     "K5"
    ],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"a scramble for electricity, grid connections\" (interpretive: Energy and grid bottlenecks tightened; does not say they limit investment or compute build-out). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"a scramble for electricity, grid connections\"; [[2025-04-10-iea-energy-and-ai-energy-security]], \"Connecting data centres to electricity grids\" (grid constraints could delay around 20% of data-centre capacity planned for 2030; moratoriums on new data centres)",
    "from_card": "resource-draw",
    "to_card": "engine",
    "facts": [
-    "src-0010-F05"
+    "src-0010-F05",
+    "src-0173-F01",
+    "src-0173-F02"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
-   "doubt": "dbt-040: Bottlenecks brake build-out; whether they cut investment or only delay projects is open (interpretation)",
+   "doubt": "dbt-040: Grid limits delay projects (IEA estimate, \"could\"); whether they cut total investment or only delay it is open (interpretation)",
    "confidence": "moderate",
-   "reader": "Our reading: energy and grid bottlenecks tightened; does not say they limit investment or compute build-out."
+   "reader": "The IEA estimates grid limits could delay about 20% of data-centre capacity planned for 2030, and some places have paused new data centres."
   },
   {
    "source": "datacentre-electricity",
@@ -3970,19 +4277,21 @@
    "target": "climate",
    "type": "influences",
    "loops": [],
-   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], PPA and gas sections (emissions depend on the mix) (interpretive: Facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], PPA and gas sections (emissions depend on the mix); [[2024-07-02-google-2024-environmental-report]], \"Our ongoing work to build a sustainable future\" and \"AI's resource demands\" (emissions up 13% in 2023 on data-centre energy and supply chain, despite a 100% renewable match) (interpretive: Facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "resource-draw",
    "to_card": "climate",
    "facts": [
     "src-0014-F04",
-    "src-0014-F05"
+    "src-0014-F05",
+    "src-0169-F02",
+    "src-0169-F03"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-039: Text read shows demand going to renewables contracts and onsite gas; the emissions step is the map's (interpretation)",
-   "confidence": "moderate",
-   "reader": "Our reading: facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly."
+   "confidence": "strong",
+   "reader": "Our reading: facts give the supply mix (renewables and gas) and rising data-centre emissions; none ties emissions to the mix directly. Google ties its 13% emissions rise in 2023 to data-centre energy despite a 100% renewable match, which points the way without naming the mix."
   },
   {
    "source": "ai-for-climate",
@@ -4212,13 +4521,16 @@
    "target": "automation-bias",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2",
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.3.2; [[2012-01-01-goddard-automation-bias-systematic-review]], discussion and meta-analysis (automation bias robust across fields; wrong advice raised wrong decisions by 26%; clinical and aviation aids, before generative AI)",
    "from_card": "cultural-reliance",
    "to_card": "cultural-reliance",
    "facts": [
     "src-0011-F11",
     "src-0011-F12",
-    "src-0150-F29"
+    "src-0150-F29",
+    "src-0182-F01",
+    "src-0182-F02",
+    "src-0182-F03"
    ],
    "against": [
     "src-0011-F13"
@@ -4420,7 +4732,7 @@
    "target": "state-race",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section (interpretive: says China will probably steal recipe and weights; does not state the effect on the state race). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section (interpretive: says China will probably steal recipe and weights; does not state the effect on the state race). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-11-01-uscc-2026-annual-report-to-congress]] (distillation lets developers gain capabilities with far less time and compute).",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
@@ -4493,19 +4805,22 @@
    "target": "international-coordination",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-07-09-ai-2040-deal-decline]], Overview (interpretive: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2026-07-09-ai-2040-covert-ai-projects]], 7.1 and 7.2 (mutual compute destruction on exit makes leaving the deal very bad for both sides, which creates pressure to agree to verification and deters covert projects); earlier source kept in facts",
    "from_card": "state-race",
    "to_card": "state-race",
    "facts": [
-    "src-0025-F02"
+    "src-0025-F02",
+    "src-0029-F12",
+    "src-0029-F13",
+    "src-0029-F15"
    ],
    "strength": "forecast",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-683: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination (interpretation)",
+   "doubt": "dbt-722: a scenario model; the pressure comes from the credible threat of exit, of which compute destruction is part; the authors call key estimates speculative (interpretation)",
    "lever": "proposed",
    "confidence": "weak",
-   "reader": "Our reading: compute destruction mitigates overhang if the deal dissolves; does not state it strengthens international coordination."
+   "reader": "AI 2040 argues that because pulling out of the deal would destroy most of each side's compute, the threat of exit pressures both sides to agree to verification. A scenario argument, not observed."
   },
   {
    "source": "ai-for-epistemics",
@@ -4865,7 +5180,7 @@
    "target": "bio-chem-uplift",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.4 (best models now approach or exceed expert performance on bio benchmarks; earlier uplift studies outdated as capabilities improved; some experts argue AI makes weapons development somewhat easier).",
    "from_card": "engine",
    "to_card": "safety-erosion",
    "facts": [
@@ -4876,7 +5191,8 @@
     "src-0050-F02",
     "src-0050-F04",
     "src-0050-F05",
-    "src-0131-F06"
+    "src-0131-F06",
+    "src-0011-F45"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -4906,12 +5222,14 @@
    "target": "ai-cyberwarfare",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5 (newer models show declining safety scores on cyber offence; capability may be outpacing safety)",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction and 5 (newer models show declining safety scores on cyber offence; capability may be outpacing safety); [[2026-12-01-aisi-gpt-6-astra-solve-zero-energy-cyber-range]] (UK AISI: frontier cyber capabilities advanced faster than its predictions in 2026; one test range, safeguards off)",
    "from_card": "engine",
    "to_card": "military-ai",
    "doubt": "dbt-010: The evidence comes from model evaluations, but real harm needs attackers to use the models, so this could start from adoption. (interpretation)",
    "facts": [
-    "src-0009-F03"
+    "src-0009-F03",
+    "src-0195-F05",
+    "src-0195-F15"
    ],
    "against": [
     "src-0009-F02",
@@ -4981,11 +5299,12 @@
    "target": "flash-war",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 \"Military Domains\", case study 3; 3.4.2 \"Feedback Loops\"; 3.5.2 (LLMs controlling nation-states escalated in war games) (interpretive: LLMs escalate in war games; flash war outcome and interaction-failure mechanism not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2 \"Military Domains\", case study 3; 3.4.2 \"Feedback Loops\"; 3.5.2 (LLMs controlling nation-states escalated in war games); [[2024-06-03-rivera-escalation-risks-language-models-military]], abstract (eight model-run nations developed arms-race dynamics) (interpretive: LLMs escalate in war games; flash war outcome and interaction-failure mechanism not stated). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "flash-war",
    "facts": [
-    "src-0004-F04"
+    "src-0004-F04",
+    "src-0180-F02"
    ],
    "against": [
     "src-0004-F08"
@@ -5311,18 +5630,20 @@
    "target": "investment-and-compute",
    "type": "constrains",
    "loops": [],
-   "src": "[[2026-11-10-maiei-state-of-ai-ethics-report-volume-8]], s9.4",
+   "src": "[[2026-11-10-maiei-state-of-ai-ethics-report-volume-8]], s9.4; [[2025-06-11-data-center-watch-2023-q1-2025]], executive summary ($18 billion blocked, $46 billion delayed, US, 2023 to early 2025)",
    "from_card": "resource-draw",
    "to_card": "engine",
    "facts": [
     "src-0114-F30",
-    "src-0102-F13"
+    "src-0102-F13",
+    "src-0172-F01",
+    "src-0172-F02"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-073",
    "doubt": "dbt-630: Blocked or delayed projects are counted; the effect on total compute investment is not measured (interpretation)",
-   "confidence": "moderate"
+   "confidence": "strong"
   },
   {
    "source": "investment-and-compute",
@@ -5601,6 +5922,33 @@
     }
    ],
    "would_settle": "A track record: whether published AI forecasts, scored against what happened, beat simple baselines (our reading)."
+  },
+  {
+   "key": "method:climate-yardstick",
+   "title": "Is AI's climate effect small or unsustainable?",
+   "status": "open",
+   "positions": [
+    {
+     "position": "Measured against all energy-sector emissions, data-centre emissions stay small, so concerns that AI accelerates climate change appear overstated.",
+     "src": "[[2025-04-10-iea-energy-and-ai-executive-summary]], \"Concerns that AI could accelerate climate change appear overstated\"",
+     "facts": [
+      "src-0014-F05",
+      "src-0014-F04"
+     ],
+     "assumes": "The right yardstick is the share of global emissions (our reading)."
+    },
+    {
+     "position": "Measured against a carbon budget for a 90% cut, data-centre growth is an additional problem, not a decarbonisation tool: more than half of their electricity comes from fossil sources.",
+     "src": "[[2025-10-01-shift-project-ai-data-computing-infrastructures]], summary, \"The data centre sector: a trajectory increasingly at odds with energy and climate goals\"",
+     "facts": [
+      "src-0175-F01",
+      "src-0175-F02",
+      "src-0175-F04"
+     ],
+     "assumes": "The right yardstick is the remaining carbon budget, so any large new source of demand counts against it (our reading)."
+    }
+   ],
+   "would_settle": "Agreement on the yardstick, not new data: both sources report fossil fuels supplying most data-centre electricity today (our reading)."
   }
  ],
  "sids": {
@@ -5751,7 +6099,7 @@
   "src-0145": "Government of Kenya, 2025",
   "src-0146": "Early methods for studying affective use and emotional well-being on ChatGPT",
   "src-0147": "80,000 Hours: Gradual disempowerment (problem profile)",
-  "src-0148": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
+  "src-0148": "Stix et al., 2025",
   "src-0149": "The Age of AI in the Life Sciences: Benefits and Biosecurity Considerations (National Academies, 2025)",
   "src-0150": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
   "src-0151": "'AI for societal uplift' as a path to victory",
@@ -5771,6 +6119,37 @@
   "src-0165": "The Introduction to Effective Altruism Handbook (EA Forum)",
   "src-0166": "International AI Safety Report, 2025",
   "src-0167": "US Copyright Office, 2025",
-  "src-0168": "UK government, 2024"
+  "src-0168": "UK government, 2024",
+  "src-0169": "Google, 2024",
+  "src-0170": "Measuring the environmental impacts of artificial intelligence compute and applications: the AI footprint",
+  "src-0171": "Luccioni et al., 2024",
+  "src-0172": "Data Center Watch, 2025",
+  "src-0173": "IEA, 2025b",
+  "src-0174": "DOE releases new report evaluating increase in electricity demand from data centers",
+  "src-0175": "The Shift Project, 2025",
+  "src-0176": "SIPRI, 2025",
+  "src-0177": "Public Citizen, 2026",
+  "src-0178": "Corporate Europe Observatory, 2025a",
+  "src-0179": "Corporate Europe Observatory, 2025b",
+  "src-0180": "Rivera et al., 2024",
+  "src-0181": "Birhane et al., 2026",
+  "src-0182": "Goddard et al., 2012",
+  "src-0184": "MacAskill and Moorhouse, 2025",
+  "src-0185": "Oleart and Flores Moleón, 2026",
+  "src-0186": "Bank Negara Malaysia: Feedback Statement on AI in the Malaysian Financial Sector",
+  "src-0187": "H.R. 8170 (MATCH Act), 2026",
+  "src-0188": "Baumgartner, 2026",
+  "src-0189": "ASML reports EUR 8.8 billion total net sales and EUR 2.8 billion net income in Q1 2026 (press release)",
+  "src-0190": "ASML Q2 2026 results: video interview with CEO Christophe Fouquet and CFO Roger Dassen (transcript)",
+  "src-0191": "Draft report of the General Meeting of Shareholders of ASML Holding N.V. held on April 22, 2026",
+  "src-0192": "ASML 2025 Annual Report, strategic report section",
+  "src-0195": "UK AISI, 2026",
+  "src-0196": "ONCD, NSA and CISA, 2026",
+  "src-0197": "Concordia AI: DeepSeek V4 Pro 0813 Systemic Risk Assessment, a third-party evaluation across cyber offence, biological risks, chemical risks, harmful manipulation and loss of control",
+  "src-0198": "Kroll, Smart, Geiger and Jacobs: Unsafe at any AUC, unlearned lessons from sociotechnical disasters for responsible AI",
+  "src-0199": "Chen et al., 2026",
+  "src-0200": "Team Mirai (チームみらい): AI interview, manifesto question-answering and hearing reports (party publications)",
+  "src-0201": "Team Mirai and Digital Democracy 2030: open-source repositories (Kouchou AI broad listening, manifesto, fact-checker, funds and bills tools)",
+  "src-0202": "Team Mirai: official election result (Ministry of Internal Affairs and Communications) and the cross-party Diet-reform proposal on AI and democracy"
  }
 }
