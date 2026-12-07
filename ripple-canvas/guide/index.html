@@ -49,4 +49,17 @@ My draft: [paste]
 The initiative's own text: [paste]</pre>
 <p class="lic">© 2026 Alexandra Najdanovic, Aieutics. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Not covered: the Aieutics name and logo. Checked against map version 9.5.</p>
 </main><script data-goatcounter="https://aieutics-map.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body></html>
+<script>window.RAIL={sel:'main h2'};
+/* Section dot rail, same look as the map's tier rail (9.6): dots on the right, current one orange, names on hover. Config: window.RAIL={sel, names(optional fn)} */
+(function(){const C=window.RAIL;let nav,hs=[];
+const st=document.createElement('style');st.textContent=".tnav{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;align-items:flex-end;z-index:60}.tnav button{display:flex;align-items:center;gap:10px;background:none;border:0;padding:2px;cursor:pointer;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#FF5F1F}.tnav i{width:7px;height:7px;border-radius:50%;background:#8a8a8a;display:block}.tnav button.on i{background:#FF5F1F}.tnav b{font-weight:500;visibility:hidden;white-space:nowrap}.tnav button:hover b,.tnav button:focus-visible b{visibility:visible}@media(max-width:760px){.tnav{display:none}}";document.head.appendChild(st);
+const name=h=>(h.textContent||'').replace(/^\s*\d+[.)]\s*/,'').trim().split(/\s+/).slice(0,4).join(' ');
+function upd(){if(!nav)return;let k=0;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<innerHeight*0.4)k=i});[...nav.children].forEach((b,j)=>{b.classList.toggle('on',j===k);b.setAttribute('aria-current',j===k?'true':'false')})}
+function build(){const now=[...document.querySelectorAll(C.sel)].filter(h=>h.offsetParent);
+ if(!now.length){if(nav&&nav.style.display!=='none')nav.style.display='none';return}
+ if(nav&&now.length===hs.length&&now[0]===hs[0]){if(nav.style.display)nav.style.display='';return}
+ hs=now;nav&&nav.remove();nav=document.createElement('nav');nav.className='tnav';nav.setAttribute('aria-label','Sections');
+ hs.forEach(h=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b></b><i></i>';b.querySelector('b').textContent=name(h);b.setAttribute('aria-label','Go to '+name(h));b.onclick=()=>h.scrollIntoView({behavior:'smooth',block:'start'});nav.appendChild(b)});
+ document.body.appendChild(nav);upd()}
+addEventListener('scroll',upd,{passive:true});new MutationObserver(build).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','style','class']});build()})();
+</script></body></html>
