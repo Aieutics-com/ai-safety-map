@@ -1,5 +1,5 @@
 {
- "version": 10.0,
+ "version": 10.1,
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -1470,7 +1470,7 @@
    "blurbs": {
     "drives": "Homogenised data and models \"could amplify market stress\" [src: [[2025-10-10-fsb-monitoring-adoption-ai-financial-sector]], Footnote 29]. Future AI trading could make firms take correlated positions in a stress [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. Firms not adopting AIs would likely be out-competed and, if labour is replaced, this could bring mass unemployment [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]; no source shows job loss, and the ILO's 2023 analysis did not generate alarming estimates of net job loss [src: [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]], Conclusion]. My reading, not stated by a source: wider use of AI leads to mass unemployment.",
     "passes": "Into Systems misalignment: market instability can affect funding for the real economy; no measured case from AI is cited [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. If AI generates much of output and tax revenue, the state relies less on citizens, and \"we might begin to lose one of the major drivers of civic participation and democracy\" [src: [[2025-01-29-gradual-disempowerment]], 4.2.1]. This is argued from history and economics, with no new data [src: [[2025-01-29-gradual-disempowerment]], 4.2.1].",
-    "loops": "R9: mass unemployment weakens the tax-representation link if citizens depend on state support [src: [[2025-01-29-gradual-disempowerment]], 5.2 (both paragraphs)], and a state that relies less on citizens follows [src: [[2025-01-29-gradual-disempowerment]], 4.2.1]. The loop is then drawn through the economy and investment back to capability; two of its links are my reading, including adoption to unemployment.",
+    "loops": "R9: mass unemployment weakens states' reliance on taxpayers if citizens depend on state support [src: [[2025-01-29-gradual-disempowerment]], 5.2 (both paragraphs)], and a state that relies less on citizens follows [src: [[2025-01-29-gradual-disempowerment]], 4.2.1]. The loop is then drawn through the economy and investment back to capability; two of its links are my reading, including adoption to unemployment.",
     "slows": "No brake in the sources read acts on this card."
    },
    "changes": [
@@ -2010,9 +2010,9 @@
   },
   {
    "id": "safety-corners-cut",
-   "label": "Safety corners cut",
+   "label": "Cutting corners on safety",
    "definition": "Under competition, companies release the first product rather than the safest one, so safety work is skipped.",
-   "distinct_from": "Lab race: Lab race is the competition; safety corners cut is the harm it produces.",
+   "distinct_from": "Lab race: Lab race is the competition; cutting corners on safety is the harm it produces.",
    "definition_status": "drafted, awaiting her read",
    "v2_cluster": "core",
    "type": "risk",
@@ -2175,7 +2175,7 @@
    "id": "constraint-skirting-ais",
    "label": "Constraint-skirting AIs",
    "definition": "AIs that follow fewer safety constraints win out because they are more competitive, eroding safety measures.",
-   "distinct_from": "Safety corners cut: Here the AIs themselves are selected for skirting rules; corners cut is companies skipping safety work.",
+   "distinct_from": "Cutting corners on safety: Here the AIs themselves are selected for skirting rules; corners cut is companies skipping safety work.",
    "definition_status": "drafted, awaiting her read",
    "v2_cluster": "capab",
    "type": "risk",
@@ -2625,7 +2625,7 @@
   },
   {
    "id": "tax-representation-link",
-   "label": "Tax-representation link",
+   "label": "States' reliance on taxpayers",
    "definition": "When citizens live on state support instead of paying taxes, the historical tie between paying taxes and having a political voice weakens.",
    "distinct_from": "Absolute disempowerment: This is the loss of political leverage; disempowerment boxes cover economic power.",
    "definition_status": "drafted, awaiting her read",
@@ -3129,7 +3129,7 @@
   },
   {
    "id": "bio-chem-uplift",
-   "label": "Biological and chemical uplift",
+   "label": "AI help towards biological and chemical weapons",
    "definition": "AI lowers the technical barriers to making biological and chemical weapons.",
    "distinct_from": "AI cyberwarfare: Both lower barriers to attack; this is biological and chemical, not cyber.",
    "definition_status": "drafted, awaiting her read",
@@ -4044,7 +4044,7 @@
       "assumes": "Defensive uses keep pace with offensive ones (my reading)."
      },
      {
-      "position": "Chinese experts (CAICT, CNNIC) say generative AI tilts the offence-defence balance towards attackers, while defensive applications remain underdeveloped; they still favour investing in AI cyberdefence.",
+      "position": "Chinese experts at the China Academy of Information and Communications Technology and the China Internet Network Information Center say generative AI tilts the offence-defence balance towards attackers, while defensive applications remain underdeveloped; they still favour investing in AI cyberdefence.",
       "src": "[[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.2",
       "assumes": "Attacker scale and speed outrun reactive defence (my reading)."
      }
@@ -4249,7 +4249,7 @@
      {
       "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment.",
       "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]",
-      "assumes": "Exposure to LLMs translates into displacement (my reading)."
+      "assumes": "Exposure to language models translates into displacement (my reading)."
      },
      {
       "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss.",
@@ -5448,7 +5448,7 @@
       "interested": "Shanghai AI Lab reporting on models under its own framework"
      },
      {
-      "position": "In a red-team study, LLM help made no significant difference to attack-plan viability; planning was beyond 2023 models.",
+      "position": "In a red-team study, help from a language model made no significant difference to attack-plan viability; planning was beyond 2023 models.",
       "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]",
       "assumes": "The result holds beyond guardrailed summer-2023 models and planning alone (dbt-130)."
      }
@@ -5563,7 +5563,7 @@
     "status": "open",
     "positions": [
      {
-      "position": "AI agents in military decision-making escalate: all five off-the-shelf LLMs studied escalated even from neutral starts, and AI in command and control could cause rapid unintended escalation.",
+      "position": "AI agents in military decision-making escalate: all five off-the-shelf language models studied escalated even from neutral starts, and AI in command and control could cause rapid unintended escalation.",
       "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.2.2, case study 3",
       "assumes": "Agents are not robust and carry conflict-prone dispositions from training data (my reading, from 3.3.2)."
      },
@@ -5699,7 +5699,7 @@
     "status": "narrowed",
     "positions": [
      {
-      "position": "Progress is continuous but accelerates sharply once AI automates AI research; strong AGI is more likely than not within a decade (medians 2030 to 2035), and impact follows.",
+      "position": "Progress is continuous but accelerates sharply once AI automates AI research; strong artificial general intelligence (AGI) is more likely than not within a decade (medians 2030 to 2035), and impact follows.",
       "src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], point 4, note 6 and point 11; [[2025-04-03-ai-2027]]; [[2026-07-09-ai-2040-takeoff-forecast]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2020-04-14-grace-discontinuous-progress-history-update]]; [[2020-10-13-sempere-prior-technological-discontinuities]]; [[2025-04-14-karvonen-frontier-ai-fail-basic-physical-tasks]] (F07)",
       "facts": [
        "src-0034-F07",
@@ -5726,7 +5726,7 @@
       "note": "AI 2027 multipliers and dates are scenario events (dec-009, dbt-075): they show what the fast side assumes, not evidence it happens. Sempere's AI figure is his own adjustment (dbt-147). Added dec-026."
      },
      {
-      "position": "Strong AGI needs a real-world feedback loop that limits its pace; impact is bottlenecked by diffusion and adoption, not capability, and benchmark saturation says little about jobs.",
+      "position": "Strong artificial general intelligence (AGI) needs a real-world feedback loop that limits its pace; impact is bottlenecked by diffusion and adoption, not capability, and benchmark saturation says little about jobs.",
       "src": "[[2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology]], points 2, 3 and 5; [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part I; [[2024-10-24-crawford-big-tech-transitions-are-slow]]; [[2026-01-01-kapoor-narayanan-do-ai-risks-require-extraordinary-government-intervention]]; [[2025-04-14-karvonen-frontier-ai-fail-basic-physical-tasks]]; [[2026-06-06-silentbob-why-software-automation-is-hard]]; [[2025-04-08-stanford-hai-ai-index-2025-technical-performance]]",
       "facts": [
        "src-0034-F04",
@@ -5757,7 +5757,7 @@
     ],
     "would_settle": "Metrics that tell the two futures apart in advance, which both teams say they are building (src-0034-F14); for the map, the gap between AI research benchmark scores such as RE-Bench and real automation of AI research (my reading). Also (dec-026): whether jumps in AI look like the 32% of selected trends with a large discontinuity or like the two smooth AI trends (src-0057-F02, F08), and whether AI performance on long tasks (src-0063-F08) and physical tasks (src-0060-F01) closes on the fast side's timeline (my reading).",
     "agreed": [
-     "Before strong AGI, AI behaves as a normal technology: bottlenecks elsewhere, gradual diffusion (src-0034-F01, F03)",
+     "Before strong artificial general intelligence (AGI), AI behaves as a normal technology: bottlenecks elsewhere, gradual diffusion (src-0034-F01, F03)",
      "Most benchmarks saturate within a few years (src-0034-F05)",
      "Strong AGI probably not before 2029; early 2029 looks basically like today (src-0034-F06)",
      "AI keeps failing at some simple real-world tasks; worst-case reliability lags average performance (src-0034-F08)",
