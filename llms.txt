@@ -46,6 +46,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 9.6 (7 December 2026): a side navigation on the Cascade view, four dots for its tiers; the map data is unchanged from 9.5.
 - Version 10.0 (9 December 2026): every card and link re-checked against its facts (58 of 111 links stated by a source, 53 my reading, drawn with short dashes). The shape follows the tier rules: recipe and weight theft moved to Military AI, AI-to-AI interaction failures to Safety erosion, and Cultural reliance and Privacy became outcomes. Nine boxes with no link came off. A starting card may now feed a channel directly. Every box carries its International AI Safety Report category and an MIT category where one fits. Approach, References and Responses were rewritten.
 - Version 10.1 (9 December 2026): reference dates in words, no 1 January dates where only the year is known, and abbreviations spelt out on the Disputes tab.
+- Version 10.2 (10 December 2026): seven independent sources on Google and Meta; deceptive AIs to the oversight gap rates strong; three links now disputed (adoption to power concentration, red and yellow lines to cutting corners on safety, creative work to mass unemployment); the page names its one address for search engines and carries sharing previews.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository tags are hidden on the page until each is checked.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
 

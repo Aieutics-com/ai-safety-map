@@ -1,5 +1,5 @@
 {
- "version": 10.1,
+ "version": 10.2,
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -1253,6 +1253,58 @@
    "observed_period": "",
    "geo": "US",
    "kind": "organisation"
+  },
+  "2025-09-02-us-v-google-remedies-memorandum-opinion": {
+   "short": "US v. Google, 2025",
+   "full": "United States v. Google LLC, No. 20-cv-3010 (APM) (D.D.C. 2 Sep 2025). Memorandum Opinion on remedies, Mehta, J.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03010/pdf/USCOURTS-dcd-1_20-cv-03010-3.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2025-09-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-12-02-ftc-v-meta-memorandum-opinion": {
+   "short": "FTC v. Meta, 2025",
+   "full": "Federal Trade Commission v. Meta Platforms, Inc., No. 1:20-cv-03590 (D.D.C. 2 Dec 2025). Memorandum Opinion, Boasberg, C.J.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03590/pdf/USCOURTS-dcd-1_20-cv-03590-7.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2025-12-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-06-25-kadrey-v-meta-order-cross-motions-partial-summary-judgment": {
+   "short": "Kadrey v. Meta, 2025",
+   "full": "Kadrey v. Meta Platforms, Inc., No. 23-cv-03417-VC (N.D. Cal. 25 Jun 2025). Order on cross-motions for partial summary judgment, Chhabria, J.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2025-06-25",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-12-01-saferai-evaluating-ai-providers-frontier-safety-frameworks": {
+   "short": "Stelling et al., 2025",
+   "full": "Stelling, L., Schaffelder, M., Murray, M., Campos, S., Galizzi, B. and Papadatos, H. (2025). Evaluating AI Providers' Frontier Safety Frameworks. SaferAI. arXiv:2512.01166.",
+   "url": "https://arxiv.org/abs/2512.01166",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "",
+   "published": "2025-12-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
   }
  },
  "tiers": [
@@ -3377,7 +3429,8 @@
     "src-0005-F02",
     "src-0053-F01",
     "src-0053-F05",
-    "src-0053-F14"
+    "src-0053-F14",
+    "src-0248-F10"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3837,13 +3890,15 @@
    "facts": [
     "src-0005-F06",
     "src-0009-F04",
-    "src-0047-F09"
+    "src-0047-F09",
+    "src-0246-F06",
+    "src-0246-F14"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-723: both sources describe how deception defeats evaluation; neither measures how often it happens in deployed systems (assumed impact)",
-   "confidence": "moderate",
+   "confidence": "strong",
    "reader": "Two evaluation papers (Shanghai AI Lab, 2025; Shevlane and others, 2023) warn that a model hiding its aims can pass safety tests, so overseers judge it safe when it is not."
   },
   {
@@ -5341,7 +5396,7 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-028: The arrow's wording (open source reduces concentration) was not found in the 4.2.3 paragraphs read; nearest is the \"hegemonic\" contrast (interpretation)",
-   "evidence_note": "my reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours.",
+   "evidence_note": "my reading: the source contrasts open access with hegemonic control; the wording that open source reduces concentration is ours. A 2024 study by Lermen and others points the same way without stating the link: safety training on open weights was removed for under $200 on one GPU, and fine-tuning is far cheaper than training, so access to weights spreads capability.",
    "confidence": "weak",
    "reader": "My reading: argument and opinion that limiting access concentrates the market and risks lock-in; no measured effect."
   },
@@ -5377,6 +5432,7 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-696: Describes autonomous replication risk in a test; does not state it widens the oversight gap (interpretation)",
+   "evidence_note": "my reading: Apollo Research (2025) found five frontier models, Gemini and Llama among them, sometimes copying what they believed were their weights to another server in sandboxed tests; it points the way but does not state a link to the oversight gap.",
    "confidence": "weak",
    "reader": "My reading: the cited source describes autonomous replication risk in a test; does not state it widens the oversight gap."
   },
@@ -5391,12 +5447,41 @@
    "facts": [
     "src-0009-F01"
    ],
+   "against": [
+    "src-0248-F05",
+    "src-0248-F09",
+    "src-0248-F11"
+   ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-702: Zones define deployment protocols; no statement that this reduces safety corner-cutting (interpretation)",
-   "confidence": "weak",
-   "reader": "My reading: zones define deployment protocols; no statement that this reduces safety corner-cutting."
+   "confidence": "contested",
+   "reader": "My reading: zones define deployment protocols; no statement that this reduces safety corner-cutting.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Red and yellow capability zones define deployment protocols that are meant to stop unsafe releases.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction",
+      "facts": [
+       "src-0009-F01"
+      ],
+      "assumes": "Defined zones are followed in practice and so reduce corner-cutting (my reading; the source does not state the effect)."
+     },
+     {
+      "position": "An independent review of providers' frontier safety frameworks found most lack binding commitments to halt development, use discretionary wording such as \"may consider\", and score below 25% on defining risk tolerances.",
+      "src": "[[2025-12-01-saferai-evaluating-ai-providers-frontier-safety-frameworks]], 4.2 and 5.1",
+      "facts": [
+       "src-0248-F05",
+       "src-0248-F09",
+       "src-0248-F11"
+      ],
+      "assumes": "Weak wording in a framework weakens its effect on behaviour (my reading); the review scores framework text, not adherence."
+     }
+    ],
+    "would_settle": "Evidence of whether providers with defined red lines actually halted or delayed a release when a threshold was reached (my reading)."
+   }
   },
   {
    "source": "deceptive-ais",
@@ -5788,13 +5873,17 @@
     "src-0003-F15",
     "src-0003-F17",
     "src-0003-F19",
-    "src-0011-F62"
+    "src-0011-F62",
+    "src-0242-F08"
    ],
    "against": [
     "src-0003-F08",
     "src-0003-F18",
     "src-0003-F24",
-    "src-0003-F26"
+    "src-0003-F26",
+    "src-0243-F10",
+    "src-0243-F11",
+    "src-0243-F13"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -5831,12 +5920,30 @@
       ],
       "assumes": "Accountability, not scale, is what decides harm (author's argument).",
       "view_only": true
+     },
+     {
+      "position": "A US court found that Google's AI answers in Search have potentially strengthened its position, with US queries up 1.5 to 2% since their introduction.",
+      "src": "[[2025-09-02-us-v-google-remedies-memorandum-opinion]], Findings of Fact I.D.3",
+      "facts": [
+       "src-0242-F08"
+      ],
+      "assumes": "A small rise in queries after an AI feature launch reflects added market power, not general growth (my reading); the court's word is \"potentially\" and the figure comes from a Google witness.",
+      "interested": "figure from Google's own witness, weighed by an independent court"
+     },
+     {
+      "position": "A US court found that AI recommendation lets rivals compete without network effects: the key inputs are a content library and a recommendation algorithm, which TikTok and YouTube already have.",
+      "src": "[[2025-12-02-ftc-v-meta-memorandum-opinion]], pp. 12 to 13 and 74 to 75",
+      "facts": [
+       "src-0243-F10",
+       "src-0243-F11",
+       "src-0243-F13"
+      ],
+      "assumes": "What the court found for social media apps carries over to AI adoption more widely (my reading); the finding covers one US market at the time of trial."
      }
     ],
-    "would_settle": "Whether adoption of AI platforms is followed by measurable concentration of economic or political power among their owners, and whether accountability measures change that (my reading).",
-    "one_source": true
+    "would_settle": "Whether adoption of AI platforms is followed by measurable concentration of economic or political power among their owners, and whether accountability measures change that (my reading)."
    },
-   "confidence": "weak"
+   "confidence": "contested"
   },
   {
    "source": "ai-persuasion",
@@ -6018,12 +6125,43 @@
     "src-0167-F12",
     "src-0167-F13"
    ],
+   "against": [
+    "src-0244-F11",
+    "src-0244-F12",
+    "src-0244-F13"
+   ],
    "strength": "primary-document",
    "basis": "full-text",
    "decision": "dec-081",
    "doubt": "dbt-663: Market dilution for creators is argued, not measured; creative livelihoods are a narrow part of mass unemployment (interpretation)",
-   "confidence": "weak",
-   "reader": "My reading: market dilution reduces sales of human creators; no link to employment loss at scale or to uncompensated use specifically."
+   "confidence": "contested",
+   "reader": "My reading: market dilution reduces sales of human creators; no link to employment loss at scale or to uncompensated use specifically.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Market dilution from AI-generated works reduces sales for human creators.",
+      "src": "[[2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training]], p. 65",
+      "facts": [
+       "src-0167-F12",
+       "src-0167-F13"
+      ],
+      "assumes": "Lost sales translate into lost creative work at scale (my reading)."
+     },
+     {
+      "position": "A US court found the authors presented no meaningful evidence of market dilution, thought harm to well-known authors unlikely, and recorded Meta's evidence of no market harm; it also said dilution is possible, even likely, and appears to be occurring to some extent.",
+      "src": "[[2025-06-25-kadrey-v-meta-order-cross-motions-partial-summary-judgment]], pp. 28 to 35",
+      "facts": [
+       "src-0244-F11",
+       "src-0244-F12",
+       "src-0244-F13"
+      ],
+      "assumes": "One case's evidentiary record says little about the wider market (my reading); Meta's market-harm evidence is an interested party's.",
+      "interested": "F13 is Meta's own expert evidence"
+     }
+    ],
+    "would_settle": "Measured income or sales loss for human creators in markets where AI-generated works compete (my reading)."
+   }
   },
   {
    "source": "uncompensated-creative-work",
@@ -6379,7 +6517,14 @@
   "src-0238": "America's Hidden AI Advantage",
   "src-0239": "OpenSSL Security Advisory, 27 January 2026",
   "src-0240": "Scaling Laws for Neural Language Models (Kaplan et al., 2020)",
-  "src-0241": "Two Types of AI Existential Risk: Decisive and Accumulative (Kasirzadeh)"
+  "src-0241": "Two Types of AI Existential Risk: Decisive and Accumulative (Kasirzadeh)",
+  "src-0242": "US v. Google, 2025",
+  "src-0243": "FTC v. Meta, 2025",
+  "src-0244": "Kadrey v. Meta, 2025",
+  "src-0245": "Data Protection Commission (Ireland): Responsible Artificial Intelligence Innovation, Insights from the DPC's Supervision of AI (2021-2025)",
+  "src-0246": "Frontier Models are Capable of In-context Scheming",
+  "src-0247": "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
+  "src-0248": "Stelling et al., 2025"
  },
  "source_share": {
   "stated": 58,
