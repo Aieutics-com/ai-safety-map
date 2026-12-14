@@ -1,5 +1,5 @@
 {
- "version": 10.7,
+ "version": 10.8,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -1332,6 +1332,71 @@
    "observed_period": "",
    "geo": "",
    "kind": ""
+  },
+  "2025-01-01-o-heigeartaigh-the-most-dangerous-fiction": {
+   "short": "Ó hÉigeartaigh, 2025",
+   "full": "Ó hÉigeartaigh, S. (2025). The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race. SSRN preprint 5278644.",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644",
+   "genre": "research-preprint",
+   "coverage": "full",
+   "year": "2025",
+   "published": "2025-06-03",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Ireland / UK (Cambridge), per author affiliation, unverified",
+   "kind": ""
+  },
+  "2026-08-18-rand-defense-in-depth-biosecurity": {
+   "short": "Guerra et al., 2026",
+   "full": "Guerra, S., Attal-Juncqua, A., Tarangelo, J. P., Aveggio, C., Dammer, K. and Glickstein, D. (2026). Building a Defense-in-Depth Biosecurity Strategy for the AI Era. RAND, RR-A4999-1.",
+   "url": "https://www.rand.org/pubs/research_reports/RRA4999-1.html",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-08-18",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-09-01-epoch-ai-in-2030": {
+   "short": "Epoch AI, 2025",
+   "full": "Epoch AI (2025). What will AI look like in 2030? Report commissioned by Google DeepMind.",
+   "url": "https://epoch.ai/blog/what-will-ai-look-like-in-2030",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-09-01",
+   "published_basis": "year only",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2022-03-07-urbina-dual-use-ai-drug-discovery": {
+   "short": "Urbina et al., 2022",
+   "full": "Urbina, F., Lentzos, F., Invernizzi, C. and Ekins, S. (2022). Dual use of artificial-intelligence-powered drug discovery. Nature Machine Intelligence 4, 189-191.",
+   "url": "https://doi.org/10.1038/s42256-022-00465-9",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2022",
+   "published": "2022-03-07",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-01-01-anthropic-measuring-pace-of-ai-development": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Measurements for understanding the pace of AI development inside frontier labs.",
+   "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-01-01",
+   "published_basis": "year only",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
   }
  },
  "tiers": [
@@ -1353,7 +1418,7 @@
    "how": "Labs compete to finish powerful AI first, and the pressure to win is traded against safety precautions.",
    "story": "Under competition, companies race to be first to market rather than safest, and cautious developers risk being out-competed [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. A game model of the race finds that, under the assumption that the first AI will be very powerful and transformative, each team is incentivised to finish first, by skimping on safety precautions if need be [src: [[2015-08-01-armstrong-bostrom-shulman-racing-to-the-precipice]], Abstract]. Its authors conclude, informally, that a long race can ratchet precautions down to an equilibrium \"possibly one of very high danger\" [src: [[2015-08-01-armstrong-bostrom-shulman-racing-to-the-precipice]], 4 Conclusion].",
    "blurbs": {
-    "drives": "No link from another card feeds the race in the sources read.. The sources read do not say why labs or investors join the race.",
+    "drives": "No link from another card feeds the race in the sources read. The sources read do not say why labs or investors join the race. A preprint disputes the race framing itself: public evidence shows no major Chinese state push towards AGI [src: [[2025-01-01-o-heigeartaigh-the-most-dangerous-fiction]], Part 3, p14], and the story of a race with China is almost entirely built and promoted by US-associated actors [src: [[2025-01-01-o-heigeartaigh-the-most-dangerous-fiction]], Part 4, p15]. It records AI companies using that story in policy, such as OpenAI's 2025 submission arguing against state AI laws [src: [[2025-01-01-o-heigeartaigh-the-most-dangerous-fiction]], Part 1, p5]. The author allows that a hidden state effort is just about possible [src: [[2025-01-01-o-heigeartaigh-the-most-dangerous-fiction]], Part 3, p14-15].",
     "passes": "Into Safety erosion: racing companies give safety less emphasis than capability [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1]. Competition selects the most competitive AIs, looser-constrained AIs outcompete constrained ones, and AIs that bypass safety undetected may spread, an argument by analogy [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.3]. Into the engine: investors face incentives to allocate capital toward AI-driven enterprises [src: [[2025-01-29-gradual-disempowerment]], 2.4.1 \"Scalability Asymmetries\"]. My reading, not stated by a source: the race pushes up spending on compute.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "Research sets out how to verify that declared uses of large-scale AI compute are compliant [src: [[2025-07-21-baker-verifying-international-agreements-on-ai]], Summary, Key Findings]; no source read shows company disclosures slowing a race. One model finds more knowledge of rivals raises danger, though public information can sometimes be safer than private [src: [[2015-08-01-armstrong-bostrom-shulman-racing-to-the-precipice]], Abstract; 3.3]. My reading, not stated by a source: checked disclosure of compute, or full openness about research, would slow the race."
@@ -3541,7 +3606,9 @@
     "src-0023-F14",
     "src-0021-F13",
     "src-0249-F07",
-    "src-0249-F08"
+    "src-0249-F08",
+    "src-0290-F01",
+    "src-0290-F22"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3761,7 +3828,9 @@
     "src-0005-F04",
     "src-0122-F04",
     "src-0250-F03",
-    "src-0250-F04"
+    "src-0250-F04",
+    "src-0287-F23",
+    "src-0287-F24"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3774,19 +3843,20 @@
     "src-0123-F03",
     "src-0123-F19",
     "src-0250-F16",
-    "src-0250-F17"
+    "src-0250-F17",
+    "src-0290-F10"
    ],
    "disagreement": {
     "status": "open",
     "positions": [
      {
       "position": "AI systems doing AI research speed up capability progress, a feedback loop that can run faster than human research.",
-      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2025-09-01-epoch-ai-in-2030]]",
       "assumes": "Automated research output turns into capability gains at the frontier (my reading)."
      },
      {
       "position": "Measured acceleration at frontier labs may come largely from non-AI factors; uplift is uneven, humans remain central, and more research activity does not necessarily mean faster progress.",
-      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2026-11-18-openai-research-acceleration-the-jagged-frontier]]",
+      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2026-11-18-openai-research-acceleration-the-jagged-frontier]]; [[2026-05-19-metr-frontier-risk-report]]",
       "assumes": "Lab-reported activity and indices are a fair window on research progress (my reading).",
       "interested": "partly: OpenAI measuring its own research (METR, beside it, is independent)"
      }
@@ -3809,7 +3879,10 @@
     "src-0115-F09",
     "src-0122-F07",
     "src-0184-F02",
-    "src-0184-F12"
+    "src-0184-F12",
+    "src-0291-F01",
+    "src-0291-F02",
+    "src-0291-F05"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -3819,19 +3892,20 @@
    "reader": "METR says more capable models lead to further acceleration of AI research; Forethought describes the same feedback loop as possible but not guaranteed.",
    "against": [
     "src-0184-F03",
-    "src-0184-F04"
+    "src-0184-F04",
+    "src-0291-F03"
    ],
    "disagreement": {
     "status": "open",
     "positions": [
      {
       "position": "More capable models speed up AI research itself, a feedback loop.",
-      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3",
+      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3, [[2026-01-01-anthropic-measuring-pace-of-ai-development]]",
       "assumes": "Gains on research tasks carry over into faster real research (my reading)."
      },
      {
       "position": "A self-sustaining loop is not guaranteed; the authors give it roughly even odds and expect it to level off.",
-      "src": "[[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3",
+      "src": "[[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3, [[2026-01-01-anthropic-measuring-pace-of-ai-development]]",
       "assumes": "Returns to better software can fall as the easy gains are used up (my reading).",
       "view_only": true
      }
@@ -3968,7 +4042,8 @@
    "to_card": "engine",
    "facts": [
     "src-0012-F04",
-    "src-0012-F06"
+    "src-0012-F06",
+    "src-0287-F10"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -3990,7 +4065,8 @@
    "facts": [
     "src-0012-F02",
     "src-0012-F04",
-    "src-0102-F16"
+    "src-0102-F16",
+    "src-0287-F08"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -4632,7 +4708,9 @@
    "from_card": "engine",
    "to_card": "resource-draw",
    "facts": [
-    "src-0010-F01"
+    "src-0010-F01",
+    "src-0287-F09",
+    "src-0287-F11"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -5566,7 +5644,13 @@
    "from_card": "engine",
    "to_card": "safety-erosion",
    "facts": [
-    "src-0009-F07"
+    "src-0009-F07",
+    "src-0294-F02",
+    "src-0294-F03",
+    "src-0294-F13",
+    "src-0294-F17",
+    "src-0293-F04",
+    "src-0293-F05"
    ],
    "against": [
     "src-0050-F01",
@@ -5574,7 +5658,9 @@
     "src-0050-F04",
     "src-0050-F05",
     "src-0131-F06",
-    "src-0011-F45"
+    "src-0011-F45",
+    "src-0294-F14",
+    "src-0294-F15"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5585,13 +5671,13 @@
     "positions": [
      {
       "position": "Most frontier models cannot be ruled out of the yellow zone for biological and chemical risk.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2022-03-07-urbina-dual-use-ai-drug-discovery]]",
       "assumes": "Benchmark scores stand in for real-world harm (dbt-035).",
       "interested": "Shanghai AI Lab reporting on models under its own framework"
      },
      {
       "position": "In a red-team study, help from a language model made no significant difference to attack-plan viability; planning was beyond 2023 models.",
-      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]",
+      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]",
       "assumes": "The result holds beyond guardrailed summer-2023 models and planning alone (dbt-130)."
      }
     ],
@@ -5656,13 +5742,15 @@
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
-    "src-0004-F02"
+    "src-0004-F02",
+    "src-0284-F01",
+    "src-0284-F03"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
    "doubt": "dbt-866: the only fact is hedged (\"tend to rely\"), and the authors note a counter-argument (assumed impact)",
-   "confidence": "moderate"
+   "confidence": "strong"
   },
   {
    "source": "ai-to-ai-interaction",
@@ -6523,7 +6611,7 @@
   "src-0140": "Video and transcript of presentation on Otherness and control in the age of AGI",
   "src-0141": "How I became 'collapse aware'",
   "src-0142": "Analysis of Global AI Governance Strategies",
-  "src-0143": "The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race",
+  "src-0143": "Ó hÉigeartaigh, 2025",
   "src-0144": "AI Risk Ontology (AIRO)",
   "src-0145": "Government of Kenya, 2025",
   "src-0146": "OpenAI and MIT Media Lab, 2025",
@@ -6664,14 +6752,14 @@
   "src-0284": "METR, 2026b",
   "src-0285": "AI Zero-Day Vulnerability Remediation and Security",
   "src-0286": "OpenAI and Hugging Face incident: technical report",
-  "src-0287": "What will AI look like in 2030? (Epoch AI report)",
+  "src-0287": "Epoch AI, 2025",
   "src-0288": "Epoch Capabilities Index",
   "src-0289": "Have AI capabilities accelerated?",
   "src-0290": "METR, 2026a",
-  "src-0291": "Measurements for understanding the pace of AI development inside frontier labs",
+  "src-0291": "Anthropic, 2026",
   "src-0292": "On Civilization-Threatening Bioweapons",
-  "src-0293": "Dual use of artificial-intelligence-powered drug discovery",
-  "src-0294": "Building a Defense-in-Depth Biosecurity Strategy for the AI Era (RR-A4999-1)"
+  "src-0293": "Urbina et al., 2022",
+  "src-0294": "Guerra et al., 2026"
  },
  "source_share": {
   "stated": 59,
@@ -6686,7 +6774,7 @@
     "n": 8
    },
    {
-    "name": "Sevilla et al., 2024",
+    "name": "Bank of England, 2025",
     "n": 2
    }
   ]
