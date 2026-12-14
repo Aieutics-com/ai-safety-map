@@ -1,5 +1,6 @@
 {
- "version": 10.3,
+ "version": 10.4,
+ "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
   "How the engine spreads: faster capability enters eight channels, each a different mechanism.",
@@ -3442,7 +3443,7 @@
     "src-0053-F05",
     "src-0053-F14"
    ],
-   "confidence": "strong"
+   "confidence": "moderate"
   },
   {
    "source": "safety-corners-cut",
@@ -3493,7 +3494,9 @@
    "facts": [
     "src-0047-F03",
     "src-0023-F14",
-    "src-0021-F13"
+    "src-0021-F13",
+    "src-0249-F07",
+    "src-0249-F08"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3574,7 +3577,7 @@
     ],
     "would_settle": "Cases comparing draft and final AI rules against recorded lobbying positions (my reading)."
    },
-   "confidence": "contested"
+   "confidence": "strong"
   },
   {
    "source": "safety-regulation",
@@ -3624,7 +3627,7 @@
     "src-0053-F10",
     "src-0054-F16"
    ],
-   "confidence": "strong"
+   "confidence": "moderate"
   },
   {
    "source": "investors",
@@ -3711,18 +3714,22 @@
    "to_card": "engine",
    "facts": [
     "src-0005-F04",
-    "src-0122-F04"
+    "src-0122-F04",
+    "src-0250-F03",
+    "src-0250-F04"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "contested",
+   "confidence": "strong",
    "against": [
     "src-0122-F05",
     "src-0122-F20",
     "src-0123-F03",
-    "src-0123-F19"
+    "src-0123-F19",
+    "src-0250-F16",
+    "src-0250-F17"
    ],
    "disagreement": {
     "status": "open",
@@ -3870,7 +3877,9 @@
     "src-0005-F06",
     "src-0203-F03",
     "src-0203-F06",
-    "src-0203-F08"
+    "src-0203-F08",
+    "src-0283-F02",
+    "src-0284-F04"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3892,13 +3901,14 @@
     "src-0009-F04",
     "src-0047-F09",
     "src-0246-F06",
-    "src-0246-F14"
+    "src-0246-F14",
+    "src-0249-F11"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-723: both sources describe how deception defeats evaluation; neither measures how often it happens in deployed systems (assumed impact)",
-   "confidence": "strong",
+   "confidence": "moderate",
    "reader": "Two evaluation papers (Shanghai AI Lab, 2025; Shevlane and others, 2023) warn that a model hiding its aims can pass safety tests, so overseers judge it safe when it is not."
   },
   {
@@ -4061,7 +4071,7 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "strong"
+   "confidence": "moderate"
   },
   {
    "source": "state-race",
@@ -4117,7 +4127,7 @@
    "basis": "full-text",
    "decision": "dec-156",
    "doubt": "dbt-847: Conditional in the source (unless the offence-defence balance changes); net balance left open, hence contested (assumed impact)",
-   "confidence": "contested",
+   "confidence": "moderate",
    "reader": "Narayanan and Kapoor say giving defenders powerful AI tools often improves the balance in their favour; other sources leave attack against defence open."
   },
   {
@@ -4136,7 +4146,7 @@
    "basis": "full-text",
    "decision": "dec-118",
    "doubt": "dbt-761: both central-bank sources state the route as a possibility, not a measured effect (assumed impact)",
-   "confidence": "strong"
+   "confidence": "moderate"
   },
   {
    "source": "real-world-adoption",
@@ -4235,7 +4245,7 @@
     ],
     "would_settle": "Measured productivity statistics over the next years against the two estimates (my reading)."
    },
-   "confidence": "contested",
+   "confidence": "strong",
    "verb": "drives growth in the"
   },
   {
@@ -4354,7 +4364,7 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-024: src-0006 argued from history and economics; no new data (assumed impact)",
-   "confidence": "strong"
+   "confidence": "moderate"
   },
   {
    "source": "relative-disempowerment",
@@ -4773,7 +4783,7 @@
     ],
     "would_settle": "Measured emission cuts from deployed AI applications, net of rebound (my reading)."
    },
-   "confidence": "contested",
+   "confidence": "moderate",
    "verb": "eases pressure on the"
   },
   {
@@ -4787,7 +4797,9 @@
    "facts": [
     "src-0011-F03",
     "src-0011-F04",
-    "src-0015-F02"
+    "src-0015-F02",
+    "src-0268-F01",
+    "src-0268-F03"
    ],
    "against": [
     "src-0015-F03",
@@ -4813,7 +4825,7 @@
     ],
     "would_settle": "Field measures of persuasion by model generation outside the lab (my reading)."
    },
-   "confidence": "contested",
+   "confidence": "moderate",
    "reader": "The International AI Safety Report and a security institute study both find persuasiveness rises with model scale; the effect is modest and post-training matters more."
   },
   {
@@ -4891,7 +4903,7 @@
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-051: Forecast judgement from a 2021 workshop; real-world uptake not evidenced in text read (assumed impact)",
-   "confidence": "contested"
+   "confidence": "moderate"
   },
   {
    "source": "influence-operations",
@@ -4988,7 +5000,7 @@
     "would_settle": "Longitudinal studies of skills before and after sustained AI use (my reading).",
     "one_source": true
    },
-   "confidence": "contested",
+   "confidence": "strong",
    "reader": "The International AI Safety Report says heavier AI-tool use is associated with weaker critical thinking, and a systematic review finds automation bias robust across fields."
   },
   {
@@ -5290,7 +5302,7 @@
     ],
     "would_settle": "Repeated studies of oversight techniques on frontier models, measuring how much misbehaviour they catch with and without training pressure against them (my reading)."
    },
-   "confidence": "contested",
+   "confidence": "moderate",
    "reader": "OpenAI researchers (Baker and others, 2025) found that monitoring a model's reasoning caught most of its cheating, even with a weaker model as monitor, but agents trained against the monitor learned to hide their intent."
   },
   {
@@ -5456,7 +5468,7 @@
    "basis": "full-text",
    "decision": "dec-018",
    "doubt": "dbt-702: Zones define deployment protocols; no statement that this reduces safety corner-cutting (interpretation)",
-   "confidence": "contested",
+   "confidence": "weak",
    "reader": "My reading: zones define deployment protocols; no statement that this reduces safety corner-cutting.",
    "disagreement": {
     "status": "open",
@@ -5555,13 +5567,15 @@
    "facts": [
     "src-0009-F03",
     "src-0195-F05",
-    "src-0195-F15"
+    "src-0195-F15",
+    "src-0269-F03"
    ],
    "against": [
     "src-0009-F02",
     "src-0161-F01",
     "src-0161-F04",
-    "src-0133-F03"
+    "src-0133-F03",
+    "src-0269-F05"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5614,7 +5628,9 @@
    "from_card": "safety-erosion",
    "to_card": "military-ai",
    "facts": [
-    "src-0004-F03"
+    "src-0004-F03",
+    "src-0284-F01",
+    "src-0283-F03"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5661,7 +5677,7 @@
     "would_settle": "Escalation rates of AI-advised versus human-only crisis decisions in matched war-game simulations (my reading).",
     "one_source": true
    },
-   "confidence": "contested",
+   "confidence": "weak",
    "reader": "My reading: Language models escalate in war games; flash war outcome and interaction-failure mechanism not stated."
   },
   {
@@ -5943,7 +5959,7 @@
     ],
     "would_settle": "Whether adoption of AI platforms is followed by measurable concentration of economic or political power among their owners, and whether accountability measures change that (my reading)."
    },
-   "confidence": "contested"
+   "confidence": "weak"
   },
   {
    "source": "ai-persuasion",
@@ -6524,7 +6540,45 @@
   "src-0245": "Data Protection Commission (Ireland): Responsible Artificial Intelligence Innovation, Insights from the DPC's Supervision of AI (2021-2025)",
   "src-0246": "Frontier Models are Capable of In-context Scheming",
   "src-0247": "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
-  "src-0248": "Stelling et al., 2025"
+  "src-0248": "Stelling et al., 2025",
+  "src-0249": "Anthropic risk update on Model 7, December 2026",
+  "src-0250": "Anthropic AI R&D risk update, December 2026",
+  "src-0251": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "src-0252": "Anthropic Risk Report, August 2026",
+  "src-0253": "An alignment assessment of the UK AISI cybertesting incident",
+  "src-0254": "Pretraining Data Can Play a Large Role in Misalignment",
+  "src-0255": "Measuring model capabilities for pacing the frontier",
+  "src-0256": "Perplexity and intelligence",
+  "src-0257": "A Pilot Towards Embedded Evaluations",
+  "src-0258": "AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, as introduced",
+  "src-0259": "SB-27 Very large frontier developers: research and development reports, as introduced",
+  "src-0260": "AI safety can't wait",
+  "src-0261": "Immediate Actions to Push Toward Post-Quantum Cryptography",
+  "src-0262": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "src-0263": "AI and the future of cryptography",
+  "src-0264": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "src-0265": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+  "src-0266": "Practical cryptanalysis with MiniMax's latest internal model",
+  "src-0267": "Judge the Cyber Apocalypse by the Data, Not the Headlines",
+  "src-0268": "What have we learnt about how AI systems can influence people?",
+  "src-0269": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "src-0270": "When AI Checks AI: A Governance Structure for Recursive Self-Improvement",
+  "src-0271": "AI Act scientific panel holds second regular meeting",
+  "src-0272": "EU ban on AI 'nudification' apps starts to apply",
+  "src-0273": "MiniMax M4",
+  "src-0274": "生成式人工智能安全 需要我们共同维护 (Ministry of Public Security inspection notice)",
+  "src-0275": "Declaration of Common Understanding between the Netherlands and China",
+  "src-0276": "智能机器人研发伦理指引 (Ethics guidelines for intelligent robot R&D)",
+  "src-0277": "人工智能 智能体身份标识码 (AI agent identity code, national standard project)",
+  "src-0278": "AI Arms and Influence:Frontier Models Exhibit Sophisticated Reasoning in Simulated Nuclear Crises",
+  "src-0279": "Human vs. Machine: Behavioral Differences between Expert Humans and Language Models in Wargame Simulations",
+  "src-0280": "Security incident disclosure — July 2026",
+  "src-0281": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident",
+  "src-0282": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+  "src-0283": "The Hugging Face incident and the road ahead",
+  "src-0284": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+  "src-0285": "AI Zero-Day Vulnerability Remediation and Security",
+  "src-0286": "OpenAI and Hugging Face incident: technical report"
  },
  "source_share": {
   "stated": 58,
@@ -6543,5 +6597,15 @@
     "n": 2
    }
   ]
+ },
+ "support": {
+  "real-world-adoption>mass-unemployment": "weak",
+  "ai-persuasion>persuasion-over-accuracy": "moderate",
+  "ai-companions>social-cohesion": "weak",
+  "influence-mitigations>influence-operations": "weak",
+  "total-research-transparency>lab-race": "weak",
+  "registration-and-standards>safety-corners-cut": "weak",
+  "capability-progress>bio-chem-uplift": "weak",
+  "uncompensated-creative-work>mass-unemployment": "weak"
  }
 }
