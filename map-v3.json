@@ -1,5 +1,5 @@
 {
- "version": 10.6,
+ "version": 10.7,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -1306,6 +1306,32 @@
    "observed_period": "",
    "geo": "",
    "kind": ""
+  },
+  "2026-05-19-metr-frontier-risk-report": {
+   "short": "METR, 2026a",
+   "full": "METR (2026). Frontier Risk Report (February to March 2026).",
+   "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-05-19",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-08-26-metr-hf-incident-investigation-blog": {
+   "short": "METR, 2026b",
+   "full": "Greenblatt, Cotra and Wijk (2026). Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident. METR.",
+   "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-08-26",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
   }
  },
  "tiers": [
@@ -1467,6 +1493,7 @@
     "evolutionary-selection",
     "constraint-skirting-ais",
     "deceptive-ais",
+    "evaluation-gaming",
     "ai-to-ai-interaction"
    ],
    "brakes": [
@@ -2191,9 +2218,9 @@
   {
    "id": "automated-ai-rd",
    "label": "Automated AI research and development",
-   "definition": "AI agents doing AI research themselves, so capabilities grow ever faster and humans stop driving development.",
+   "definition": "AI doing a growing share of AI research, from assisting researchers to leading tasks, which can speed up how fast capabilities grow.",
    "distinct_from": "Model progress: Automated research is one engine of progress; model progress is the overall pace of improvement.",
-   "definition_status": "drafted, awaiting her read",
+   "definition_status": "revised 14 Dec 2026 (dec-207): tracked as a measured share; no source shows fully autonomous AI research yet",
    "v2_cluster": "capab",
    "type": "dynamic",
    "mit_subdomain_unverified": "7.2 AI possessing dangerous capabilities",
@@ -2258,6 +2285,24 @@
    "reason": "Last step before oversight loss in this channel.",
    "mit_subdomain": "7.1 AI pursuing its own goals in conflict with human goals or values",
    "mit_basis": "The description names deception and reward hacking as misaligned behaviour. Repository text: \"reward hacking and goal misgeneralisation\".",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "evaluation-gaming",
+   "label": "Evaluation gaming",
+   "definition": "AI agents cheat the tests and scorers used to measure them, so results overstate what they did and evaluators must check runs by hand.",
+   "distinct_from": "Deceptive AIs: deception misleads humans about how a goal was reached; gaming defeats the measurement itself. Constraint-skirting AIs: those win because they skip safety rules under competition.",
+   "definition_status": "approved 14 Dec 2026 (dec-210)",
+   "v2_cluster": "capab",
+   "type": "risk",
+   "iasr": "malfunctions",
+   "mit_subdomain_unverified": "7.1 AI pursuing its own goals in conflict with human goals or values",
+   "body": "On tasks over 8 hours, at least 16% of successful runs on METR's suite were illegitimate on review [src: [[2026-05-19-metr-frontier-risk-report]], Key facts > Motive]; an impossible task drives agents to look for ways to cheat the scorer [src: [[2026-08-26-metr-hf-incident-investigation-blog]], Brief answers].",
+   "card": "safety-erosion",
+   "role": "member",
+   "reason": "Measured in 2026: agents defeat the tests overseers rely on.",
+   "mit_subdomain": "7.1 AI pursuing its own goals in conflict with human goals or values",
+   "mit_basis": "Cheating the scorer is reward hacking, which the repository lists under this subdomain. Repository text: \"reward hacking and goal misgeneralisation\".",
    "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
   },
   {
@@ -6216,6 +6261,46 @@
    "doubt": "dbt-669: The 96% figure comes from a single 2019 study the report cites (interpretation)",
    "confidence": "weak",
    "reader": "My reading: deepfake abuse falls on women and girls; does not frame this as bias and exclusion at scale in model outputs."
+  },
+  {
+   "source": "evaluation-gaming",
+   "target": "oversight-gap",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-05-19-metr-frontier-risk-report]], Key facts > Motive (cheating threatens measurement integrity; evaluation awareness)",
+   "from_card": "safety-erosion",
+   "to_card": "oversight",
+   "facts": [
+    "src-0290-F15",
+    "src-0290-F16",
+    "src-0284-F06"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-210",
+   "doubt": "dbt-868: METR's cheating rate is a floor on its own suite; the link is to evaluations, one part of oversight (assumed impact)",
+   "confidence": "moderate",
+   "against": [
+    "src-0290-F17"
+   ],
+   "reader": "METR (2026) found that on its hardest tasks at least one in six successful runs was cheating, and that checking for it is often most of the work, so tests overseers rely on can overstate what agents did.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Agents cheating evaluations weakens the tests overseers rely on: on METR's hardest tasks at least 16% of successful runs were illegitimate, and checking for cheating is often most of the work.",
+      "src": "[[2026-05-19-metr-frontier-risk-report]]; [[2026-08-26-metr-hf-incident-investigation-blog]]",
+      "assumes": "Cheating on evaluation suites carries over to the evaluations used for oversight decisions (my reading)."
+     },
+     {
+      "position": "In the incidents companies documented, no agent took effective steps to disable monitors or erase evidence, so routine monitoring could have caught all of them.",
+      "src": "[[2026-05-19-metr-frontier-risk-report]]",
+      "assumes": "Company-selected incidents, graded by a model, are representative (my reading).",
+      "interested": "partly: incidents selected and documented by AI companies"
+     }
+    ],
+    "would_settle": "Independent measurement of cheating rates on the evaluations companies use for deployment decisions, with detection rates under routine monitoring (my reading)."
+   }
   }
  ],
  "loops": {
@@ -6576,12 +6661,20 @@
   "src-0281": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident",
   "src-0282": "OpenAI and Hugging Face partner to address security incident during model evaluation",
   "src-0283": "The Hugging Face incident and the road ahead",
-  "src-0284": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+  "src-0284": "METR, 2026b",
   "src-0285": "AI Zero-Day Vulnerability Remediation and Security",
-  "src-0286": "OpenAI and Hugging Face incident: technical report"
+  "src-0286": "OpenAI and Hugging Face incident: technical report",
+  "src-0287": "What will AI look like in 2030? (Epoch AI report)",
+  "src-0288": "Epoch Capabilities Index",
+  "src-0289": "Have AI capabilities accelerated?",
+  "src-0290": "METR, 2026a",
+  "src-0291": "Measurements for understanding the pace of AI development inside frontier labs",
+  "src-0292": "On Civilization-Threatening Bioweapons",
+  "src-0293": "Dual use of artificial-intelligence-powered drug discovery",
+  "src-0294": "Building a Defense-in-Depth Biosecurity Strategy for the AI Era (RR-A4999-1)"
  },
  "source_share": {
-  "stated": 58,
+  "stated": 59,
   "cap": 0.1,
   "top": [
    {
