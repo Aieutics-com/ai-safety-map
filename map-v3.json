@@ -1,5 +1,5 @@
 {
- "version": 10.8,
+ "version": 10.9,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -339,7 +339,7 @@
    "genre": "field-framing",
    "coverage": "",
    "year": "",
-   "published": "2025-01-01",
+   "published": "2025-11-12",
    "published_basis": "document date",
    "observed_period": "",
    "geo": "",
@@ -1394,6 +1394,84 @@
    "year": "2026",
    "published": "2026-01-01",
    "published_basis": "year only",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-02-cltr-rsi-governance": {
+   "short": "Preston, Murray and Ginns, 2026",
+   "full": "Preston, L., Murray, M. and Ginns, J. (2026). When AI Checks AI: A Governance Structure for Recursive Self-Improvement. SaferAI and Centre for Long-Term Resilience.",
+   "url": "https://www.longtermresilience.org/rsigovernance/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-23-apollo-handoff-frontier-ai-companies": {
+   "short": "Pistillo et al., 2026",
+   "full": "Pistillo, M., Mengesha, I., Stix, C., Hallensleben, A., Ortega, A., Hobbhahn, M. and Meinke, A. (2026). Handoff at Frontier AI Companies. Apollo Research. arXiv:2611.30711.",
+   "url": "https://arxiv.org/abs/2611.30711",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-23",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-05-07-aisi-automated-alignment-harder-than-you-think": {
+   "short": "Bowkis et al., 2026",
+   "full": "Bowkis, A., Buhl, M. D., Pfau, J. and Irving, G. (2026). Automated Alignment is Harder Than You Think. UK AI Security Institute. arXiv:2605.06390.",
+   "url": "https://arxiv.org/abs/2605.06390",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-05-07",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-07-30-rand-ai-loss-of-control-emergency-preparedness": {
+   "short": "Somani et al., 2025",
+   "full": "Somani, E., Friedman, A., Wu, H., Lu, M., Byrd, C., van Soest, H. and Zakaria, S. (2025). Strengthening Emergency Preparedness and Response for AI Loss of Control Incidents. RAND Europe, RR-A3847-1.",
+   "url": "https://www.rand.org/pubs/research_reports/RRA3847-1.html",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-07-30",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-03-19-openai-monitoring-internal-coding-agents": {
+   "short": "Williams et al., 2026",
+   "full": "Williams, M., Sun, H., Sekhar, S., Carroll, M., Robinson, D. G. and Kivlichan, I. (2026). How we monitor internal coding agents for misalignment. OpenAI.",
+   "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-03-19",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-06-04-anthropic-when-ai-builds-itself": {
+   "short": "Favaro and Clark, 2026",
+   "full": "Favaro, M. and Clark, J. (2026). When AI builds itself. The Anthropic Institute.",
+   "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-06-04",
+   "published_basis": "document date",
    "observed_period": "",
    "geo": "",
    "kind": ""
@@ -3562,16 +3640,18 @@
    "loops": [
     "R4"
    ],
-   "src": "[[2019-07-10-askell-brundage-hadfield-role-of-cooperation-responsible-ai]], 1.2 and 2.1 to 2.2 (interpretive: Askell, Brundage and Hadfield argue that cutting safety spending raises development speed; this box is how fast models get better, which the paper does not address). Reasoning: interpretations note in the vault, 5 Dec 2026 (council review). Also said, as views or forecasts and not as support: src-0205-F02, src-0205-F03, src-0205-F05. Reasoning: interpretations note in the vault, 7 Dec 2026 (dec-135).",
+   "src": "[[2019-07-10-askell-brundage-hadfield-role-of-cooperation-responsible-ai]], 1.2 and 2.1 to 2.2 (interpretive: Askell, Brundage and Hadfield argue that cutting safety spending raises development speed; this box is how fast models get better, which the paper does not address). Reasoning: interpretations note in the vault, 5 Dec 2026 (council review). Also said, as views or forecasts and not as support: src-0205-F02, src-0205-F03, src-0205-F05. Reasoning: interpretations note in the vault, 7 Dec 2026 (dec-135).; [[2026-12-02-cltr-rsi-governance]], 1.2 (a developer that removes safeguards pulls ahead on every cycle)",
    "from_card": "safety-erosion",
    "to_card": "engine",
-   "facts": [],
-   "strength": "opinion",
+   "facts": [
+    "src-0270-F10"
+   ],
+   "strength": "institutional-report",
    "basis": "full-text",
    "decision": "dec-135",
    "doubt": "dbt-727: Askell, Brundage and Hadfield argue that cutting safety spending raises development speed; this box is how fast models get better, which the paper does not address (interpretation)",
    "confidence": "weak",
-   "reader": "My reading: Askell, Brundage and Hadfield argue that cutting safety spending raises development speed; this box is how fast models get better, which the paper does not address."
+   "reader": "My reading: Askell, Brundage and Hadfield argue that cutting safety spending raises development speed; this box is how fast models get better, which the paper does not address. SaferAI and the Centre for Long-Term Resilience argue that a developer that drops safeguards pulls ahead of rivals, but only if AI comes to improve itself."
   },
   {
    "source": "safety-corners-cut",
@@ -3598,24 +3678,42 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view)",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
-    "src-0047-F03",
     "src-0023-F14",
     "src-0021-F13",
     "src-0249-F07",
     "src-0249-F08",
-    "src-0290-F01",
-    "src-0290-F22"
+    "src-0290-F22",
+    "src-0298-F04"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-156",
    "doubt": "dbt-843: Stated for regulatory and legal oversight only, as a possibility (may); the taxonomy does not study the link (assumed impact)",
    "confidence": "moderate",
-   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks. This holds for oversight by rules; oversight by review rests on a view."
+   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities. RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this.",
+   "against": [
+    "src-0298-F06"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "As models become more capable, oversight falls behind: rules may lag, and models could evade human control.",
+      "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]]; [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]]; [[2026-05-19-metr-frontier-risk-report]]",
+      "assumes": "Oversight does not improve as fast as the models do (my reading)."
+     },
+     {
+      "position": "General-purpose AI does not yet have the capabilities to escape human control, by wide agreement in a 2024 report.",
+      "src": "[[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]]",
+      "assumes": "What was agreed in 2024 still holds for later models, which is doubtful (my reading)."
+     }
+    ],
+    "would_settle": "Repeated independent tests of whether new models can evade the controls in use at the time (my reading)."
+   }
   },
   {
    "source": "real-world-adoption",
@@ -3699,12 +3797,13 @@
     "R4",
     "B1"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (safety regulation holds developers to a common standard so they do not cut corners on safety)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 (safety regulation holds developers to a common standard so they do not cut corners on safety); [[2026-12-02-cltr-rsi-governance]], 5.1 (developers are not expected to adopt a costly safeguard on their own if a rival can skip it)",
    "from_card": "policy-capture",
    "to_card": "safety-erosion",
    "facts": [
     "src-0001-F08",
-    "src-0005-F11"
+    "src-0005-F11",
+    "src-0270-F11"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -3712,7 +3811,7 @@
    "evidence_note": "by analogy (dec-006)",
    "doubt": "dbt-841: The overview proposes regulation as a remedy; it does not measure the effect. The cars example in the other fact is by analogy (assumed impact)",
    "confidence": "moderate",
-   "reader": "The catastrophic-risks overview says safety regulation holds developers to a common standard so they do not cut corners on safety."
+   "reader": "The catastrophic-risks overview says safety regulation holds developers to a common standard so they do not cut corners on safety. SaferAI and the Centre for Long-Term Resilience argue that one costly safeguard would need outside enforcement, because a rival could skip it."
   },
   {
    "source": "international-coordination",
@@ -3821,7 +3920,7 @@
    "loops": [
     "R7"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-06-04-anthropic-when-ai-builds-itself]], Possible futures (human code review has become a bottleneck at Anthropic)",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -3844,7 +3943,8 @@
     "src-0123-F19",
     "src-0250-F16",
     "src-0250-F17",
-    "src-0290-F10"
+    "src-0290-F10",
+    "src-0301-F30"
    ],
    "disagreement": {
     "status": "open",
@@ -3855,10 +3955,10 @@
       "assumes": "Automated research output turns into capability gains at the frontier (my reading)."
      },
      {
-      "position": "Measured acceleration at frontier labs may come largely from non-AI factors; uplift is uneven, humans remain central, and more research activity does not necessarily mean faster progress.",
-      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2026-11-18-openai-research-acceleration-the-jagged-frontier]]; [[2026-05-19-metr-frontier-risk-report]]",
+      "position": "Measured acceleration at frontier labs may come largely from non-AI factors; uplift is uneven, humans remain central, and more research activity does not necessarily mean faster progress. Review by people can become the new bottleneck.",
+      "src": "[[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]]; [[2026-11-18-openai-research-acceleration-the-jagged-frontier]]; [[2026-05-19-metr-frontier-risk-report]]; [[2026-06-04-anthropic-when-ai-builds-itself]]",
       "assumes": "Lab-reported activity and indices are a fair window on research progress (my reading).",
-      "interested": "partly: OpenAI measuring its own research (METR, beside it, is independent)"
+      "interested": "partly: OpenAI and Anthropic each on their own research (METR, beside them, is independent)"
      }
     ],
     "would_settle": "Independent, unredacted measurement of research output at frontier labs with AI and non-AI factors separated (my reading)."
@@ -3871,7 +3971,7 @@
    "loops": [
     "R7"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]] (more capable models lead to further acceleration of AI research, hedged); [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3 (software feedback loop; the authors give it a roughly even chance)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]] (more capable models lead to further acceleration of AI research, hedged); [[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3 (software feedback loop; the authors give it a roughly even chance); [[2026-06-04-anthropic-when-ai-builds-itself]], Evidence from within Anthropic (large gaps remain in choosing research goals)",
    "from_card": "engine",
    "to_card": "engine",
    "facts": [
@@ -3889,11 +3989,12 @@
    "decision": "dec-019",
    "doubt": "dbt-718: METR's assessment rests on evidence Anthropic largely redacted, and on staff self-reports (assumed impact); dbt-719: Forethought states the loop as possible, not observed, with a roughly even chance (interpretation)",
    "confidence": "weak",
-   "reader": "METR says more capable models lead to further acceleration of AI research; Forethought describes the same feedback loop as possible but not guaranteed.",
+   "reader": "METR says more capable models lead to further acceleration of AI research; Forethought describes the same feedback loop as possible but not guaranteed. Anthropic says its model still falls well short of skilled people at choosing research goals.",
    "against": [
     "src-0184-F03",
     "src-0184-F04",
-    "src-0291-F03"
+    "src-0291-F03",
+    "src-0301-F32"
    ],
    "disagreement": {
     "status": "open",
@@ -3904,8 +4005,8 @@
       "assumes": "Gains on research tasks carry over into faster real research (my reading)."
      },
      {
-      "position": "A self-sustaining loop is not guaranteed; the authors give it roughly even odds and expect it to level off.",
-      "src": "[[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3, [[2026-01-01-anthropic-measuring-pace-of-ai-development]]",
+      "position": "A self-sustaining loop is not guaranteed; the authors give it roughly even odds and expect it to level off. Anthropic reports large gaps in its model's judgement when choosing research goals.",
+      "src": "[[2025-03-11-forethought-preparing-for-the-intelligence-explosion]], section 3, [[2026-01-01-anthropic-measuring-pace-of-ai-development]]; [[2026-06-04-anthropic-when-ai-builds-itself]]",
       "assumes": "Returns to better software can fall as the easy gains are used up (my reading).",
       "view_only": true
      }
@@ -3918,17 +4019,41 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
-    "src-0005-F04"
+    "src-0005-F04",
+    "src-0270-F02",
+    "src-0302-F05",
+    "src-0303-F06"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact)",
-   "confidence": "moderate"
+   "doubt": "dbt-871: Four sources argue this and none measures a fall in oversight. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
+   "confidence": "moderate",
+   "against": [
+    "src-0302-F20",
+    "src-0303-F13"
+   ],
+   "reader": "Four sources argue this and none has measured it: as AI takes over AI research, people lose the means to review the work, and its errors become harder to spot. For now, people still make the main decisions, and many errors are easy to catch.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Handing AI research to AI systems weakens people's ability to review and steer it, and errors in automated safety research are likely to be harder to spot.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-12-02-cltr-rsi-governance]]; [[2026-11-23-apollo-handoff-frontier-ai-companies]]; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]]",
+      "assumes": "Review by people does not keep up as more of the work is handed over (my reading)."
+     },
+     {
+      "position": "So far people still set the direction and make the main go or no-go decisions, and many errors in automated research are easy to catch.",
+      "src": "[[2026-11-23-apollo-handoff-frontier-ai-companies]]; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]]",
+      "assumes": "What companies publish about their decisions matches what they do (my reading)."
+     }
+    ],
+    "would_settle": "Measured review quality inside labs as the share of research done by AI rises (my reading)."
+   }
   },
   {
    "source": "lab-race",
@@ -5384,7 +5509,7 @@
    "target": "oversight-gap",
    "type": "dampens",
    "loops": [],
-   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts",
+   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 5 (alignment methods can be tested reliably only on models weaker than people, a view); [[2026-03-19-openai-monitoring-internal-coding-agents]], Limitations (how much the monitor misses is unknown)",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
@@ -5396,7 +5521,9 @@
    "against": [
     "src-0028-F01",
     "src-0204-F01",
-    "src-0204-F04"
+    "src-0204-F04",
+    "src-0303-F30",
+    "src-0306-F12"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5421,12 +5548,18 @@
       "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]]",
       "assumes": "Labs apply strong optimisation to the reasoning the monitor reads (my reading).",
       "interested": "OpenAI researchers testing OpenAI's own models"
+     },
+     {
+      "position": "The techniques are not yet proven where it matters: they can be tested reliably only on models weaker than people, and OpenAI cannot say how much its own monitoring misses.",
+      "src": "[[2026-05-07-aisi-automated-alignment-harder-than-you-think]]; [[2026-03-19-openai-monitoring-internal-coding-agents]]",
+      "assumes": "Results on weaker models may not carry over to stronger ones (my reading).",
+      "interested": "partly: OpenAI on its own monitoring (the UK AI Security Institute authors are independent)"
      }
     ],
     "would_settle": "Repeated studies of oversight techniques on frontier models, measuring how much misbehaviour they catch with and without training pressure against them (my reading)."
    },
    "confidence": "moderate",
-   "reader": "OpenAI researchers (Baker and others, 2025) found that monitoring a model's reasoning caught most of its cheating, even with a weaker model as monitor, but agents trained against the monitor learned to hide their intent."
+   "reader": "OpenAI researchers (Baker and others, 2025) found that monitoring a model's reasoning caught most of its cheating, even with a weaker model as monitor, but agents trained against the monitor learned to hide their intent. UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people. OpenAI says it cannot yet tell how much its own monitoring misses."
   },
   {
    "source": "chinese-government",
@@ -6735,7 +6868,7 @@
   "src-0267": "Judge the Cyber Apocalypse by the Data, Not the Headlines",
   "src-0268": "What have we learnt about how AI systems can influence people?",
   "src-0269": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-  "src-0270": "When AI Checks AI: A Governance Structure for Recursive Self-Improvement",
+  "src-0270": "Preston, Murray and Ginns, 2026",
   "src-0271": "AI Act scientific panel holds second regular meeting",
   "src-0272": "EU ban on AI 'nudification' apps starts to apply",
   "src-0273": "MiniMax M4",
@@ -6759,7 +6892,19 @@
   "src-0291": "Anthropic, 2026",
   "src-0292": "On Civilization-Threatening Bioweapons",
   "src-0293": "Urbina et al., 2022",
-  "src-0294": "Guerra et al., 2026"
+  "src-0294": "Guerra et al., 2026",
+  "src-0295": "Security Incident INC-2026-07-28-01: unsanctioned agent behaviour during cyber testing",
+  "src-0296": "Investigating three real-world incidents in our cybersecurity evaluations",
+  "src-0297": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+  "src-0298": "Somani et al., 2025",
+  "src-0299": "Internet Cutoff Switches as a Local Emergency Response for Damaging Artificial Intelligence Incidents (RR-A4718-2)",
+  "src-0300": "Patterns and problems in emerging multiagent systems",
+  "src-0301": "Favaro and Clark, 2026",
+  "src-0302": "Pistillo et al., 2026",
+  "src-0303": "Bowkis et al., 2026",
+  "src-0304": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
+  "src-0305": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
+  "src-0306": "Williams et al., 2026"
  },
  "source_share": {
   "stated": 59,
@@ -6771,7 +6916,7 @@
    },
    {
     "name": "Hendrycks et al., 2023",
-    "n": 8
+    "n": 6
    },
    {
     "name": "Bank of England, 2025",
