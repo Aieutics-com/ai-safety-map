@@ -64,8 +64,11 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 
 ## Companion: Ripple Canvas
 
-- [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): a one-page canvas for funders and programme teams screening AI safety initiatives. Four columns (Problem, Added value, Initiative, System effects) across Vision, Strategy, Organisation and Field rows; 21 numbered boxes covering target risk, aimed impact, upstream drivers, downstream effects, feedback loops and evidence. Printable at A3 landscape.
-- [Ripple Canvas worked example](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/): the canvas filled for a real Pivotal Research fellowship project (workload identification from GPU power draw), from public pages only, with the map's rating on every link and the gaps and blind spots written as questions.
+- [Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/): a one-page canvas for funders and programme teams screening AI safety initiatives. Four columns (Problem, Added value, Initiative, System effects) across Vision, Strategy, Organisation and Field rows, then Frame and Findings rows; 21 numbered boxes covering target risk, aimed impact, upstream drivers, downstream effects, feedback loops and evidence. Printable at A3 landscape.
+- [Worked example: Pivotal Research](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/): the canvas filled for a fellowship project that tells from outside, by measuring electricity, whether an AI chip is training a model. Worked well in tests on one chip; no government or public body found that plans to use it.
+- [Worked example: Ada Lovelace Institute](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/ada-lovelace/): the canvas filled for the institute's work on police facial recognition, from a 50-person citizens' council in 2020 to a law the UK government promised in November 2026.
+- [Worked example: AI Whistleblower Initiative](https://resources.aieutics.com/ai-safety-map/ripple-canvas/example/ai-whistleblower/): the canvas filled for its help to people inside AI companies who want to report a danger. The number of people helped was not found.
+- All three are worked examples from publicly available data, for illustration purposes only. None of the organisations was consulted.
 - [How to fill the Ripple Canvas](https://resources.aieutics.com/ai-safety-map/ripple-canvas/guide/): one prompt per box, and a prompt for checking a filled canvas against the map with an AI assistant.
 - Cite as: Ripple Canvas | Alexandra Najdanovic | 2026 | https://resources.aieutics.com/ai-safety-map/ripple-canvas/ | resources.aieutics.com
 
