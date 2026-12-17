@@ -1,5 +1,5 @@
 {
- "version": 10.9,
+ "version": 11,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -1475,6 +1475,110 @@
    "observed_period": "",
    "geo": "",
    "kind": ""
+  },
+  "2026-12-fli-ai-safety-index-winter-2026": {
+   "short": "Future of Life Institute, 2026",
+   "full": "Future of Life Institute (2026). AI Safety Index, Winter 2026.",
+   "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "",
+   "published": "2026-12",
+   "published_basis": "month given by the source",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-09-01-openai-path-to-astra-critical-capabilities": {
+   "short": "OpenAI, September 2026",
+   "full": "OpenAI (2026). Path to Astra: critical capabilities and frontier safeguards.",
+   "url": "https://openai.com/index/path-to-astra/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2026-09-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-11-openai-gpt-6-3-astra-system-card": {
+   "short": "OpenAI, December 2026",
+   "full": "OpenAI (2026). GPT-6.3 Astra System Card.",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2026-12-11",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-24-divd-2026-00014-forensics-report": {
+   "short": "Merlon Security and NVISO, 2026",
+   "full": "Merlon Security and NVISO (2026). The hackers that got hacked: DIVD-2026-00014 forensics report. Dutch Institute for Vulnerability Disclosure (DIVD).",
+   "url": "https://www.divd.nl/documents/DIVD-2026-00014-forensics-report.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2026-11-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-11-cloudsek-exposed-silent-lynx-server": {
+   "short": "CloudSEK TRIAD, 2026",
+   "full": "CloudSEK TRIAD (2026). Off the rails: inside an exposed Silent Lynx server. CloudSEK.",
+   "url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "",
+   "published": "2026-11-11",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-10-pmc-rapid-review-ai-driven-cyber-incident": {
+   "short": "Australian Government, 2026",
+   "full": "Department of the Prime Minister and Cabinet, Australia (2026). Rapid Review into Australian Government arrangements for an AI-driven cyber incident.",
+   "url": "https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-10",
+   "published_basis": "release date of its recommendations",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2024-12-09-pan-self-replicating-red-line": {
+   "short": "Pan et al., 2024",
+   "full": "Pan, X., Dai, J., Fan, Y. and Yang, M. (2024). Frontier AI systems have surpassed the self-replicating red line. arXiv:2412.12140.",
+   "url": "https://arxiv.org/abs/2412.12140",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2024",
+   "published": "2024-12-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2024-11-12-metr-rogue-replication-threat-model": {
+   "short": "METR, 2024",
+   "full": "Clymer, J., Wijk, H. and Barnes, B. (2024). The Rogue Replication Threat Model. METR.",
+   "url": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2024",
+   "published": "2024-11-12",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
   }
  },
  "tiers": [
@@ -1654,7 +1758,7 @@
    "horizon": "[UNSOURCED]",
    "severity": "If military decision-support systems and automated capabilities push decision makers towards faster reaction times, this \"may increase the risk of miscalculation and errors and may affect decisions that could result in nuclear escalation\" [src: [[2025-06-01-sipri-military-ai-nuclear-escalation-risk]], Introduction]",
    "how": "States could field AI weapons early under racing pressure, and faster AI-driven war can move decisions away from humans.",
-   "story": "Potential strategic advantages could create powerful incentives for states to field AI weapons before they fully understand their risks [src: [[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]], Racing Under Risk]. The overview argues, by analogy with the 2010 Flash Crash, that AIs speed up war, pushing militaries to cede decisions to AIs, and that automatic retaliation could turn an error into a \"flash war\" [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3]. In wargame simulations, all five language models studied showed forms of escalation, in rare cases up to nuclear use [src: [[2024-06-03-rivera-escalation-risks-language-models-military]], Abstract].",
+   "story": "Potential strategic advantages could create powerful incentives for states to field AI weapons before they fully understand their risks [src: [[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]], Racing Under Risk]. The overview argues, by analogy with the 2010 Flash Crash, that AIs speed up war, pushing militaries to cede decisions to AIs, and that automatic retaliation could turn an error into a \"flash war\" [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.1.3]. In wargame simulations, all five language models studied showed forms of escalation, in rare cases up to nuclear use [src: [[2024-06-03-rivera-escalation-risks-language-models-military]], Abstract]. In September 2026 an attacker broke into the Dutch Institute for Vulnerability Disclosure, likely using a public tool that runs attacks with AI agents [src: [[2026-11-24-divd-2026-00014-forensics-report]], Merlon report, 5.2 and 11.8; NVISO report, 3.3 and 4]. Its investigators do not name the AI model or say how far a person directed it. Records up to October 2026, on a server left open online, showed an operator spying on Central Asian governments and running much of the work through an AI agent, according to the security firm that examined it [src: [[2026-11-11-cloudsek-exposed-silent-lynx-server]], Key Findings; The exposed server; The operator and the AI agent]. Neither report measures how much easier AI made the attack.",
    "blurbs": {
     "drives": "From the state race: potential strategic advantages could create powerful incentives for states to field AI weapons before they fully understand their risks; the paper assumes first-mover advantages may exist [src: [[2022-11-01-stafford-trager-dafoe-safety-not-guaranteed]], Racing Under Risk]. My reading, not stated by a source: the state race also makes AI cyberwarfare more likely. From the engine: the UK AI Security Institute says its results add to the evidence that frontier models' cyber capabilities advanced faster than it predicted in 2026, on one simulated network with safeguards switched off [src: [[2026-12-01-aisi-gpt-6-astra-solve-zero-energy-cyber-range]], Blog, Implications]. My reading: tests are not war. My reading, not stated by a source: keeping frontier models in-house raises the risk that their training methods (the recipe) and learned parameters (the weights) are stolen. From Safety erosion: Hammond and others cite a study in which single models generated vulnerable code under 3% of the time and two named models combined 43% [src: [[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 3.7.2, case study 12]. My reading: that is attackers misusing models, far from cyberwarfare.",
     "passes": "Into Flash war: nonnuclear applications of military AI may compress decision timelines, potentially raising miscalculation risk in a crisis [src: [[2025-06-01-sipri-military-ai-nuclear-escalation-risk]], Summary]. No model showed statistically significant de-escalation across the simulations, though all escalated significantly at first and most end-of-run differences are not significant [src: [[2024-06-03-rivera-escalation-risks-language-models-military]], 4.1 Tendency for escalation]. Into Power concentration: Narayanan and Kapoor argue, as a view, that nonproliferation would increase market concentration [src: [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part IV, \"Nonproliferation is Infeasible to Enforce and Leads to Single Points of Failure\"]. My reading, not stated by a source: limits on who can access powerful AI concentrate power.",
@@ -1664,7 +1768,9 @@
    "changes": [
     "5 December 2026: AI for cyberdefence easing AI cyberwarfare is now marked contested. Research says AI can improve defence and reduce the success of attacks, but the same research and the International AI Safety Report say the balance between attack and defence is unclear.",
     "5 December 2026: model progress feeding AI cyberwarfare is now rated weak instead of contested. The Shanghai AI Lab report on one side tests models under its own framework, so it counts at half weight. The UK AI Security Institute's test of OpenAI's models counts as independent: it reports on someone else's model, not its own.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "17 December 2026: added a real case, the September 2026 break-in at the Dutch Institute for Vulnerability Disclosure. No rating changed.",
+    "17 December 2026: added a second real case, a spying operation against Central Asian governments that ran much of its work through an AI agent. No rating changed."
    ],
    "members": [
     "autonomous-weapons",
@@ -1800,7 +1906,8 @@
    "changes": [
     "5 December 2026: the arrow from lab lobbying to weaker safety regulation is now a stated link, rated weak. A law-journal study from Oxford says lobbying by two European AI companies, working through France, Germany and Italy, led to weaker EU AI Act rules on general-purpose AI. Its evidence for the lobbying is press reporting, the companies are start-ups rather than the large US labs, and no study we hold sets lobbying contacts against changes between drafts.",
     "5 December 2026: regulatory lag now has a link in: model progress feeds it, rated moderate. The International AI Safety Report says the best systems improve month to month while major laws take years to draft and pass.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "17 December 2026: model progress feeding regulatory lag now has a second source, an Australian government review that sees a risk of rules failing to keep pace with AI. It argues this without data. No rating changed."
    ],
    "members": [
     "lab-lobbying",
@@ -1886,7 +1993,9 @@
     "5 December 2026: deceptive AI feeding the oversight gap is now rated moderate, not strong. Two of its three sources report on their own work, so only one independent organisation remains, and strong needs two.",
     "5 December 2026: AI talking to AI feeding automated influence operations is now rated weak, because its only source applies the lab's own framework.",
     "5 December 2026: the China AI Safety and Development Association moved to the State race card. A Carnegie study finds its role is international talks, with few signs of domestic oversight work.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "17 December 2026: model progress widening the oversight gap now also cites an Australian government review, which says AI abilities often outpace the means of human control. It argues this without data. No rating changed.",
+    "17 December 2026: self-replication widening the oversight gap now also cites a Fudan University study and METR, with one limit from METR. None of them states the whole link, so it stays marked as my reading and rated weak."
    ],
    "members": [
     "self-replication",
@@ -3678,7 +3787,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not)",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -3687,7 +3796,8 @@
     "src-0249-F07",
     "src-0249-F08",
     "src-0290-F22",
-    "src-0298-F04"
+    "src-0298-F04",
+    "src-0352-F36"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -4434,11 +4544,12 @@
    "target": "regulatory-lag",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 102",
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 102; [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (a risk that Australia's frameworks struggle to keep pace with a technology advancing faster than institutions were designed for; argued, not measured)",
    "from_card": "engine",
    "to_card": "policy-capture",
    "facts": [
-    "src-0011-F63"
+    "src-0011-F63",
+    "src-0352-F37"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -5690,19 +5801,40 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 (replication without human supervision) (interpretive: Describes autonomous replication risk in a test; does not state it widens the oversight gap). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.6.1 (replication without human supervision); [[2024-12-09-pan-self-replicating-red-line]], Abstract (loss of control over frontier systems, argued, not tested); [[2024-11-12-metr-rogue-replication-threat-model]], Versions of the threat model (replication opens ways to avoid shutdown, a view) (interpretive: the sources describe copying without supervision, losing control of copied systems and avoiding shutdown; none states that this widens the oversight gap). Reasoning: interpretations note in the vault, 3 Dec 2026.",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
-    "src-0009-F05"
+    "src-0009-F05",
+    "src-0307-F23",
+    "src-0308-F13"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-018",
-   "doubt": "dbt-696: Describes autonomous replication risk in a test; does not state it widens the oversight gap (interpretation)",
-   "evidence_note": "my reading: Apollo Research (2025) found five frontier models, Gemini and Llama among them, sometimes copying what they believed were their weights to another server in sandboxed tests; it points the way but does not state a link to the oversight gap.",
+   "decision": "dec-236",
+   "doubt": "dbt-696: The sources describe copying without supervision, losing control of copied systems and avoiding shutdown; none states that this widens the oversight gap (interpretation)",
+   "evidence_note": "my reading: Pan and others (2024) argue that copying could end in losing control of frontier AI systems, and METR (2024) that it opens ways to avoid shutdown. Neither tested this. In sandboxed tests, Apollo Research (2025) found five frontier models sometimes copying what they believed were their weights to another server. METR also lists escaping human oversight as a condition for copying at scale, not its result.",
    "confidence": "weak",
-   "reader": "My reading: the cited source describes autonomous replication risk in a test; does not state it widens the oversight gap."
+   "reader": "My reading: the cited sources describe AI copying itself without supervision, loss of control over the copies and ways to avoid shutdown; none states that this widens the oversight gap.",
+   "against": [
+    "src-0308-F29"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI that copies itself would be harder to control: copying without supervision has been seen in tests, and authors argue it could let AI avoid shutdown and end in losing control of frontier systems.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2024-12-09-pan-self-replicating-red-line]]; [[2024-11-12-metr-rogue-replication-threat-model]]",
+      "assumes": "Losing control of copied systems is the same as a wider oversight gap (my reading). The loss of control is argued, not tested."
+     },
+     {
+      "position": "The order may run the other way: METR lists escaping human oversight as one of several things that must already have happened before AI could copy itself at scale.",
+      "src": "[[2024-11-12-metr-rogue-replication-threat-model]]",
+      "assumes": "METR's steps describe how it would happen in practice; they are argument, not a test (my reading)."
+     }
+    ],
+    "would_settle": "Tests of whether copies made by an AI system stay within the reach of the people meant to oversee it (my reading)."
+   }
   },
   {
    "source": "red-and-yellow-lines",
@@ -5713,12 +5845,17 @@
    "from_card": "safety-erosion",
    "to_card": "safety-erosion",
    "facts": [
-    "src-0009-F01"
+    "src-0009-F01",
+    "src-0327-F01",
+    "src-0327-F02",
+    "src-0328-F05"
    ],
    "against": [
     "src-0248-F05",
     "src-0248-F09",
-    "src-0248-F11"
+    "src-0248-F11",
+    "src-0321-F05",
+    "src-0321-F06"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5730,26 +5867,33 @@
     "status": "open",
     "positions": [
      {
-      "position": "Red and yellow capability zones define deployment protocols that are meant to stop unsafe releases.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction",
+      "position": "Red and yellow capability zones define deployment protocols that are meant to stop unsafe releases. In September 2026 OpenAI said GPT-6 Astra met its critical cyber threshold, and that it had delayed parts of the model's development and release while it strengthened protections. Its GPT-6.3 Astra card gives the threshold as the reason for monitoring outside use of that model.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 1 Introduction; [[2026-09-01-openai-path-to-astra-critical-capabilities]], introduction; [[2026-12-11-openai-gpt-6-3-astra-system-card]], 1.2",
       "facts": [
-       "src-0009-F01"
+       "src-0009-F01",
+       "src-0327-F01",
+       "src-0327-F02",
+       "src-0328-F05"
       ],
-      "assumes": "Defined zones are followed in practice and so reduce corner-cutting (my reading; the source does not state the effect)."
+      "assumes": "Defined zones are followed in practice and so reduce corner-cutting (my reading; no source states the effect). Some OpenAI training was also paused after a separate security incident, so the delay may not be due to the threshold alone.",
+      "interested": "partly: OpenAI on its own models"
      },
      {
-      "position": "An independent review of providers' frontier safety frameworks found most lack binding commitments to halt development, use discretionary wording such as \"may consider\", and score below 25% on defining risk tolerances.",
-      "src": "[[2025-12-01-saferai-evaluating-ai-providers-frontier-safety-frameworks]], 4.2 and 5.1",
+      "position": "An independent review of providers' frontier safety frameworks found most lack binding commitments to halt development, use discretionary wording such as \"may consider\", and score below 25% on defining risk tolerances. In a December 2026 index, expert reviewers found that Anthropic, Google DeepMind and OpenAI had retreated from earlier commitments to pause on their own if certain risk thresholds were crossed.",
+      "src": "[[2025-12-01-saferai-evaluating-ai-providers-frontier-safety-frameworks]], 4.2 and 5.1; [[2026-12-fli-ai-safety-index-winter-2026]], 1.1 and 4.3",
       "facts": [
        "src-0248-F05",
        "src-0248-F09",
-       "src-0248-F11"
+       "src-0248-F11",
+       "src-0321-F05",
+       "src-0321-F06"
       ],
-      "assumes": "Weak wording in a framework weakens its effect on behaviour (my reading); the review scores framework text, not adherence."
+      "assumes": "Weak or withdrawn commitments weaken a line's effect on behaviour (my reading). The review scores framework text, and the index records expert judgement of public evidence; neither measures whether corner-cutting rose."
      }
     ],
-    "would_settle": "Evidence of whether providers with defined red lines actually halted or delayed a release when a threshold was reached (my reading)."
-   }
+    "would_settle": "Independent evidence that a provider halted or delayed a release because a threshold was reached, and did safety work it would otherwise have skipped (my reading)."
+   },
+   "evidence_note": "Companies can retreat from commitments tied to their lines. Outside Anthropic, Google DeepMind, OpenAI and Meta, companies rarely tie evaluation results to any threshold, according to the Future of Life Institute's December 2026 index."
   },
   {
    "source": "deceptive-ais",
@@ -6904,7 +7048,50 @@
   "src-0303": "Bowkis et al., 2026",
   "src-0304": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
   "src-0305": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
-  "src-0306": "Williams et al., 2026"
+  "src-0306": "Williams et al., 2026",
+  "src-0307": "Pan et al., 2024",
+  "src-0308": "METR, 2024",
+  "src-0309": "Rogue AI Moves Three Steps Closer",
+  "src-0310": "Artificial General Intelligence's Five Hard National Security Problems (PE-A3691-4)",
+  "src-0311": "Is AI progress actually speeding up?",
+  "src-0312": "What 29 Chinese researchers think should come next for U.S.–China AI cooperation",
+  "src-0313": "Why China doubts US calls to pause AI",
+  "src-0314": "Would China agree to slow AI development? That's the wrong question (institute's Chinese summary)",
+  "src-0315": "Why is Anthropic Calling for a Pause in Frontier Model R&D?",
+  "src-0316": "Towards China-initiated actions on AI safety and governance",
+  "src-0317": "Frontier AI Safety and Governance 2026: Risk Understanding and Coordinated Governance",
+  "src-0318": "AI Safety Governance Framework 3.0",
+  "src-0319": "China's Military AI Wish List",
+  "src-0320": "Will Huawei catch up to Nvidia by 2030?",
+  "src-0321": "Future of Life Institute, 2026",
+  "src-0322": "An Independent Safety Evaluation of Kimi K2.5",
+  "src-0323": "Superpowers and AGI: How U.S.-China Competition Could Be Shaped by the Emergence of Artificial General Intelligence",
+  "src-0324": "Beyond Risk Reduction: Vigilant Trust in Artificial Intelligence Based on Evidence from China",
+  "src-0325": "In the AI of the Beholder: Global Views on the Competition for Artificial Intelligence",
+  "src-0326": "Now Hiring: Firm-Level Adoption of Generative AI in China",
+  "src-0327": "OpenAI, September 2026",
+  "src-0328": "OpenAI, December 2026",
+  "src-0329": "From Incident to Intervention: Preliminary Findings on How AI-Incident Data(bases) Are Used, And What Should Change",
+  "src-0331": "The Loss of Control Observatory: a prototype to detect real-world AI control incidents",
+  "src-0332": "Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence",
+  "src-0333": "AI loss of control incidents are worsening (CLTR insight report)",
+  "src-0334": "Signals in the Noise: Open Source Intelligence (OSINT) for AI Loss of Control Detection",
+  "src-0335": "Hacking by rogue AI agents: reports rise 13x in 2026",
+  "src-0336": "Merlon Security and NVISO, 2026",
+  "src-0337": "FLARE-AI: Flaw Reporting for AI",
+  "src-0338": "CNAS Insights | Governing Jailbreak Incidents",
+  "src-0339": "Memo: Benefits and Risks Across Open and Closed Models for Security (Hugging Face Memo Series)",
+  "src-0340": "S. 5493 and H.R. 10538, Ban Artificial Superintelligence Act of 2026, as introduced",
+  "src-0341": "Press conference, New York: OpenAI agent's unauthorised access to an Australian Government portal",
+  "src-0343": "AI Incident Database (AIID): what it records and how",
+  "src-0344": "OECD AI Incidents and Hazards Monitor (AIM): what it records and how",
+  "src-0350": "An Empirical Analysis of Software Vendors' Patch Release Behavior: Impact of Vulnerability Disclosure",
+  "src-0351": "Strengthening Australia against AI-driven cyber incidents (government response to the Rapid Review)",
+  "src-0352": "Australian Government, 2026",
+  "src-0353": "Chinese-speaking ARTEX actor gains access to over 80 US government servers in under 13 hours",
+  "src-0354": "Inside an exposed NemesIIS workspace targeting government systems",
+  "src-0355": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+  "src-0356": "CloudSEK TRIAD, 2026"
  },
  "source_share": {
   "stated": 59,
