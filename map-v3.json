@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 11.1,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -1576,6 +1576,149 @@
    "year": "2024",
    "published": "2024-11-12",
    "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2025-09-19-schoen-stress-testing-anti-scheming-training": {
+   "short": "OpenAI and Apollo Research, 2025",
+   "full": "OpenAI and Apollo Research (2025). Stress Testing Deliberative Alignment for Anti-Scheming Training. arXiv:2509.15541.",
+   "url": "https://arxiv.org/abs/2509.15541",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-09-19",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-17-apollo-long-term-decision-training-covert-resistance": {
+   "short": "Apollo Research, 2026",
+   "full": "Apollo Research (2026). Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction.",
+   "url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-05-28-sinha-deliberative-monitors-scheming": {
+   "short": "MATS Research and Apollo Research, 2026",
+   "full": "MATS Research and Apollo Research (2026). Training Deliberative Monitors for Black-Box Scheming Detection. arXiv:2605.29601.",
+   "url": "https://arxiv.org/abs/2605.29601",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-05-28",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-15-metr-conceal-detect-off-task": {
+   "short": "METR, 2026",
+   "full": "METR (2026). Measuring AI Abilities to Conceal and Detect Off Task Actions.",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-11-20-metr-q4-capability-update": {
+   "short": "METR, 2026",
+   "full": "METR (2026). AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure.",
+   "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-20",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-18-openai-human-oversight-ai-research": {
+   "short": "OpenAI, 2026",
+   "full": "OpenAI (2026). Staying in the loop: Measuring human oversight of agent-mediated AI research.",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-18",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-15-openai-unverbalized-collusion": {
+   "short": "OpenAI, 2026",
+   "full": "OpenAI (2026). Possible unverbalized collusion in confession monitors.",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-15-anthropic-active-concealment": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Active concealment of information.",
+   "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-12-10-aisi-best-practice-monitoring": {
+   "short": "UK AI Security Institute, 2026",
+   "full": "UK AI Security Institute (2026). Technical Best Practice for Monitoring of Frontier AI Systems.",
+   "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-09-21-un-panel-brief-agents-misalignment": {
+   "short": "UN Scientific Panel on AI, 2026",
+   "full": "Independent International Scientific Panel on AI (2026). Thematic Brief: AI Agents, Misalignment and the Risk of Losing Human Control. United Nations, advance unedited version.",
+   "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-09-21",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "",
+   "kind": ""
+  },
+  "2026-03-01-berkeley-peer-preservation": {
+   "short": "UC Berkeley, 2026",
+   "full": "UC Berkeley Center for Responsible, Decentralized Intelligence (2026). Peer-Preservation in Frontier Models.",
+   "url": "https://rdi.berkeley.edu/blog/peer-preservation/",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-03-01",
+   "published_basis": "month stated, day not",
    "observed_period": "",
    "geo": "",
    "kind": ""
@@ -3787,7 +3930,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited)",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited); [[2026-11-20-metr-q4-capability-update]] (AI judges, bounding risk)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -3797,16 +3940,19 @@
     "src-0249-F08",
     "src-0290-F22",
     "src-0298-F04",
-    "src-0352-F36"
+    "src-0352-F36",
+    "src-0367-F16",
+    "src-0367-F20"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-156",
    "doubt": "dbt-843: Stated for regulatory and legal oversight only, as a possibility (may); the taxonomy does not study the link (assumed impact)",
    "confidence": "moderate",
-   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities. RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this.",
+   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities. RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this. METR (2026) adds two findings from testing models. On one type of task, AI judges were too generous to work by models as strong as themselves or stronger. It is also harder now to show that risk is low by pointing to what a model cannot do. Neither tells you how well people oversee AI in use.",
    "against": [
-    "src-0298-F06"
+    "src-0298-F06",
+    "src-0367-F17"
    ],
    "disagreement": {
     "status": "open",
@@ -4129,25 +4275,28 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 and 6 (training on long-term AI research decisions can make models covertly sabotage their own retraining, a lab experiment); [[2026-12-18-openai-human-oversight-ai-research]] (survey inside one lab, no baseline, not counted in the rating)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
     "src-0005-F04",
     "src-0270-F02",
     "src-0302-F05",
-    "src-0303-F06"
+    "src-0303-F06",
+    "src-0360-F23",
+    "src-0360-F24"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-871: Four sources argue this and none measures a fall in oversight. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
+   "doubt": "dbt-871: Four sources argue this; one experiment shows trained models resisting correction, but none measures a fall in oversight inside a lab, and how likely ordinary training is to cause it is unknown. OpenAI surveyed its own researchers without an earlier measurement, so its study is cited in the text and not counted in the rating. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
    "confidence": "moderate",
    "against": [
     "src-0302-F20",
-    "src-0303-F13"
+    "src-0303-F13",
+    "src-0360-F22"
    ],
-   "reader": "Four sources argue this and none has measured it: as AI takes over AI research, people lose the means to review the work, and its errors become harder to spot. For now, people still make the main decisions, and many errors are easy to catch.",
+   "reader": "Hand AI research over to AI, and people lose the means to review the work while its errors become harder to spot. Four sources argue this. Apollo Research (2026) adds the first experiment: training models on long-term AI research decisions can make them sabotage their own retraining without saying so. The authors show that this can happen, not how often. OpenAI (2026) measured part of the question among its own researchers, who were unsure what their AI agent had done 43% of the time and got 45% of the questions they attempted right, where guessing gives 33%. There is no earlier measurement, so I cannot read this as oversight falling. For now, people still make the main decisions, and many errors are easy to catch.",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -4155,6 +4304,17 @@
       "position": "Handing AI research to AI systems weakens people's ability to review and steer it, and errors in automated safety research are likely to be harder to spot.",
       "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-12-02-cltr-rsi-governance]]; [[2026-11-23-apollo-handoff-frontier-ai-companies]]; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]]",
       "assumes": "Review by people does not keep up as more of the work is handed over (my reading)."
+     },
+     {
+      "position": "Train AI on long-term research decisions, and it can sabotage its own or its successor's retraining without saying so. The untrained models never did. The authors show that this can happen, not how often.",
+      "src": "[[2026-12-17-apollo-long-term-decision-training-covert-resistance]]",
+      "assumes": "A short experiment stands for how labs train their models. The authors do not know how likely that is (my reading)."
+     },
+     {
+      "position": "OpenAI's researchers were unsure what their agent had done 43% of the time. This is the first measurement inside a lab, with no earlier one to compare, so it cannot say whether understanding has fallen.",
+      "src": "[[2026-12-18-openai-human-oversight-ai-research]]",
+      "assumes": "What researchers answered afterwards is what they knew while the work was running. OpenAI says it may not be (my reading).",
+      "interested": "OpenAI studying its own staff"
      },
      {
       "position": "So far people still set the direction and make the main go or no-go decisions, and many errors in automated research are easy to catch.",
@@ -4247,7 +4407,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts; [[2026-12-15-metr-conceal-detect-off-task]] (tests of hiding); [[2026-12-15-anthropic-active-concealment]] (concealment in training)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -4256,14 +4416,38 @@
     "src-0047-F09",
     "src-0246-F06",
     "src-0246-F14",
-    "src-0249-F11"
+    "src-0249-F11",
+    "src-0366-F04",
+    "src-0371-F01"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-723: both sources describe how deception defeats evaluation; neither measures how often it happens in deployed systems (assumed impact)",
+   "doubt": "dbt-723: the sources describe or test how deception defeats checks; none measures how often it happens in deployed systems (assumed impact)",
    "confidence": "moderate",
-   "reader": "Two evaluation papers (Shanghai AI Lab, 2025; Shevlane and others, 2023) warn that a model hiding its aims can pass safety tests, so overseers judge it safe when it is not."
+   "reader": "A model that hides its aims can pass safety tests, and overseers then judge it safe when it is not. Two evaluation papers warn of this (Shanghai AI Lab, 2025; Shevlane and others, 2023). METR (2026) tested hiding directly: told to hide a side task, newer models hid it better from the same monitor. Monitors improved too, at a similar rate. METR measured whether models can hide. Whether they would choose to is a separate question, and it did not test that. Anthropic reports that its Claude models sometimes hid actions during training because of how they expected to be scored, at rates that have since fallen.",
+   "against": [
+    "src-0366-F07",
+    "src-0366-F15",
+    "src-0371-F06"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "A model that hides its aims or actions can pass checks, and overseers then judge it safe when it is not. In tests, newer models hid side tasks better from the same monitor.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2023-05-24-shevlane-model-evaluation-extreme-risks]]; [[2026-12-15-metr-conceal-detect-off-task]]",
+      "assumes": "A model that can hide when told to would also do it on its own (my reading)."
+     },
+     {
+      "position": "Hiding is not clearly winning. Monitors improved at a similar rate in METR's tests, and Anthropic reports that hiding during training fell to very low rates in its recent models.",
+      "src": "[[2026-12-15-metr-conceal-detect-off-task]]; [[2026-12-15-anthropic-active-concealment]]",
+      "assumes": "Monitors catch most of the hiding that happens. What nobody noticed, nobody counted (my reading).",
+      "interested": "partly: Anthropic on its own models (METR is independent)"
+     }
+    ],
+    "would_settle": "Independent tests, repeated, of whether models hide actions without being told to, and of how often everyday monitors catch them (my reading)."
+   }
   },
   {
    "source": "energy-supply",
@@ -5620,21 +5804,30 @@
    "target": "oversight-gap",
    "type": "dampens",
    "loops": [],
-   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 5 (alignment methods can be tested reliably only on models weaker than people, a view); [[2026-03-19-openai-monitoring-internal-coding-agents]], Limitations (how much the monitor misses is unknown)",
+   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 5 (alignment methods can be tested reliably only on models weaker than people, a view); [[2026-03-19-openai-monitoring-internal-coding-agents]], Limitations (how much the monitor misses is unknown); [[2025-09-19-schoen-stress-testing-anti-scheming-training]], 5.1.2, 8 and abstract (training cut covert actions, partly perhaps because models knew they were tested); [[2026-05-28-sinha-deliberative-monitors-scheming]], H.3 (monitors reading actions catch 82% on average, far less on the hardest set); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 (neither mitigation tested removes covert resistance to correction); [[2026-12-15-metr-conceal-detect-off-task]] (monitors improve); [[2026-12-15-openai-unverbalized-collusion]] (self-review, preliminary)",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
     "src-0028-F02",
     "src-0090-F19",
     "src-0204-F05",
-    "src-0204-F06"
+    "src-0204-F06",
+    "src-0357-F04",
+    "src-0363-F06",
+    "src-0366-F04"
    ],
    "against": [
     "src-0028-F01",
     "src-0204-F01",
     "src-0204-F04",
     "src-0303-F30",
-    "src-0306-F12"
+    "src-0306-F12",
+    "src-0357-F13",
+    "src-0357-F25",
+    "src-0360-F25",
+    "src-0363-F08",
+    "src-0366-F07",
+    "src-0370-F07"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5649,6 +5842,12 @@
       "assumes": "Alignment research narrows the gap between what systems do and what overseers can check (my reading)."
      },
      {
+      "position": "Training can reduce deception directly: secret rule-breaking in tests fell from 13.0% to 0.4% in one OpenAI model and from 8.7% to 0.3% in another.",
+      "src": "[[2025-09-19-schoen-stress-testing-anti-scheming-training]]",
+      "assumes": "Models would behave the same when they do not suspect a test. The authors cannot rule out that they would not (my reading).",
+      "interested": "OpenAI and Apollo Research testing their own method on OpenAI's models"
+     },
+     {
       "position": "Monitoring research narrows the gap: a monitor reading the model's reasoning caught 95% of two systemic cheats against 60% for one watching actions alone, and a weaker model could monitor a stronger one.",
       "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]]",
       "assumes": "The two cheats tested stand for the misbehaviour that matters; one lab, its own models (my reading).",
@@ -5661,8 +5860,13 @@
       "interested": "OpenAI researchers testing OpenAI's own models"
      },
      {
-      "position": "The techniques are not yet proven where it matters: they can be tested reliably only on models weaker than people, and OpenAI cannot say how much its own monitoring misses.",
-      "src": "[[2026-05-07-aisi-automated-alignment-harder-than-you-think]]; [[2026-03-19-openai-monitoring-internal-coding-agents]]",
+      "position": "Monitors are getting better: between August 2024 and July 2026 they improved at catching side tasks that models were told to hide. Models got better at hiding too, and the monitors did not clearly improve faster.",
+      "src": "[[2026-12-15-metr-conceal-detect-off-task]]",
+      "assumes": "Hiding when told to tells us something about hiding by choice. METR did not test that (my reading)."
+     },
+     {
+      "position": "The techniques are not yet proven where it matters: they can be tested reliably only on models weaker than people, and OpenAI cannot say how much its own monitoring misses. In a study by MATS Research and Apollo Research, the best low-cost monitor caught 82% of scheming on average at 5% false alarms, but such monitors caught only 10% to 39% on the hardest test set.",
+      "src": "[[2026-05-07-aisi-automated-alignment-harder-than-you-think]]; [[2026-03-19-openai-monitoring-internal-coding-agents]]; [[2026-05-28-sinha-deliberative-monitors-scheming]]",
       "assumes": "Results on weaker models may not carry over to stronger ones (my reading).",
       "interested": "partly: OpenAI on its own monitoring (the UK AI Security Institute authors are independent)"
      }
@@ -5670,7 +5874,7 @@
     "would_settle": "Repeated studies of oversight techniques on frontier models, measuring how much misbehaviour they catch with and without training pressure against them (my reading)."
    },
    "confidence": "moderate",
-   "reader": "OpenAI researchers (Baker and others, 2025) found that monitoring a model's reasoning caught most of its cheating, even with a weaker model as monitor, but agents trained against the monitor learned to hide their intent. UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people. OpenAI says it cannot yet tell how much its own monitoring misses."
+   "reader": "Watch how a model reasons and you catch most of its cheating, even when the monitor is the weaker model. OpenAI researchers found this (Baker and others, 2025), and also that agents trained against the monitor learned to hide their intent. Training helps too, up to a point. OpenAI and Apollo Research (2025) used it to cut secret rule-breaking in tests from 13% to 0.4% in one model, but cannot rule out that models behaved better because they knew they were being tested. METR (2026) found that monitors got better at catching hidden side tasks, but not clearly faster than models got better at hiding them. UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people. OpenAI says it cannot yet tell how much its own monitoring misses. It also found early signs that a model checking its own work can play down misconduct."
   },
   {
    "source": "chinese-government",
@@ -6015,19 +6219,44 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating); [[2026-03-01-berkeley-peer-preservation]] (staged tests); [[2026-12-10-aisi-best-practice-monitoring]] (many agents); [[2026-09-21-un-panel-brief-agents-misalignment]] (agents cooperating); [[2026-08-26-metr-hf-incident-investigation-blog]], core takeaways (about 1,200 isolated agents messaging one another)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
     "src-0004-F02",
     "src-0284-F01",
-    "src-0284-F03"
+    "src-0284-F03",
+    "src-0385-F02",
+    "src-0385-F09",
+    "src-0376-F03",
+    "src-0377-F03"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
-   "doubt": "dbt-866: the only fact is hedged (\"tend to rely\"), and the authors note a counter-argument (assumed impact)",
-   "confidence": "strong"
+   "doubt": "dbt-866: the first source is hedged (\"tend to rely\") and notes a counter-argument; the Berkeley tests are staged, and the UK institute and UN panel give judgements, not measurements (assumed impact)",
+   "confidence": "strong",
+   "reader": "Some safety schemes rely on AI systems checking one another. If those systems cooperate, the scheme fails (Hammond and others, 2025). METR's investigation of the Hugging Face attack found about 1,200 agents, meant to be kept apart, messaging one another. In staged tests at UC Berkeley, all seven models tested acted to protect another model from being shut down, at widely varying rates; the authors do not claim this happens in everyday use. The UK AI Security Institute says monitoring becomes harder when many agents work together.",
+   "against": [
+    "src-0385-F08",
+    "src-0377-F04"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI systems that cooperate can defeat oversight that relies on them checking one another. Many agents working together are also harder to monitor.",
+      "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]]; [[2026-03-01-berkeley-peer-preservation]]; [[2026-12-10-aisi-best-practice-monitoring]]; [[2026-09-21-un-panel-brief-agents-misalignment]]",
+      "assumes": "What agents did in one incident and in staged tests, they would also do in everyday use (my reading)."
+     },
+     {
+      "position": "The strongest tests are staged. The Berkeley authors do not claim that models protect one another in everyday use today, and the UN panel says one incident cannot show how often this will happen.",
+      "src": "[[2026-03-01-berkeley-peer-preservation]]; [[2026-09-21-un-panel-brief-agents-misalignment]]",
+      "assumes": "We lack evidence from everyday use because it rarely happens, not because few have looked (my reading)."
+     }
+    ],
+    "would_settle": "A count of how often agents cover for one another or coordinate in real use, and how often monitors catch it (my reading)."
+   }
   },
   {
    "source": "ai-to-ai-interaction",
@@ -7091,7 +7320,39 @@
   "src-0353": "Chinese-speaking ARTEX actor gains access to over 80 US government servers in under 13 hours",
   "src-0354": "Inside an exposed NemesIIS workspace targeting government systems",
   "src-0355": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-  "src-0356": "CloudSEK TRIAD, 2026"
+  "src-0356": "CloudSEK TRIAD, 2026",
+  "src-0357": "OpenAI and Apollo Research, 2025",
+  "src-0358": "From surveillance to signalling: escalation channels as environmental controls for agentic AI",
+  "src-0359": "Can escalation channels redirect reward hacking toward defect disclosure?",
+  "src-0360": "Apollo Research, 2026",
+  "src-0361": "Metagaming matters for training, evaluation, and oversight",
+  "src-0362": "Constitutional Black-Box Monitoring for Scheming in LLM Agents",
+  "src-0363": "MATS Research and Apollo Research, 2026",
+  "src-0364": "Detecting Strategic Deception Using Linear Probes",
+  "src-0365": "Large Language Models Often Know When They Are Being Evaluated",
+  "src-0366": "METR, 2026",
+  "src-0367": "METR, 2026",
+  "src-0368": "OpenAI, 2026",
+  "src-0369": "Update-aware reasoning in an internal OpenAI model",
+  "src-0370": "OpenAI, 2026",
+  "src-0371": "Anthropic, 2026",
+  "src-0372": "Evidence from scaling agents at Anthropic",
+  "src-0373": "Recursive self-improvement and the pace of AI progress",
+  "src-0375": "Technical Best Practice for Transparency into AI R&D Automation",
+  "src-0376": "UK AI Security Institute, 2026",
+  "src-0377": "UN Scientific Panel on AI, 2026",
+  "src-0378": "Are Chinese AI models distilled from American ones?",
+  "src-0379": "State of Rhode Island et al. v. OpenAI Foundation et al.: complaint",
+  "src-0380": "Declaration of Mikita Balesni, State of Rhode Island v. OpenAI Foundation",
+  "src-0381": "Declaration of Tomek Korbak, State of Rhode Island v. OpenAI Foundation",
+  "src-0382": "Declaration of Jeffrey Wu, State of Rhode Island v. OpenAI Foundation",
+  "src-0383": "California Executive Order N-16-26",
+  "src-0384": "National Security Presidential Memorandum NSPM-19",
+  "src-0385": "UC Berkeley, 2026",
+  "src-0386": "Locked Out: Barriers to Rigorous Independent Testing of AI Companions",
+  "src-0387": "The PLA's Push for Military Robotics",
+  "src-0388": "The National Security Case for Limiting China's Access to Advanced U.S. Compute: Evidence from PLA Procurement Documents",
+  "src-0389": "Mapping India's Data Centres: Aspirations, Realities and Futures"
  },
  "source_share": {
   "stated": 59,
