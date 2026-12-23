@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 12.1,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -2112,6 +2112,19 @@
    "observed_period": "",
    "geo": "US",
    "kind": "academic"
+  },
+  "2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven": {
+   "short": "Abi-Rafeh et al., 2026",
+   "full": "Abi-Rafeh, R., Aimard, G., Chen, Y., Codreanu, M., Iscenko, Z. et al. (2026). Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0. Google.",
+   "url": "https://ai.google/static/documents/GoogleATLAS2.0.pdf",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-14",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
   }
  },
  "tiers": [
@@ -2721,7 +2734,7 @@
    "horizon": "[UNSOURCED]",
    "severity": "AI persuasion combined with surveillance and autonomous weapons \"could allow small groups of actors to 'lock-in' their control over society\" [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4]",
    "how": "AI could let a small number of firms, states or groups gain and hold outsized power.",
-   "story": "AI persuasion combined with surveillance and autonomous weapons could let small groups lock in control over society [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4]. An Oxford study says persuasive power could flow to whoever can deploy the most capable systems, or to their suppliers [src: [[2026-06-15-hackenburg-ai-out-persuades-expert-humans]], p. 11, Discussion]. The African Union's own strategy, citing datacentermap, says Africa, with 15% of the world's population, held 1.8% of large-scale data centres in 2023 [src: [[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1], and that all the world's supercomputers are in 30 nations [src: [[2024-07-01-african-union-continental-ai-strategy]], s1.4.4].",
+   "story": "AI persuasion combined with surveillance and autonomous weapons could let small groups lock in control over society [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4]. An Oxford study says persuasive power could flow to whoever can deploy the most capable systems, or to their suppliers [src: [[2026-06-15-hackenburg-ai-out-persuades-expert-humans]], p. 11, Discussion]. The African Union's own strategy, citing datacentermap, says Africa, with 15% of the world's population, held 1.8% of large-scale data centres in 2023 [src: [[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1], and that all the world's supercomputers are in 30 nations [src: [[2024-07-01-african-union-continental-ai-strategy]], s1.4.4]. Google's report on its own AI products (2026) estimates weekly users per person. The fifth of countries with the widest use had 26 times as many as the fifth with the narrowest [src: [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]], s.3.1]. Counting only people already online, the gap was about 7 times [src: [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]], s.3.2]. The estimates lean on Google's own reckoning of its market share.",
    "blurbs": {
     "drives": "Surveillance with persuasion could let small groups lock in control [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.4]. The Oxford study says persuasive power could flow to suppliers even when user access is equal [src: [[2026-06-15-hackenburg-ai-out-persuades-expert-humans]], p. 11, Discussion]. Narayanan and Kapoor argue (view) nonproliferation would increase concentration in the market for AI models [src: [[2025-04-15-narayanan-kapoor-ai-as-normal-technology]], Part IV]. Chinese experts broadly support open-source AI, but no source read states it reduces concentration of power [src: [[2025-07-01-concordia-state-of-ai-safety-in-china-2025]], 4.2.3]. My reading, not stated by a source: limits on who can access AI may add to concentration.",
     "passes": "Into Privacy and personal data: the World Bank says reliance on foreign data centres subjects citizens' data to foreign laws, increasing the risks of unauthorised foreign access and surveillance [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]], Ch. 3 Compute]. Into Discrimination and exclusion: the African Union's own strategy says dataset bias may come from data sourced in developed countries; it does not name the global AI divide as the cause [src: [[2024-07-01-african-union-continental-ai-strategy]], Executive Summary]. My reading, not stated by a source: the global AI divide feeds discrimination.",
@@ -2731,7 +2744,8 @@
    "changes": [
     "5 December 2026: the direct arrow from model progress came off, because no research or official report we hold states it. Power concentration is still reached through other arrows, among them AI persuasion, surveillance and personal data.",
     "5 December 2026: real-world adoption feeding power concentration stays as my reading. The International AI Safety Report says adoption may shift earnings from workers to owners of capital; that is inequality, and the step to extreme concentration of power is ours.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "23 December 2026: added how unevenly people in different countries use AI, from Google's report on its own products. No rating changed."
    ],
    "plain": "A few companies, governments or groups could end up with far more power than everyone else.",
    "near": "country",
@@ -4234,14 +4248,14 @@
   {
    "id": "ai-divide",
    "label": "Global AI divide",
-   "definition": "Access to AI infrastructure is concentrated in a few nations, leaving poorer regions such as Africa behind.",
+   "definition": "Access to AI infrastructure is concentrated in a few nations, leaving poorer regions such as Africa behind, and a much smaller share of people in poorer countries use AI.",
    "distinct_from": "Extreme power concentration: The divide is between countries and regions; power concentration is control by a small group.",
-   "definition_status": "drafted, awaiting her read",
+   "definition_status": "approved on the 23 Dec 2026 review page (dec-324)",
    "v2_cluster": "systems",
    "type": "dynamic",
    "mit_subdomain_unverified": "6.1 Power centralisation and unfair distribution of benefits",
    "iasr": "systemic",
-   "body": "Africa, with 15% of the world's population, held 1.8% of large-scale data centres in 2023, and all the world's supercomputers sit in 30 nations [src: [[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4]; economies with weaker digital infrastructure could struggle to use AI, widening the global inequality gap [src: [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1].",
+   "body": "Africa, with 15% of the world's population, held 1.8% of large-scale data centres in 2023, and all the world's supercomputers sit in 30 nations [src: [[2024-07-01-african-union-continental-ai-strategy]], s2.4.3.1 and s1.4.4]; economies with weaker digital infrastructure could struggle to use AI, widening the global inequality gap [src: [[2025-03-01-kenya-national-ai-strategy-2025-2030]], s3.1.1]. Google's report on its own AI products (2026) estimates weekly users per person. The fifth of countries with the widest use had 26 times as many as the fifth with the narrowest. Counting only people already online, the gap was about 7 times. The estimates lean on Google's own reckoning of its market share [src: [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]], s.3.1 and s.3.2].",
    "card": "power-concentration",
    "role": "member",
    "reason": "Power concentration between regions, not only between firms and states.",
@@ -5441,7 +5455,8 @@
     "src-0066-F07",
     "src-0066-F28",
     "src-0071-F04",
-    "src-0071-F23"
+    "src-0071-F23",
+    "src-0458-F04"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5456,8 +5471,8 @@
       "assumes": "Exposure to language models translates into displacement (my reading)."
      },
      {
-      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]",
+      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss. Google's logs of its own AI products (2026) show AI touching part of most jobs, but rarely most of one. The 250 work activities where it is used most made up nearly three-quarters of work use, yet covered at least half the activities in only 11% of occupations. The logs leave out company accounts, paid developer use and AI agents, so use at work may be understated. They do not measure job losses.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]; [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (my reading)."
      }
     ],
@@ -8348,7 +8363,8 @@
   "src-0454": "A perspective and demonstration of an approach to screening synthetic nucleic acid orders containing short nucleic acid sequences",
   "src-0455": "Anthropic, 2026",
   "src-0456": "When Did (and Didn't) States Proliferate? Chronicling the Spread of Nuclear Weapons",
-  "src-0457": "Landmine Monitor 2014: release summary"
+  "src-0457": "Landmine Monitor 2014: release summary",
+  "src-0458": "Abi-Rafeh et al., 2026"
  },
  "source_share": {
   "stated": 60,
