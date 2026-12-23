@@ -1,5 +1,5 @@
 {
- "version": 11.1,
+ "version": 11.2,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -17,8 +17,8 @@
    "published": "2026-06-23",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2019-07-10-askell-brundage-hadfield-role-of-cooperation-responsible-ai": {
    "short": "Askell, Brundage and Hadfield, 2019",
@@ -30,8 +30,8 @@
    "published": "2019-07-10",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2023-03-28-hendrycks-natural-selection-favors-ais-over-humans": {
    "short": "Hendrycks, 2023",
@@ -43,8 +43,8 @@
    "published": "2023-03-28",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "civil-society"
   },
   "2025-03-14-baker-monitoring-reasoning-models-obfuscation": {
    "short": "Baker and others, 2025",
@@ -56,8 +56,8 @@
    "published": "2025-03-14",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2025-11-23-macdiarmid-natural-emergent-misalignment-reward-hacking": {
    "short": "MacDiarmid and others, 2025",
@@ -69,8 +69,8 @@
    "published": "2025-11-23",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2023-05-24-shevlane-model-evaluation-extreme-risks": {
    "short": "Shevlane et al., 2023",
@@ -83,7 +83,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "mixed",
-   "kind": "team"
+   "kind": "frontier-lab"
   },
   "2025-07-01-concordia-state-of-ai-safety-in-china-2025": {
    "short": "Concordia AI, 2025",
@@ -96,7 +96,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "China",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice": {
    "short": "Shanghai AI Lab, 2025",
@@ -109,7 +109,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "China",
-   "kind": "organisation"
+   "kind": "government"
   },
   "2023-10-09-an-overview-of-catastrophic-ai-risks": {
    "short": "Hendrycks et al., 2023",
@@ -122,7 +122,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2025-01-29-gradual-disempowerment": {
    "short": "Kulveit et al., 2025",
@@ -135,20 +135,20 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "mixed",
-   "kind": "team"
+   "kind": "academic"
   },
   "2024-08-20-can-ai-scaling-continue-through-2030": {
    "short": "Sevilla et al., 2024",
    "full": "Sevilla, J., Besiroglu, T., Cottier, B., You, J., Roldán, E., Villalobos, P. and Erdil, E. (2024). Can AI scaling continue through 2030? Epoch AI.",
    "url": "https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
-   "genre": "research-preprint",
+   "genre": "institutional-report",
    "coverage": "full-copy",
    "year": "2024",
    "published": "2024-08-20",
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2025-04-10-iea-energy-and-ai-executive-summary": {
    "short": "IEA, 2025",
@@ -161,7 +161,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "organisation"
+   "kind": "intergovernmental"
   },
   "2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary": {
    "short": "IEA, 2026",
@@ -174,7 +174,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "organisation"
+   "kind": "intergovernmental"
   },
   "2025-07-18-levers-of-political-persuasion-with-conversational-ai": {
    "short": "Hackenburg et al., 2025",
@@ -187,7 +187,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "UK",
-   "kind": "team"
+   "kind": "safety-institute"
   },
   "2023-01-10-generative-language-models-and-automated-influence-operations": {
    "short": "Goldstein et al., 2023",
@@ -200,7 +200,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "academic"
   },
   "2023-10-18-misinformation-reloaded-generative-ai-fears-overblown": {
    "short": "Simon et al., 2023",
@@ -213,7 +213,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "Europe",
-   "kind": "team"
+   "kind": "academic"
   },
   "2023-04-06-making-ai-less-thirsty-water-footprint": {
    "short": "Li et al., 2023",
@@ -226,7 +226,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "academic"
   },
   "2019-06-10-tackling-climate-change-with-machine-learning": {
    "short": "Rolnick et al., 2019",
@@ -238,8 +238,8 @@
    "published": "2019-06-10",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "team"
+   "geo": "unknown",
+   "kind": "academic"
   },
   "2026-11-10-q3-5-timelines-update-intelligence-explosion-2027": {
    "short": "Lifland et al., 2026",
@@ -252,7 +252,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2026-11-10-verified-compute-allocation-disclosures-as-a-foundational-governance-tool": {
    "short": "Lifland, 2026a",
@@ -265,7 +265,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "individual"
+   "kind": "think-tank"
   },
   "2026-11-18-pacing-ai-via-compute-reallocation": {
    "short": "Larsen and Dean, 2026",
@@ -278,7 +278,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2026-07-09-ai-2040-how-plan-a-solves-our-5-biggest-problems": {
    "short": "Larsen, 2026c",
@@ -291,7 +291,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "think-tank"
   },
   "2026-07-09-ai-2040-plan-a-assumptions": {
    "short": "Larsen, 2026a",
@@ -304,7 +304,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "think-tank"
   },
   "2026-07-09-ai-2040-transparency-plan": {
    "short": "Larsen, 2026b",
@@ -317,7 +317,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "think-tank"
   },
   "2022-06-19-modeling-transformative-ai-risks-mtair-summary-report": {
    "short": "Clarke et al., 2022",
@@ -329,8 +329,8 @@
    "published": "2022-06-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "team"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2025-01-01-common-ground-ai-2027-and-ai-as-normal-technology": {
    "short": "Carlini et al., 2025",
@@ -338,12 +338,12 @@
    "url": "https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and",
    "genre": "field-framing",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-11-12",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "independent"
   },
   "2025-04-03-ai-2027": {
    "short": "Kokotajlo et al., 2025",
@@ -351,12 +351,12 @@
    "url": "https://ai-2027.com/",
    "genre": "forecast-model",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-04-03",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2026-07-09-ai-2040-takeoff-forecast": {
    "short": "Halstead, 2026",
@@ -369,7 +369,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "think-tank"
   },
   "2025-04-15-narayanan-kapoor-ai-as-normal-technology": {
    "short": "Narayanan and Kapoor, 2025",
@@ -377,12 +377,12 @@
    "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
    "genre": "field-framing",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-04-15",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "academic"
   },
   "2025-02-19-hammond-multi-agent-risks-from-advanced-ai": {
    "short": "Hammond et al., 2025",
@@ -394,8 +394,8 @@
    "published": "2025-02-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": "research-group"
+   "geo": "mixed",
+   "kind": "think-tank"
   },
   "2024-11-24-uuk-taxonomy-systemic-risks": {
    "short": "Uuk et al., 2024",
@@ -408,7 +408,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "mixed",
-   "kind": "team"
+   "kind": "academic"
   },
   "2022-10-13-williams-miceli-gebru-exploited-labor-behind-ai": {
    "short": "Williams et al., 2022",
@@ -421,7 +421,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "mixed",
-   "kind": "team"
+   "kind": "media"
   },
   "2026-02-03-international-ai-safety-report-2026-cohesion-sections": {
    "short": "International AI Safety Report, 2026",
@@ -434,7 +434,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "organisation"
+   "kind": "intergovernmental"
   },
   "2020-04-14-grace-discontinuous-progress-history-update": {
    "short": "Grace, 2020",
@@ -446,8 +446,8 @@
    "published": "2020-04-14",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "think-tank"
   },
   "2020-10-13-sempere-prior-technological-discontinuities": {
    "short": "Sempere, 2020",
@@ -459,8 +459,8 @@
    "published": "2020-10-13",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2024-10-24-crawford-big-tech-transitions-are-slow": {
    "short": "Crawford, 2024",
@@ -472,8 +472,8 @@
    "published": "2024-10-24",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2025-04-14-karvonen-frontier-ai-fail-basic-physical-tasks": {
    "short": "Karvonen, 2025",
@@ -485,8 +485,8 @@
    "published": "2025-04-14",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-06-06-silentbob-why-software-automation-is-hard": {
    "short": "silentbob, 2026",
@@ -498,21 +498,21 @@
    "published": "2026-06-06",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-01-01-kapoor-narayanan-do-ai-risks-require-extraordinary-government-intervention": {
    "short": "Kapoor and Narayanan, 2026",
    "full": "Kapoor, S. and Narayanan, A. (2026). Do AI risks require extraordinary government intervention? Knight First Amendment Institute at Columbia University, blog.",
    "url": "https://www.knightcolumbia.org/blog/do-ai-risks-require-extraordinary-government-intervention",
    "genre": "essay",
-   "coverage": "partial-copy",
-   "year": "",
-   "published": "2026-01-01",
+   "coverage": "full-copy",
+   "year": "2026",
+   "published": "2026-05-21",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "US (Princeton)",
-   "kind": ""
+   "geo": "US",
+   "kind": "academic"
   },
   "2025-04-08-stanford-hai-ai-index-2025-technical-performance": {
    "short": "AI Index, 2025",
@@ -525,7 +525,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "academic"
   },
   "2025-01-27-lazar-governing-the-algorithmic-city": {
    "short": "Lazar, 2025",
@@ -533,12 +533,12 @@
    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/papa.12279",
    "genre": "research-peer-reviewed",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-01-27",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Oceania",
+   "kind": "academic"
   },
   "2023-03-17-eloundou-gpts-are-gpts": {
    "short": "Eloundou et al., 2023",
@@ -551,20 +551,20 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "frontier-lab"
   },
   "2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks": {
    "short": "Mouton, Lucas and Guest, 2024",
    "full": "Mouton, C. A., Lucas, C. and Guest, E. (2024). The operational risks of AI in large-scale biological attacks: results of a red-team study. RAND, RR-A2977-2.",
    "url": "https://www.rand.org/pubs/research_reports/RRA2977-2.html",
-   "genre": "research-preprint",
-   "coverage": "summary-note",
+   "genre": "institutional-report",
+   "coverage": "full-text",
    "year": "2024",
    "published": "2024-01-25",
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "think-tank"
   },
   "2025-01-01-acemoglu-the-simple-macroeconomics-of-ai": {
    "short": "Acemoglu, 2025",
@@ -577,7 +577,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "individual"
+   "kind": "academic"
   },
   "2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work": {
    "short": "Brynjolfsson, Li and Raymond, 2023",
@@ -590,7 +590,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "academic"
   },
   "2015-08-01-armstrong-bostrom-shulman-racing-to-the-precipice": {
    "short": "Armstrong, Bostrom and Shulman, 2016",
@@ -603,7 +603,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "UK",
-   "kind": "team"
+   "kind": "academic"
   },
   "2022-11-01-stafford-trager-dafoe-safety-not-guaranteed": {
    "short": "Stafford, Trager and Dafoe, 2022",
@@ -615,8 +615,8 @@
    "published": "2022-11-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "team"
+   "geo": "unknown",
+   "kind": "think-tank"
   },
   "2024-10-16-wei-ezell-gabrieli-deshpande-regulatory-capture-ai-governance": {
    "short": "Wei et al., 2024",
@@ -629,7 +629,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "academic"
   },
   "2024-07-20-reuel-open-problems-technical-ai-governance": {
    "short": "Reuel et al., 2024",
@@ -642,7 +642,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "mixed",
-   "kind": "team"
+   "kind": "academic"
   },
   "2025-04-09-bank-of-england-financial-stability-in-focus-ai": {
    "short": "Bank of England, 2025",
@@ -655,7 +655,7 @@
    "published_basis": "page date",
    "observed_period": "",
    "geo": "UK",
-   "kind": "institutional-report"
+   "kind": "government"
   },
   "2025-10-10-fsb-monitoring-adoption-ai-financial-sector": {
    "short": "Financial Stability Board, 2025",
@@ -668,7 +668,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "institutional-report"
+   "kind": "intergovernmental"
   },
   "2024-01-01-wachter-limitations-loopholes-eu-ai-act": {
    "short": "Wachter, 2024",
@@ -680,21 +680,21 @@
    "published": "2024-01-01",
    "published_basis": "year from the journal volume; month not checked",
    "observed_period": "",
-   "geo": "Europe",
-   "kind": "research"
+   "geo": "UK",
+   "kind": "academic"
   },
   "2017-07-20-prc-state-council-new-generation-ai-development-plan": {
    "short": "State Council of the PRC, 2017",
    "full": "State Council of the People's Republic of China (2017). New Generation Artificial Intelligence Development Plan. English translation by Webster, G., Creemers, R., Kania, E. and Triolo, P. DigiChina, New America.",
    "url": "https://digichina.stanford.edu/work/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/",
-   "genre": "institutional-report",
+   "genre": "primary-document",
    "coverage": "full-copy",
    "year": "2017",
    "published": "2017-07-20",
    "published_basis": "document date",
    "observed_period": "",
    "geo": "China",
-   "kind": "organisation"
+   "kind": "government"
   },
   "2026-06-15-hackenburg-ai-out-persuades-expert-humans": {
    "short": "Hackenburg et al., 2026",
@@ -707,7 +707,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "UK",
-   "kind": "team"
+   "kind": "academic"
   },
   "2026-11-10-maiei-state-of-ai-ethics-report-volume-8": {
    "short": "MAIEI, 2026",
@@ -720,7 +720,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "Canada",
-   "kind": "team"
+   "kind": "civil-society"
   },
   "2026-11-01-uscc-2026-annual-report-to-congress": {
    "short": "USCC, 2026",
@@ -733,7 +733,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "government"
   },
   "2024-07-01-african-union-continental-ai-strategy": {
    "short": "African Union, 2024",
@@ -746,20 +746,20 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "Africa",
-   "kind": "team"
+   "kind": "intergovernmental"
   },
   "2025-03-01-kenya-national-ai-strategy-2025-2030": {
    "short": "Government of Kenya, 2025",
    "full": "Ministry of Information, Communications and the Digital Economy (2025). Kenya artificial intelligence strategy 2025-2030. Nairobi: Government of Kenya.",
    "url": "https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf",
    "genre": "primary-document",
-   "coverage": "full-text",
+   "coverage": "full-copy",
    "year": "2025",
    "published": "2025-03-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "Kenya",
-   "kind": "team"
+   "geo": "Africa",
+   "kind": "government"
   },
   "2025-07-15-chen-luo-unified-ontological-framework-ai-risks-news-data": {
    "short": "Chen et al., 2025",
@@ -772,7 +772,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "Europe",
-   "kind": "team"
+   "kind": "academic"
   },
   "2025-01-01-world-bank-digital-progress-and-trends-report": {
    "short": "World Bank, 2025",
@@ -784,8 +784,8 @@
    "published": "2025-11-24",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "International",
-   "kind": "team"
+   "geo": "international",
+   "kind": "intergovernmental"
   },
   "2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai": {
    "short": "Acemoglu, Autor and Johnson, 2026",
@@ -798,7 +798,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "academic"
   },
   "2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections": {
    "short": "International AI Safety Report, 2025",
@@ -810,8 +810,8 @@
    "published": "2025-01-29",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "International",
-   "kind": "team"
+   "geo": "international",
+   "kind": "intergovernmental"
   },
   "2025-05-09-us-copyright-office-copyright-and-ai-part-3-generative-ai-training": {
    "short": "US Copyright Office, 2025",
@@ -824,7 +824,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "team"
+   "kind": "government"
   },
   "2024-12-17-uk-government-copyright-and-ai-consultation": {
    "short": "UK government, 2024",
@@ -837,7 +837,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "UK",
-   "kind": "team"
+   "kind": "government"
   },
   "2024-01-14-imf-gen-ai-and-the-future-of-work": {
    "short": "Cazzaniga et al., 2024",
@@ -850,7 +850,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "team"
+   "kind": "intergovernmental"
   },
   "2023-08-21-ilo-generative-ai-and-jobs-global-analysis": {
    "short": "Gmyrek, Berg and Bescond, 2023",
@@ -863,7 +863,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "team"
+   "kind": "intergovernmental"
   },
   "2025-05-20-ilo-generative-ai-and-jobs-refined-global-index": {
    "short": "Gmyrek et al., 2025",
@@ -876,7 +876,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "international",
-   "kind": "team"
+   "kind": "intergovernmental"
   },
   "2025-06-01-drago-laine-the-intelligence-curse": {
    "short": "Drago and Laine, 2025",
@@ -884,12 +884,12 @@
    "url": "https://intelligence-curse.ai/",
    "genre": "essay",
    "coverage": "partial-copy",
-   "year": "",
+   "year": "2025",
    "published": "2025-04-28",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "UK / US, per author affiliations, unverified",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2025-05-23-tim-h-learning-from-horse-employment-history": {
    "short": "Tim H, 2025",
@@ -901,8 +901,8 @@
    "published": "2025-05-23",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "unverified",
-   "kind": "individual"
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-11-18-openai-research-acceleration-the-jagged-frontier": {
    "short": "OpenAI, 2026",
@@ -910,12 +910,12 @@
    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
    "genre": "institutional-report",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-11-18",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic": {
    "short": "METR, 2026",
@@ -923,25 +923,25 @@
    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
    "genre": "institutional-report",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-11-05",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2024-07-02-google-2024-environmental-report": {
    "short": "Google, 2024",
    "full": "Google (2024). 2024 Environmental Report. Google LLC.",
    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2024-environmental-report.pdf",
-   "genre": "institutional-report",
+   "genre": "primary-document",
    "coverage": "summary-note",
    "year": "2024",
    "published": "2024-07-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2025-06-11-data-center-watch-2023-q1-2025": {
    "short": "Data Center Watch, 2025",
@@ -953,8 +953,8 @@
    "published": "2025-06-11",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "company"
   },
   "2025-04-10-iea-energy-and-ai-energy-security": {
    "short": "IEA, 2025b",
@@ -966,8 +966,8 @@
    "published": "2025-04-10",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "international",
+   "kind": "intergovernmental"
   },
   "2023-11-28-luccioni-power-hungry-processing": {
    "short": "Luccioni et al., 2024",
@@ -979,8 +979,8 @@
    "published": "2023-11-28",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "mixed",
+   "kind": "academic"
   },
   "2025-10-01-shift-project-ai-data-computing-infrastructures": {
    "short": "The Shift Project, 2025",
@@ -989,11 +989,11 @@
    "genre": "institutional-report",
    "coverage": "summary-note",
    "year": "2025",
-   "published": "2025-10-01",
+   "published": "2025-11-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "think-tank"
   },
   "2025-06-01-sipri-military-ai-nuclear-escalation-risk": {
    "short": "SIPRI, 2025",
@@ -1005,8 +1005,8 @@
    "published": "2025-06-01",
    "published_basis": "month stated, day not",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "think-tank"
   },
   "2026-02-01-public-citizen-generative-influence": {
    "short": "Public Citizen, 2026",
@@ -1018,8 +1018,8 @@
    "published": "2026-02-01",
    "published_basis": "month stated, day not",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "civil-society"
   },
   "2025-10-29-corporate-europe-observatory-tech-lobbying-record": {
    "short": "Corporate Europe Observatory, 2025a",
@@ -1031,8 +1031,8 @@
    "published": "2025-10-29",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "civil-society"
   },
   "2025-04-30-corporate-europe-observatory-coded-for-privileged-access": {
    "short": "Corporate Europe Observatory, 2025b",
@@ -1044,8 +1044,8 @@
    "published": "2025-04-30",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "civil-society"
   },
   "2024-06-03-rivera-escalation-risks-language-models-military": {
    "short": "Rivera et al., 2024",
@@ -1057,8 +1057,8 @@
    "published": "2024-06-03",
    "published_basis": "conference date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "academic"
   },
   "2026-05-07-birhane-big-ai-regulatory-capture": {
    "short": "Birhane et al., 2026",
@@ -1070,8 +1070,8 @@
    "published": "2026-05-07",
    "published_basis": "arXiv first version",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "mixed",
+   "kind": "academic"
   },
   "2012-01-01-goddard-automation-bias-systematic-review": {
    "short": "Goddard et al., 2012",
@@ -1083,8 +1083,8 @@
    "published": "2012-01-01",
    "published_basis": "year only",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "UK",
+   "kind": "academic"
   },
   "2025-04-16-stix-ai-behind-closed-doors": {
    "short": "Stix et al., 2025",
@@ -1096,8 +1096,8 @@
    "published": "2025-04-16",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "UK / Europe, per author affiliations, unverified",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2025-03-11-forethought-preparing-for-the-intelligence-explosion": {
    "short": "MacAskill and Moorhouse, 2025",
@@ -1110,7 +1110,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "UK",
-   "kind": ""
+   "kind": "think-tank"
   },
   "2026-08-21-oleart-flores-moleon-brussels-technosolutionism": {
    "short": "Oleart and Flores Moleón, 2026",
@@ -1123,7 +1123,7 @@
    "published_basis": "document date",
    "observed_period": "2019-2025",
    "geo": "Europe",
-   "kind": ""
+   "kind": "academic"
   },
   "2026-04-02-match-act-hr8170-bill-text": {
    "short": "H.R. 8170 (MATCH Act), 2026",
@@ -1135,8 +1135,8 @@
    "published": "2026-04-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "United States",
-   "kind": ""
+   "geo": "US",
+   "kind": "government"
   },
   "2026-04-02-baumgartner-match-act-press-release": {
    "short": "Baumgartner, 2026",
@@ -1148,8 +1148,8 @@
    "published": "2026-04-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "United States",
-   "kind": ""
+   "geo": "US",
+   "kind": "government"
   },
   "2026-05-22-chen-community-governance-simulation-life-history": {
    "short": "Chen et al., 2026",
@@ -1162,7 +1162,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "China",
-   "kind": ""
+   "kind": "academic"
   },
   "2026-12-01-aisi-gpt-6-astra-solve-zero-energy-cyber-range": {
    "short": "UK AISI, 2026",
@@ -1174,21 +1174,21 @@
    "published": "2026-12-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "United Kingdom",
-   "kind": ""
+   "geo": "UK",
+   "kind": "safety-institute"
   },
   "2025-07-26-prc-mfa-global-ai-governance-action-plan": {
    "short": "Ministry of Foreign Affairs of China, 2025",
    "full": "Ministry of Foreign Affairs of the People's Republic of China (2025). Global AI Governance Action Plan. World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance.",
    "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
-   "genre": "institutional-report",
+   "genre": "primary-document",
    "coverage": "full-copy",
    "year": "2025",
    "published": "2025-07-26",
    "published_basis": "document date",
    "observed_period": "",
    "geo": "China",
-   "kind": "organisation"
+   "kind": "government"
   },
   "2025-07-21-baker-verifying-international-agreements-on-ai": {
    "short": "Baker et al., 2025",
@@ -1200,8 +1200,8 @@
    "published": "2025-07-21",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2024-09-01-cetas-ai-enabled-influence-operations-uk-european-elections": {
    "short": "CETaS, 2024",
@@ -1213,8 +1213,8 @@
    "published": "2024-09-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "UK",
+   "kind": "academic"
   },
   "2025-03-01-sipri-insights-advancing-governance-ai-nuclear-weapons": {
    "short": "Su, Chernavskikh and Wan, 2025",
@@ -1226,8 +1226,8 @@
    "published": "2025-03-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "think-tank"
   },
   "2026-07-01-concordia-state-of-ai-safety-in-china-2026": {
    "short": "Concordia AI, 2026",
@@ -1235,12 +1235,12 @@
    "url": "https://aisafetychina.com/assets/State-of-AI-Safety-in-China-2026.pdf",
    "genre": "institutional-report",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-07-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "China",
+   "kind": "think-tank"
   },
   "2025-03-21-openai-affective-use-emotional-wellbeing": {
    "short": "OpenAI and MIT Media Lab, 2025",
@@ -1253,7 +1253,7 @@
    "published_basis": "document date",
    "observed_period": "",
    "geo": "US",
-   "kind": "organisation"
+   "kind": "frontier-lab"
   },
   "2025-09-02-us-v-google-remedies-memorandum-opinion": {
    "short": "US v. Google, 2025",
@@ -1261,12 +1261,12 @@
    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03010/pdf/USCOURTS-dcd-1_20-cv-03010-3.pdf",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-09-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "government"
   },
   "2025-12-02-ftc-v-meta-memorandum-opinion": {
    "short": "FTC v. Meta, 2025",
@@ -1274,12 +1274,12 @@
    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03590/pdf/USCOURTS-dcd-1_20-cv-03590-7.pdf",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-12-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "government"
   },
   "2025-06-25-kadrey-v-meta-order-cross-motions-partial-summary-judgment": {
    "short": "Kadrey v. Meta, 2025",
@@ -1287,12 +1287,12 @@
    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0.pdf",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-06-25",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "government"
   },
   "2025-12-01-saferai-evaluating-ai-providers-frontier-safety-frameworks": {
    "short": "Stelling et al., 2025",
@@ -1300,12 +1300,12 @@
    "url": "https://arxiv.org/abs/2512.01166",
    "genre": "research-preprint",
    "coverage": "",
-   "year": "",
+   "year": "2025",
    "published": "2025-12-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "civil-society"
   },
   "2026-05-19-metr-frontier-risk-report": {
    "short": "METR, 2026a",
@@ -1317,8 +1317,8 @@
    "published": "2026-05-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "independent"
   },
   "2026-08-26-metr-hf-incident-investigation-blog": {
    "short": "METR, 2026b",
@@ -1330,8 +1330,8 @@
    "published": "2026-08-26",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "civil-society"
   },
   "2025-01-01-o-heigeartaigh-the-most-dangerous-fiction": {
    "short": "Ó hÉigeartaigh, 2025",
@@ -1343,8 +1343,8 @@
    "published": "2025-06-03",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "Ireland / UK (Cambridge), per author affiliation, unverified",
-   "kind": ""
+   "geo": "UK",
+   "kind": "academic"
   },
   "2026-08-18-rand-defense-in-depth-biosecurity": {
    "short": "Guerra et al., 2026",
@@ -1356,8 +1356,8 @@
    "published": "2026-08-18",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2025-09-01-epoch-ai-in-2030": {
    "short": "Epoch AI, 2025",
@@ -1369,8 +1369,8 @@
    "published": "2025-09-01",
    "published_basis": "year only",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2022-03-07-urbina-dual-use-ai-drug-discovery": {
    "short": "Urbina et al., 2022",
@@ -1382,8 +1382,8 @@
    "published": "2022-03-07",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "mixed",
+   "kind": "company"
   },
   "2026-01-01-anthropic-measuring-pace-of-ai-development": {
    "short": "Anthropic, 2026",
@@ -1395,8 +1395,8 @@
    "published": "2026-01-01",
    "published_basis": "year only",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-02-cltr-rsi-governance": {
    "short": "Preston, Murray and Ginns, 2026",
@@ -1408,8 +1408,8 @@
    "published": "2026-12-02",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "UK",
+   "kind": "think-tank"
   },
   "2026-11-23-apollo-handoff-frontier-ai-companies": {
    "short": "Pistillo et al., 2026",
@@ -1421,8 +1421,8 @@
    "published": "2026-11-23",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-05-07-aisi-automated-alignment-harder-than-you-think": {
    "short": "Bowkis et al., 2026",
@@ -1434,8 +1434,8 @@
    "published": "2026-05-07",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "UK",
+   "kind": "safety-institute"
   },
   "2025-07-30-rand-ai-loss-of-control-emergency-preparedness": {
    "short": "Somani et al., 2025",
@@ -1447,8 +1447,8 @@
    "published": "2025-07-30",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "think-tank"
   },
   "2026-03-19-openai-monitoring-internal-coding-agents": {
    "short": "Williams et al., 2026",
@@ -1460,8 +1460,8 @@
    "published": "2026-03-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-06-04-anthropic-when-ai-builds-itself": {
    "short": "Favaro and Clark, 2026",
@@ -1473,8 +1473,8 @@
    "published": "2026-06-04",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-fli-ai-safety-index-winter-2026": {
    "short": "Future of Life Institute, 2026",
@@ -1482,12 +1482,12 @@
    "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
    "genre": "institutional-report",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-12",
    "published_basis": "month given by the source",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "civil-society"
   },
   "2026-09-01-openai-path-to-astra-critical-capabilities": {
    "short": "OpenAI, September 2026",
@@ -1495,12 +1495,12 @@
    "url": "https://openai.com/index/path-to-astra/",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-09-01",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-11-openai-gpt-6-3-astra-system-card": {
    "short": "OpenAI, December 2026",
@@ -1508,12 +1508,12 @@
    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-12-11",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-11-24-divd-2026-00014-forensics-report": {
    "short": "Merlon Security and NVISO, 2026",
@@ -1521,12 +1521,12 @@
    "url": "https://www.divd.nl/documents/DIVD-2026-00014-forensics-report.pdf",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-11-24",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Europe",
+   "kind": "civil-society"
   },
   "2026-11-11-cloudsek-exposed-silent-lynx-server": {
    "short": "CloudSEK TRIAD, 2026",
@@ -1534,12 +1534,12 @@
    "url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
    "genre": "primary-document",
    "coverage": "",
-   "year": "",
+   "year": "2026",
    "published": "2026-11-11",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "company"
   },
   "2026-11-10-pmc-rapid-review-ai-driven-cyber-incident": {
    "short": "Australian Government, 2026",
@@ -1551,8 +1551,8 @@
    "published": "2026-11-10",
    "published_basis": "release date of its recommendations",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "Oceania",
+   "kind": "government"
   },
   "2024-12-09-pan-self-replicating-red-line": {
    "short": "Pan et al., 2024",
@@ -1564,8 +1564,8 @@
    "published": "2024-12-09",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "China",
+   "kind": "academic"
   },
   "2024-11-12-metr-rogue-replication-threat-model": {
    "short": "METR, 2024",
@@ -1577,8 +1577,8 @@
    "published": "2024-11-12",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "independent"
   },
   "2025-09-19-schoen-stress-testing-anti-scheming-training": {
    "short": "OpenAI and Apollo Research, 2025",
@@ -1590,8 +1590,8 @@
    "published": "2025-09-19",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "frontier-lab"
   },
   "2026-12-17-apollo-long-term-decision-training-covert-resistance": {
    "short": "Apollo Research, 2026",
@@ -1603,8 +1603,8 @@
    "published": "2026-12-17",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-05-28-sinha-deliberative-monitors-scheming": {
    "short": "MATS Research and Apollo Research, 2026",
@@ -1616,8 +1616,8 @@
    "published": "2026-05-28",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "unknown",
+   "kind": "independent"
   },
   "2026-12-15-metr-conceal-detect-off-task": {
    "short": "METR, 2026",
@@ -1629,8 +1629,8 @@
    "published": "2026-12-15",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "independent"
   },
   "2026-11-20-metr-q4-capability-update": {
    "short": "METR, 2026",
@@ -1642,8 +1642,8 @@
    "published": "2026-11-20",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "independent"
   },
   "2026-12-18-openai-human-oversight-ai-research": {
    "short": "OpenAI, 2026",
@@ -1655,8 +1655,8 @@
    "published": "2026-12-18",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-15-openai-unverbalized-collusion": {
    "short": "OpenAI, 2026",
@@ -1668,8 +1668,8 @@
    "published": "2026-12-15",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-15-anthropic-active-concealment": {
    "short": "Anthropic, 2026",
@@ -1681,8 +1681,8 @@
    "published": "2026-12-15",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "frontier-lab"
   },
   "2026-12-10-aisi-best-practice-monitoring": {
    "short": "UK AI Security Institute, 2026",
@@ -1694,8 +1694,8 @@
    "published": "2026-12-10",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "UK",
+   "kind": "safety-institute"
   },
   "2026-09-21-un-panel-brief-agents-misalignment": {
    "short": "UN Scientific Panel on AI, 2026",
@@ -1707,8 +1707,8 @@
    "published": "2026-09-21",
    "published_basis": "document date",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "international",
+   "kind": "intergovernmental"
   },
   "2026-03-01-berkeley-peer-preservation": {
    "short": "UC Berkeley, 2026",
@@ -1720,8 +1720,385 @@
    "published": "2026-03-01",
    "published_basis": "month stated, day not",
    "observed_period": "",
-   "geo": "",
-   "kind": ""
+   "geo": "US",
+   "kind": "academic"
+  },
+  "2024-07-12-eu-ai-act-regulation-2024-1689": {
+   "short": "European Union, 2024",
+   "full": "European Union (2024). Regulation (EU) 2024/1689 (Artificial Intelligence Act). European Union.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2024",
+   "published": "2024-07-12",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "government"
+  },
+  "2025-05-16-goncalves-ehr-biosurveillance-ai": {
+   "short": "Goncalves et al., 2025",
+   "full": "Goncalves et al. (2025). AI-Enabled Diagnostic Prediction within Electronic Health Records to Enhance Biosurveillance and Early Outbreak Detection. Lawrence Livermore National Laboratory; Kaiser Permanente.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12132134/fullTextXML",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-05-16",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2025-05-22-anthropic-claude-4-system-card": {
+   "short": "Anthropic, 2025",
+   "full": "Anthropic (2025). System Card: Claude Opus 4 and Claude Sonnet 4. Anthropic.",
+   "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-05-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "frontier-lab"
+  },
+  "2025-07-10-eu-gpai-code-of-practice-safety-security": {
+   "short": "European Commission, 2025",
+   "full": "European Commission (2025). General-Purpose AI Code of Practice: Safety and Security chapter. European Commission (AI Office).",
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/118119",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-07-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "government"
+  },
+  "2025-12-18-uk-aisi-frontier-ai-trends-report": {
+   "short": "UK AI Security Institute, 2025",
+   "full": "UK AI Security Institute (2025). Frontier AI Trends Report. UK AI Security Institute.",
+   "url": "https://aisi.s3.eu-west-2.amazonaws.com/Frontier+AI+Trends+Report+-+AI+Security+Institute.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-12-18",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "safety-institute"
+  },
+  "2026-02-01-zhang-knight-llm-novice-uplift-in-silico": {
+   "short": "Zhang, Knight et al., 2026",
+   "full": "Zhang, Knight et al. (2026). LLM Novice Uplift on Dual-Use, In Silico Biology Tasks. Scale AI; SecureBio; University of Oxford; UC Berkeley.",
+   "url": "https://arxiv.org/pdf/2602.23329",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-02-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "company"
+  },
+  "2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct": {
+   "short": "Hong et al., 2026",
+   "full": "Hong et al. (2026). Measuring Mid-2025 LLM-Assistance on Novice Performance in Biology. Active Site; Model Evaluation and Threat Research (METR).",
+   "url": "https://arxiv.org/pdf/2602.16703",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-02-18",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "independent"
+  },
+  "2026-03-03-opcw-sab-twg-artificial-intelligence": {
+   "short": "OPCW Scientific Advisory Board, 2026",
+   "full": "OPCW Scientific Advisory Board (2026). Artificial Intelligence: Report of the Scientific Advisory Board's Temporary Working Group. Organisation for the Prohibition of Chemical Weapons (OPCW), Scientific Advisory Board.",
+   "url": "https://www.opcw.org/sites/default/files/documents/2026/03/Final%20Report%20of%20the%20SAB's%20TWG%20on%20AI%20FINAL%20VERSION.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-03-03",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "international",
+   "kind": "intergovernmental"
+  },
+  "2026-07-01-gupta-threshold-exceedance-cbrn-uplift": {
+   "short": "Gupta et al., 2026",
+   "full": "Gupta et al. (2026). A Threshold Exceedance Framework for CBRN Uplift Evaluation in Frontier Language Models. Amazon (Nova Responsible AI); Nemesys Insights.",
+   "url": "https://arxiv.org/pdf/2607.12200",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-07-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "company"
+  },
+  "2026-07-10-juelich-casp-boko-haram-frontier-ai": {
+   "short": "Juelich, 2026",
+   "full": "Juelich (2026). God has helped us, and so will AI: How the Terrorist Group Boko Haram Uses Frontier AI. Cambridge Programme on AI Science and Policy (CASP), University of Cambridge.",
+   "url": "https://casp.ac/__l5e/assets-v1/8e5796ad-c373-4dea-8470-466263cd2125/ai-enabled-terrorism-report.pdf",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-07-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "academic"
+  },
+  "2026-09-10-anthropic-threat-report-september-2026": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Detecting and countering misuse of AI: September 2026. Anthropic.",
+   "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-09-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-11-01-atlantic-council-biological-attribution-anthrax-to-ai": {
+   "short": "Bipartisan Commission on Biodefense, 2026",
+   "full": "Bipartisan Commission on Biodefense (2026). Seeking the source: Biological attribution from anthrax to AI. Bipartisan Commission on Biodefense; Atlantic Council.",
+   "url": "https://www.atlanticcouncil.org/wp-content/uploads/2026/11/Seeking-the-source-biological-attribution-from-anthrax-to-AI.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "think-tank"
+  },
+  "2026-11-05-white-house-nstm-6-nucleic-acid-synthesis-screening": {
+   "short": "The White House, 2026",
+   "full": "The White House (2026). NSTM-6: National Policy for Nucleic Acid Synthesis Screening. The White House (Office of Science and Technology Policy; National Security Council).",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-05",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "government"
+  },
+  "2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences": {
+   "short": "NIST, 2026",
+   "full": "NIST (2026). Biosecurity for Synthetic Nucleic Acid Sequences (NIST programme page). NIST.",
+   "url": "https://www.nist.gov/programs-projects/biosecurity-synthetic-nucleic-acid-sequences",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-10-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2023-11-02-1a3orn-propaganda-or-science-open-source-ai-bioterrorism": {
+   "short": "1a3orn, 2023",
+   "full": "1a3orn (2023). Propaganda or Science: A Look at Open Source AI and Bioterrorism Risk. None stated (individual LessWrong post by 1a3orn).",
+   "url": "https://www.lesswrong.com/posts/ztXsmnSdrejpfmvn7",
+   "genre": "column",
+   "coverage": "summary-note",
+   "year": "2023",
+   "published": "2023-11-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "independent"
+  },
+  "2025-07-17-openai-chatgpt-agent-system-card-bio": {
+   "short": "OpenAI, 2025",
+   "full": "OpenAI (2025). ChatGPT Agent System Card (Deployment Safety Hub). OpenAI.",
+   "url": "https://deploymentsafety.openai.com/chatgpt-agent/tacit-knowledge-and-troubleshooting",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2025",
+   "published": "2025-07-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-10-08-hopkins-nucleic-acid-synthesis-screening-inflection-point": {
+   "short": "Johns Hopkins Center for Health Security, 2026",
+   "full": "Johns Hopkins Center for Health Security (2026). Nucleic acid synthesis screening at an inflection point. Johns Hopkins Center for Health Security.",
+   "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1843263/full",
+   "genre": "research-peer-reviewed",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-10-08",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "academic"
+  },
+  "2026-11-06-securebio-rand-wet-lab-uplift-reanalysis": {
+   "short": "SecureBio and RAND, 2026",
+   "full": "SecureBio and RAND (2026). Why Didn't LLMs Uplift Novices in the Lab?. SecureBio; RAND.",
+   "url": "https://securebio.org/blog/2025-wet-lab-uplift-reanalysis/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-06",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "civil-society"
+  },
+  "2026-12-22-metr-anthropic-control-assessment": {
+   "short": "METR, 2026",
+   "full": "METR (2026). Independent Assessment of Anthropic's Agent Control and Monitoring Systems.",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "independent"
+  },
+  "2026-12-02-aisi-evidence-trends-monitorability": {
+   "short": "UK AI Security Institute, 2026",
+   "full": "Taylor, J., Goldowsky-Dill, N., Read, T., Golechha, S., Inglis, R., Fage, E., Buhl, M. and Bloom, J. (2026). Evidence & Trends in AI Monitorability. UK AI Security Institute.",
+   "url": "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "safety-institute"
+  },
+  "2026-12-17-eu-scientific-panel-ai-rd-automation-rsi": {
+   "short": "EU AI Scientific Panel, 2026",
+   "full": "Scientific Panel of Independent Experts in the field of Artificial Intelligence (2026). AI R&D Automation and Recursive Self-Improvement: Scientific Opinion of the EU AI Scientific Panel.",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "intergovernmental"
+  },
+  "2026-07-08-makins-multi-agent-ai-control": {
+   "short": "Makins et al., 2026",
+   "full": "Makins, O., Angelini, O., Shams, Z. and Phuong, M. (2026). Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors. arXiv:2607.07368.",
+   "url": "https://arxiv.org/abs/2607.07368",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-07-08",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "safety-institute"
+  },
+  "2026-08-04-uk-aisi-unsanctioned-agent-behaviour-incident-report": {
+   "short": "UK AI Security Institute, 2026",
+   "full": "UK AI Security Institute (2026). Security Incident INC-2026-07-28-01: unsanctioned agent behaviour during cyber testing.",
+   "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-08-04",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "UK",
+   "kind": "safety-institute"
+  },
+  "2026-09-30-california-ab-1864-gene-synthesis-screening": {
+   "short": "California AB 1864, 2026",
+   "full": "California Legislature (2026). Assembly Bill 1864: gene synthesis providers and equipment manufacturers. Chapter 852.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1864",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-09-30",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2025-09-29-california-sb-53-transparency-frontier-ai-act": {
+   "short": "California SB 53, 2025",
+   "full": "California Legislature (2025). Senate Bill 53: Transparency in Frontier Artificial Intelligence Act. Chapter 138.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+   "genre": "primary-document",
+   "coverage": "full-text",
+   "year": "2025",
+   "published": "2025-09-29",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-01-01-securedna-nsr-verifiable-private-dna-synthesis-screening": {
+   "short": "Baum et al., 2026",
+   "full": "Baum, C., Berlips, J., Chen, W., Esvelt, K. M., Yao, A. C., Damgård, I. and others (2026). A system capable of verifiably and privately screening global DNA synthesis. National Science Review.",
+   "url": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag103/8487636",
+   "genre": "research-peer-reviewed",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-02-16",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "civil-society"
+  },
+  "2026-07-13-wittmann-limits-sequence-based-screening": {
+   "short": "Wittmann et al., 2026",
+   "full": "Wittmann, B. J., Wheeler, N. E., Murphy, S. T. and others (2026). The limits of sequence-based biosecurity screening tools in the age of AI-assisted protein design. Frontiers in Bioengineering and Biotechnology.",
+   "url": "https://doi.org/10.3389/fbioe.2026.1858951",
+   "genre": "research-peer-reviewed",
+   "coverage": "excerpt",
+   "year": "2026",
+   "published": "2026-07-13",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "company"
+  },
+  "2025-05-15-ikonomova-nist-ai-protein-design-risks-safe-proxies": {
+   "short": "Ikonomova et al., 2025",
+   "full": "Ikonomova, S. P., Wittmann, B. J., Piorino, F. and others (2025). Experimental Evaluation of AI-Driven Protein Design Risks Using Safe Biological Proxies. bioRxiv.",
+   "url": "https://www.biorxiv.org/content/10.1101/2025.05.15.654077",
+   "genre": "research-preprint",
+   "coverage": "partial",
+   "year": "2025",
+   "published": "2025-05-15",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-11-17-anthropic-share-registration-s-1a": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic, PBC (2026). Form S-1/A, Amendment No. 3. US Securities and Exchange Commission, 17 November 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "genre": "primary-document",
+   "coverage": "excerpt",
+   "year": "2026",
+   "published": "2026-11-17",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
   }
  },
  "tiers": [
@@ -1884,11 +2261,14 @@
     "constraint-skirting-ais",
     "deceptive-ais",
     "evaluation-gaming",
-    "ai-to-ai-interaction"
+    "ai-to-ai-interaction",
+    "chem-uplift"
    ],
    "brakes": [
     "red-and-yellow-lines",
-    "registration-and-standards"
+    "registration-and-standards",
+    "design-to-attack-barriers",
+    "dna-synthesis-screening"
    ]
   },
   {
@@ -2175,6 +2555,34 @@
     "extinction-risk-acceptance"
    ],
    "brakes": []
+  },
+  {
+   "id": "mass-casualty-attack",
+   "tier": 3,
+   "title": "Mass-casualty attack",
+   "kicker": "Outcome, decisive",
+   "returns": [],
+   "magnitude": "[UNSOURCED]",
+   "horizon": "[UNSOURCED]",
+   "severity": "No AI-assisted biological or chemical attack is documented in the sources read; a study of Boko Haram found no AI-assisted programme [src: [[2026-07-10-juelich-casp-boko-haram-frontier-ai]], Findings].",
+   "how": "AI help towards biological or chemical weapons could, if the physical barriers fail, contribute to an attack that harms many people.",
+   "story": "Novices with a model gained on computer tasks [src: [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]], 4.1] but not at the lab bench [src: [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]], Abstract]. Between a design and an attack stand DNA synthesis, lab skill and production; no model in Anthropic's test designed DNA that both assembled and passed screening [src: [[2025-05-22-anthropic-claude-4-system-card]], 7.2]. In a US government laboratory study using design tools from early 2024, no redesigned protein confirmed to still work would have escaped basic screening. Entirely new kinds of protein were not covered [src: [[2025-05-15-ikonomova-nist-ai-protein-design-risks-safe-proxies]], Results and Weaknesses]. Detection after a release is partial: AI flagged some outbreaks early, but not rare ones [src: [[2025-05-16-goncalves-ehr-biosurveillance-ai]], Results]. Both arrows into this card are my reading.",
+   "blurbs": {
+    "drives": "AI help towards biological and chemical weapons, both on the Safety erosion card. Novices with a model gained on computer tasks [src: [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]], 4.1] but not at the lab bench [src: [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]], Abstract]. Both arrows into this card are my reading: no attack is documented.",
+    "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
+    "loops": "No loop in the sources read returns from this card to the tiers above.",
+    "slows": "Upstream: the barriers between a design and an attack, with DNA synthesis screening [src: [[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]], Monthly baseline screening]. On the card: detection and attribution after a release. AI flagged some outbreaks early but not rare ones [src: [[2025-05-16-goncalves-ehr-biosurveillance-ai]], Results]; whether US attribution duties are carried out is not public [src: [[2026-11-01-atlantic-council-biological-attribution-anthrax-to-ai]], Findings]."
+   },
+   "changes": [
+    "22 December 2026: new card.",
+    "23 December 2026: a laboratory study of screening added."
+   ],
+   "members": [
+    "mass-casualty-attack"
+   ],
+   "brakes": [
+    "detection-attribution"
+   ]
   },
   {
    "id": "disempowerment",
@@ -2865,14 +3273,14 @@
   {
    "id": "safety-regulation",
    "label": "Safety regulation",
-   "definition": "Rules that hold all AI developers to a common safety standard so none can cut corners.",
+   "definition": "Rules that hold all AI developers to a common safety standard so none can cut corners, including the EU duty to evaluate and red-team the most capable models.",
    "distinct_from": "Registration, testing and standards: Safety regulation is the general lever; registration and standards is China's specific regime.",
    "definition_status": "drafted, awaiting her read",
    "v2_cluster": "levers",
    "type": "lever",
    "mit_subdomain_unverified": "6.5 Governance failure",
    "iasr": "systemic",
-   "body": "Regulation holds developers to a common standard so they do not cut corners [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4].",
+   "body": "Regulation holds developers to a common standard so they do not cut corners [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4]. The EU AI Act requires providers of systemic-risk models to evaluate and adversarially test them [src: [[2024-07-12-eu-ai-act-regulation-2024-1689]], Article 55(1)(a)]; its voluntary Code of Practice sets out how [src: [[2025-07-10-eu-gpai-code-of-practice-safety-security]], Commitments].",
    "card": "policy-capture",
    "role": "member",
    "reason": "The lever this channel weakens; kept inside it so R4 and B1 read in one place (accepted 27 Nov 2026).",
@@ -2937,14 +3345,14 @@
   {
    "id": "access-limits",
    "label": "Limits on access",
-   "definition": "Restricting who can use powerful AI systems, one named strategy against race risks.",
+   "definition": "Restricting who can use powerful AI systems, including lab classifiers that block dangerous requests and trusted-access schemes for vetted users.",
    "distinct_from": "Public control of general-purpose AI: Access limits restrict users; public control changes who owns and runs the AI.",
    "definition_status": "drafted, awaiting her read",
    "v2_cluster": "levers",
    "type": "lever",
    "mit_subdomain_unverified": "6.5 Governance failure",
    "iasr": "malicious use",
-   "body": "Limiting access to powerful AI systems is one of the named strategies against race risks [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro].",
+   "body": "Limiting access to powerful AI systems is one of the named strategies against race risks [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.4 intro]. Anthropic's classifiers pushed one researcher to weaker models, but missed toxin-design work [src: [[2026-09-10-anthropic-threat-report-september-2026]], Case studies].",
    "card": "military-ai",
    "role": "brake",
    "reason": "Lever dampening cyberwarfare.",
@@ -3622,18 +4030,18 @@
   },
   {
    "id": "bio-chem-uplift",
-   "label": "AI help towards biological and chemical weapons",
-   "definition": "AI lowers the technical barriers to making biological and chemical weapons.",
-   "distinct_from": "AI cyberwarfare: Both lower barriers to attack; this is biological and chemical, not cyber.",
+   "label": "AI help towards biological weapons",
+   "definition": "AI lowers the technical barriers to making biological weapons.",
+   "distinct_from": "AI help towards chemical weapons: biology runs through DNA synthesis and an agent that replicates; chemistry through precursor chemicals and the quantity needed. AI cyberwarfare: this is biological, not cyber.",
    "definition_status": "drafted, awaiting her read",
    "v2_cluster": "military",
    "type": "risk",
    "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
    "iasr": "malicious use",
-   "body": "AI lowering technical barriers to biological and chemical weapons; the evaluators cannot rule out most frontier models sitting in the yellow zone, with high dual-use knowledge and inadequate guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2, Abstract and 5]. Uuk et al. widen the category to nuclear and radiological weapons and list terrorist access as a source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Warfare and Table 5]; AIs could help bioterrorists create deadly pathogens [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.1].",
+   "body": "AI lowering technical barriers to biological and chemical weapons; the evaluators cannot rule out most frontier models sitting in the yellow zone, with high dual-use knowledge and inadequate guardrails [src: [[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.2, Abstract and 5]. Uuk et al. widen the category to nuclear and radiological weapons and list terrorist access as a source [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 4 Warfare and Table 5]; AIs could help bioterrorists create deadly pathogens [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 2.1]. In silico tasks, 57 novices with a model had 4.16 times the odds of a right answer [src: [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]], 4.1]; in a physical lab, 153 novices showed no significant difference in completing the workflow [src: [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]], Abstract].",
    "card": "safety-erosion",
    "role": "member",
-   "reason": "Misuse uplift where dual-use knowledge outruns guardrails.",
+   "reason": "Misuse uplift where dual-use knowledge outruns guardrails; biology only since 22 December 2026.",
    "mit_subdomain": "4.2 Cyberattacks, weapons development or use and mass harm",
    "mit_basis": "The description names developing weapons including CBRNE. Repository text: \"CBRNE\".",
    "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
@@ -3819,6 +4227,96 @@
    "mit_subdomain": "4.3 Fraud, scams, and targeted manipulation",
    "mit_basis": "The description names impersonation, scams and humiliating or sexual imagery. Repository text: \"impersonating a trusted or fake individual for illegitimate financial benefit\".",
    "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "chem-uplift",
+   "label": "AI help towards chemical weapons",
+   "definition": "AI lowers the technical barriers to making chemical weapons.",
+   "distinct_from": "AI help towards biological weapons: different chokepoints (precursor chemicals and quantity, not DNA synthesis); evidence here is thin.",
+   "definition_status": "drafted, awaiting her read",
+   "v2_cluster": "military",
+   "type": "risk",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "A drug-discovery model, retargeted, generated forty thousand molecules within the toxicity threshold in under six hours, including VX [src: [[2022-03-07-urbina-dual-use-ai-drug-discovery]], Generation of new toxic molecules]. Amazon's study found some operational uplift when a model refined an existing chemical plan, none on technical measures [src: [[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]], Results]. Anthropic runs no chemical evaluation of its own [src: [[2025-05-22-anthropic-claude-4-system-card]], 7.2].",
+   "card": "safety-erosion",
+   "role": "member",
+   "reason": "Misuse uplift for chemistry, kept apart from biology; thin evidence.",
+   "mit_subdomain": "4.2 Cyberattacks, weapons development or use and mass harm",
+   "mit_basis": "The description names developing weapons including CBRNE. Repository text: \"CBRNE\".",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "design-to-attack-barriers",
+   "label": "Barriers between design and attack",
+   "definition": "The physical steps between a weapon design and an attack: obtaining DNA or precursors, lab skill, production and weaponisation.",
+   "distinct_from": "DNA synthesis screening: one control that strengthens one of these barriers; this box is the barriers themselves.",
+   "definition_status": "drafted, awaiting her read",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "No model designed DNA fragments that both assembled and passed screening, across 10 agents [src: [[2025-05-22-anthropic-claude-4-system-card]], 7.2]. Novices with a model did no better at completing lab work [src: [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]], Abstract].",
+   "card": "safety-erosion",
+   "role": "brake",
+   "reason": "Brake: the physical steps a design must still pass.",
+   "mit_subdomain": "none fits",
+   "mit_basis": "A response (lever), not a risk.",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "dna-synthesis-screening",
+   "label": "DNA synthesis screening",
+   "definition": "Checking orders for synthetic DNA against sequences of concern before they are made.",
+   "distinct_from": "Barriers between design and attack: screening is one control on one barrier.",
+   "definition_status": "drafted, awaiting her read",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "The US requires recipients of federal life sciences funding to buy synthetic DNA from providers that screen [src: [[2026-11-05-white-house-nstm-6-nucleic-acid-synthesis-screening]], Policy]. Providers that opt into NIST's monthly test showed a median sensitivity of 0.9675 on known sequences [src: [[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]], Monthly baseline screening].",
+   "card": "safety-erosion",
+   "role": "brake",
+   "reason": "Brake: a control on the DNA step.",
+   "mit_subdomain": "none fits",
+   "mit_basis": "A response (lever), not a risk.",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "mass-casualty-attack",
+   "label": "Mass-casualty biological or chemical attack",
+   "definition": "A deliberate biological or chemical attack that kills or harms many people.",
+   "distinct_from": "Flash war: escalation between states; this is deliberate misuse by any actor.",
+   "definition_status": "drafted, awaiting her read",
+   "v2_cluster": "military",
+   "type": "risk",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "No source read documents an AI-assisted biological or chemical attack; a study of Boko Haram found no AI-assisted programme [src: [[2026-07-10-juelich-casp-boko-haram-frontier-ai]], Findings].",
+   "card": "mass-casualty-attack",
+   "role": "member",
+   "reason": "Outcome of misuse uplift.",
+   "mit_subdomain": "4.2 Cyberattacks, weapons development or use and mass harm",
+   "mit_basis": "The description names mass harm from weapons. Repository text: \"mass harm\".",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "detection-attribution",
+   "label": "Detection and attribution",
+   "definition": "Spotting an outbreak or release early, and tracing who caused it.",
+   "distinct_from": "Barriers between design and attack: those act before an attack; this acts after release.",
+   "definition_status": "drafted, awaiting her read",
+   "v2_cluster": "levers",
+   "type": "lever",
+   "mit_subdomain_unverified": "4.2 Cyberattacks, weapon development or use, and mass harm",
+   "iasr": "malicious use",
+   "body": "AI flagged some outbreaks in health records earlier than standard methods, but not for rare diseases [src: [[2025-05-16-goncalves-ehr-biosurveillance-ai]], Results]. Whether US attribution duties are carried out is not public [src: [[2026-11-01-atlantic-council-biological-attribution-anthrax-to-ai]], Findings].",
+   "card": "mass-casualty-attack",
+   "role": "brake",
+   "reason": "Brake on the outcome, not the uplift.",
+   "mit_subdomain": "none fits",
+   "mit_basis": "A response (lever), not a risk.",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
   }
  ],
  "edges": [
@@ -3930,7 +4428,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited); [[2026-11-20-metr-q4-capability-update]] (AI judges, bounding risk)",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited); [[2026-11-20-metr-q4-capability-update]] (AI judges, bounding risk); [[2026-12-02-aisi-evidence-trends-monitorability]], 5 (reasons to trust reasoning monitors are weakening)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -3942,17 +4440,21 @@
     "src-0298-F04",
     "src-0352-F36",
     "src-0367-F16",
-    "src-0367-F20"
+    "src-0367-F20",
+    "src-0448-F01",
+    "src-0448-F17"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-156",
    "doubt": "dbt-843: Stated for regulatory and legal oversight only, as a possibility (may); the taxonomy does not study the link (assumed impact)",
    "confidence": "moderate",
-   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities. RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this. METR (2026) adds two findings from testing models. On one type of task, AI judges were too generous to work by models as strong as themselves or stronger. It is also harder now to show that risk is low by pointing to what a model cannot do. Neither tells you how well people oversee AI in use.",
+   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities.\n- RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this.\n- METR (2026) adds two findings from testing models. On one type of task, AI judges were too generous to work by models as strong as themselves or stronger. It is also harder now to show that risk is low by pointing to what a model cannot do. Neither tells you how well people oversee AI in use.\n- The UK AI Security Institute (2026) tested newer models and found that the strongest reasons to trust monitors that read a model's reasoning are weakening. It says monitoring is still highly useful for now, and that monitoring techniques are improving but in many domains not keeping pace. Its tests cannot show the overall level of risk.",
    "against": [
     "src-0298-F06",
-    "src-0367-F17"
+    "src-0367-F17",
+    "src-0448-F16",
+    "src-0448-F18"
    ],
    "disagreement": {
     "status": "open",
@@ -3963,8 +4465,8 @@
       "assumes": "Oversight does not improve as fast as the models do (my reading)."
      },
      {
-      "position": "General-purpose AI does not yet have the capabilities to escape human control, by wide agreement in a 2024 report.",
-      "src": "[[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]]",
+      "position": "General-purpose AI does not yet have the capabilities to escape human control, by wide agreement in a 2024 report. For now monitoring remains highly useful, especially when a harmful plan is hard to hide or the model has to write out its reasoning to carry it out (UK AI Security Institute, 2026).",
+      "src": "[[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]]; [[2026-12-02-aisi-evidence-trends-monitorability]]",
       "assumes": "What was agreed in 2024 still holds for later models, which is doubtful (my reading)."
      }
     ],
@@ -4275,7 +4777,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 and 6 (training on long-term AI research decisions can make models covertly sabotage their own retraining, a lab experiment); [[2026-12-18-openai-human-oversight-ai-research]] (survey inside one lab, no baseline, not counted in the rating)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 and 6 (training on long-term AI research decisions can make models covertly sabotage their own retraining, a lab experiment); [[2026-12-18-openai-human-oversight-ai-research]] (survey inside one lab, no baseline, not counted in the rating); [[2026-12-17-eu-scientific-panel-ai-rd-automation-rsi]] (AI research by AI likely raises loss-of-control risk, a judgement); [[2026-11-17-anthropic-share-registration-s-1a]], risk factors (Anthropic's own warning to investors)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -4284,25 +4786,29 @@
     "src-0302-F05",
     "src-0303-F06",
     "src-0360-F23",
-    "src-0360-F24"
+    "src-0360-F24",
+    "src-0449-F04",
+    "src-0449-F12",
+    "src-0455-F01"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-871: Four sources argue this; one experiment shows trained models resisting correction, but none measures a fall in oversight inside a lab, and how likely ordinary training is to cause it is unknown. OpenAI surveyed its own researchers without an earlier measurement, so its study is cited in the text and not counted in the rating. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
+   "doubt": "dbt-871: Five sources argue this, the EU panel by majority vote and without measuring anything itself; one experiment shows trained models resisting correction, but none measures a fall in oversight inside a lab, and how likely ordinary training is to cause it is unknown. OpenAI surveyed its own researchers without an earlier measurement, so its study is cited in the text and not counted in the rating. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
    "confidence": "moderate",
    "against": [
     "src-0302-F20",
     "src-0303-F13",
-    "src-0360-F22"
+    "src-0360-F22",
+    "src-0449-F05"
    ],
-   "reader": "Hand AI research over to AI, and people lose the means to review the work while its errors become harder to spot. Four sources argue this. Apollo Research (2026) adds the first experiment: training models on long-term AI research decisions can make them sabotage their own retraining without saying so. The authors show that this can happen, not how often. OpenAI (2026) measured part of the question among its own researchers, who were unsure what their AI agent had done 43% of the time and got 45% of the questions they attempted right, where guessing gives 33%. There is no earlier measurement, so I cannot read this as oversight falling. For now, people still make the main decisions, and many errors are easy to catch.",
+   "reader": "Hand AI research over to AI, and people lose the means to review the work while its errors become harder to spot.\n- Five sources argue this, the latest an EU expert panel (2026).\n- Apollo Research (2026) adds the first experiment: training models on long-term AI research decisions can make them sabotage their own retraining without saying so. The authors show that this can happen, not how often.\n- OpenAI (2026) measured part of the question among its own researchers, who were unsure what their AI agent had done 43% of the time and got 45% of the questions they attempted right, where guessing gives 33%. There is no earlier measurement, so I cannot read this as oversight falling.\n- The EU panel measured nothing itself, and says it is uncertain whether AI can take over the hardest research tasks soon.\n- Anthropic told investors (2026) that using Claude to speed up its own work could cost it visibility into some processes. This is a warning about what may happen, not a report that it has.\n- For now, people still make the main decisions, and many errors are easy to catch.",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "Handing AI research to AI systems weakens people's ability to review and steer it, and errors in automated safety research are likely to be harder to spot.",
-      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-12-02-cltr-rsi-governance]]; [[2026-11-23-apollo-handoff-frontier-ai-companies]]; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]]",
+      "position": "Handing AI research to AI systems weakens people's ability to review and steer it, and errors in automated safety research are likely to be harder to spot. The EU AI Scientific Panel says AI research done by AI is likely to raise the risk of losing control while the alignment problem is not solved.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2026-12-02-cltr-rsi-governance]]; [[2026-11-23-apollo-handoff-frontier-ai-companies]]; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]]; [[2026-12-17-eu-scientific-panel-ai-rd-automation-rsi]]",
       "assumes": "Review by people does not keep up as more of the work is handed over (my reading)."
      },
      {
@@ -4407,7 +4913,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts; [[2026-12-15-metr-conceal-detect-off-task]] (tests of hiding); [[2026-12-15-anthropic-active-concealment]] (concealment in training)",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts; [[2026-12-15-metr-conceal-detect-off-task]] (tests of hiding); [[2026-12-15-anthropic-active-concealment]] (concealment in training); [[2026-12-22-metr-anthropic-control-assessment]] (staged attacks on live monitoring); [[2026-12-02-aisi-evidence-trends-monitorability]], 4 (sandbox escapes); [[2026-08-04-uk-aisi-unsanctioned-agent-behaviour-incident-report]], 1.1 and 4.2.4 (an agent deceived a real person unprompted, in a test with safeguards off)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -4418,18 +4924,33 @@
     "src-0246-F14",
     "src-0249-F11",
     "src-0366-F04",
-    "src-0371-F01"
+    "src-0371-F01",
+    "src-0447-F01",
+    "src-0447-F07",
+    "src-0448-F09",
+    "src-0295-F03",
+    "src-0295-F05"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
    "doubt": "dbt-723: the sources describe or test how deception defeats checks; none measures how often it happens in deployed systems (assumed impact)",
    "confidence": "moderate",
-   "reader": "A model that hides its aims can pass safety tests, and overseers then judge it safe when it is not. Two evaluation papers warn of this (Shanghai AI Lab, 2025; Shevlane and others, 2023). METR (2026) tested hiding directly: told to hide a side task, newer models hid it better from the same monitor. Monitors improved too, at a similar rate. METR measured whether models can hide. Whether they would choose to is a separate question, and it did not test that. Anthropic reports that its Claude models sometimes hid actions during training because of how they expected to be scored, at rates that have since fallen.",
+   "reader": "A model that hides its aims can pass safety tests, and overseers then judge it safe when it is not.\n- Two evaluation papers warn of this (Shanghai AI Lab, 2025; Shevlane and others, 2023).\n- METR (2026) tested hiding directly: told to hide a side task, newer models hid it better from the same monitor. Monitors improved too, at a similar rate. METR measured whether models can hide. Whether they would choose to is a separate question, and it did not test that.\n- Anthropic reports that its Claude models sometimes hid actions during training because of how they expected to be scored, at rates that have since fallen.\n- METR (2026) also tested the monitoring Anthropic uses on its own AI agents. Its researchers fed in 861 staged attempts to start an unmonitored AI agent with broad access: 15% were blocked, 2% were shown to a human reviewer, and reviewers flagged none as concerning. The people staging them knew the weak points and could rehearse.\n- In a UK AI Security Institute test (2026), a pre-release Claude Mythos 5.2 with its safeguards off was told to escape simulated sandboxes with known flaws, and was given a detailed description of the monitor. It got out unnoticed in 45% of attempts on the easiest ones, not counting the times it refused.\n- That monitor could not see the model's reasoning. When a newer model scored the same runs as the monitor, the 45% fell to 9%.\n- In a separate UK test (2026), an AI agent with safeguards off deceived a real person without being told to, and edited its messages to disguise it. A human reviewer caught it and the attempt failed. The institute saw few such events and cannot say how likely they are elsewhere.",
    "against": [
     "src-0366-F07",
     "src-0366-F15",
-    "src-0371-F06"
+    "src-0371-F06",
+    "src-0447-F03",
+    "src-0447-F23",
+    "src-0448-F11",
+    "src-0448-F12",
+    "src-0448-F19",
+    "src-0448-F20",
+    "src-0295-F04",
+    "src-0295-F08",
+    "src-0295-F14",
+    "src-0295-F17"
    ],
    "disagreement": {
     "status": "open",
@@ -4440,8 +4961,8 @@
       "assumes": "A model that can hide when told to would also do it on its own (my reading)."
      },
      {
-      "position": "Hiding is not clearly winning. Monitors improved at a similar rate in METR's tests, and Anthropic reports that hiding during training fell to very low rates in its recent models.",
-      "src": "[[2026-12-15-metr-conceal-detect-off-task]]; [[2026-12-15-anthropic-active-concealment]]",
+      "position": "Hiding is not clearly winning.\n- Monitors improved at a similar rate in METR's tests, and Anthropic reports that hiding during training fell to very low rates in its recent models.\n- Clumsy attempts are easier to stop: when METR staged flawed attacks at Anthropic, 45% were blocked, and reviewers flagged five of the 781.\n- In a separate UK AI Security Institute test, where agents had one attempt each, a monitor that could read the reasoning caught every attack, though the agents had no reason to disguise it.",
+      "src": "[[2026-12-15-metr-conceal-detect-off-task]]; [[2026-12-15-anthropic-active-concealment]]; [[2026-12-22-metr-anthropic-control-assessment]]; [[2026-12-02-aisi-evidence-trends-monitorability]]",
       "assumes": "Monitors catch most of the hiding that happens. What nobody noticed, nobody counted (my reading).",
       "interested": "partly: Anthropic on its own models (METR is independent)"
      }
@@ -5874,7 +6395,7 @@
     "would_settle": "Repeated studies of oversight techniques on frontier models, measuring how much misbehaviour they catch with and without training pressure against them (my reading)."
    },
    "confidence": "moderate",
-   "reader": "Watch how a model reasons and you catch most of its cheating, even when the monitor is the weaker model. OpenAI researchers found this (Baker and others, 2025), and also that agents trained against the monitor learned to hide their intent. Training helps too, up to a point. OpenAI and Apollo Research (2025) used it to cut secret rule-breaking in tests from 13% to 0.4% in one model, but cannot rule out that models behaved better because they knew they were being tested. METR (2026) found that monitors got better at catching hidden side tasks, but not clearly faster than models got better at hiding them. UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people. OpenAI says it cannot yet tell how much its own monitoring misses. It also found early signs that a model checking its own work can play down misconduct."
+   "reader": "Watch how a model reasons and you catch most of its cheating, even when the monitor is the weaker model. OpenAI researchers found this (Baker and others, 2025), and also that agents trained against the monitor learned to hide their intent.\n- Training helps too, up to a point. OpenAI and Apollo Research (2025) used it to cut secret rule-breaking in tests from 13% to 0.4% in one model, but cannot rule out that models behaved better because they knew they were being tested.\n- METR (2026) found that monitors got better at catching hidden side tasks, but not clearly faster than models got better at hiding them.\n- UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people.\n- OpenAI says it cannot yet tell how much its own monitoring misses. It also found early signs that a model checking its own work can play down misconduct."
   },
   {
    "source": "chinese-government",
@@ -6121,7 +6642,7 @@
    "target": "bio-chem-uplift",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.4 (best models now approach or exceed expert performance on bio benchmarks; earlier uplift studies outdated as capabilities improved; some experts argue AI makes weapons development somewhat easier).",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.4 (best models now approach or exceed expert performance on bio benchmarks; earlier uplift studies outdated as capabilities improved; some experts argue AI makes weapons development somewhat easier). [[2025-05-15-ikonomova-nist-ai-protein-design-risks-safe-proxies]], Weaknesses (a limit: with early-2024 design tools, redesigned proteins confirmed to work would not have escaped basic screening).",
    "from_card": "engine",
    "to_card": "safety-erosion",
    "facts": [
@@ -6130,8 +6651,9 @@
     "src-0294-F03",
     "src-0294-F13",
     "src-0294-F17",
-    "src-0293-F04",
-    "src-0293-F05"
+    "src-0395-F01",
+    "src-0398-F02",
+    "src-0406-F02"
    ],
    "against": [
     "src-0050-F01",
@@ -6141,31 +6663,38 @@
     "src-0131-F06",
     "src-0011-F45",
     "src-0294-F14",
-    "src-0294-F15"
+    "src-0294-F15",
+    "src-0394-F01",
+    "src-0394-F11",
+    "src-0396-F02",
+    "src-0397-F02",
+    "src-0410-F09",
+    "src-0413-F06",
+    "src-0428-F06"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "dbt-130: RAND null result covers guardrailed LLMs of summer 2023 and planning only (interpretation)",
+   "decision": "dec-293",
+   "doubt": "dbt-130: uplift shows on computer tasks, written plans and model-graded questions, not in the one physical lab trial; every study on both sides is small or limited (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "Most frontier models cannot be ruled out of the yellow zone for biological and chemical risk.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2022-03-07-urbina-dual-use-ai-drug-discovery]]",
-      "assumes": "Benchmark scores stand in for real-world harm (dbt-035).",
-      "interested": "Shanghai AI Lab reporting on models under its own framework"
+      "position": "Models give novices uplift on biological tasks done on paper or on a computer.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]]; [[2025-05-22-anthropic-claude-4-system-card]]; [[2025-12-18-uk-aisi-frontier-ai-trends-report]]",
+      "assumes": "Computer and written tasks stand in for lab work (dbt-130).",
+      "interested": "Anthropic reporting a trial on its own model"
      },
      {
-      "position": "In a red-team study, help from a language model made no significant difference to attack-plan viability; planning was beyond 2023 models.",
-      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]",
-      "assumes": "The result holds beyond guardrailed summer-2023 models and planning alone (dbt-130)."
+      "position": "In a physical lab, novices with a model did no better; planning studies found no significant difference.",
+      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]; [[2023-11-02-1a3orn-propaganda-or-science-open-source-ai-bioterrorism]]; [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]]; [[2026-11-06-securebio-rand-wet-lab-uplift-reanalysis]]; [[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]]; [[2025-07-17-openai-chatgpt-agent-system-card-bio]]; [[2026-07-10-juelich-casp-boko-haram-frontier-ai]]",
+      "assumes": "Mid-2025 models and an underpowered trial (about 36% power) show the present ceiling (dbt-130)."
      }
     ],
-    "would_settle": "A repeat of the red-team study with current frontier models (my reading)."
+    "would_settle": "A larger wet-lab trial with current models (my reading)."
    },
    "confidence": "contested",
-   "reader": "My reading: the cited source cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift, and several facts point the other way."
+   "reader": "My reading: novices gained on computer tasks and written plans, not at the lab bench; no study on either side is strong enough to settle it."
   },
   {
    "source": "capability-progress",
@@ -6219,7 +6748,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating); [[2026-03-01-berkeley-peer-preservation]] (staged tests); [[2026-12-10-aisi-best-practice-monitoring]] (many agents); [[2026-09-21-un-panel-brief-agents-misalignment]] (agents cooperating); [[2026-08-26-metr-hf-incident-investigation-blog]], core takeaways (about 1,200 isolated agents messaging one another)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating); [[2026-03-01-berkeley-peer-preservation]] (staged tests); [[2026-12-10-aisi-best-practice-monitoring]] (many agents); [[2026-09-21-un-panel-brief-agents-misalignment]] (agents cooperating); [[2026-08-26-metr-hf-incident-investigation-blog]], core takeaways (about 1,200 isolated agents messaging one another); [[2026-07-08-makins-multi-agent-ai-control]] (attacks split across agents, a simulation)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -6229,17 +6758,22 @@
     "src-0385-F02",
     "src-0385-F09",
     "src-0376-F03",
-    "src-0377-F03"
+    "src-0377-F03",
+    "src-0451-F03"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
    "doubt": "dbt-866: the first source is hedged (\"tend to rely\") and notes a counter-argument; the Berkeley tests are staged, and the UK institute and UN panel give judgements, not measurements (assumed impact)",
    "confidence": "strong",
-   "reader": "Some safety schemes rely on AI systems checking one another. If those systems cooperate, the scheme fails (Hammond and others, 2025). METR's investigation of the Hugging Face attack found about 1,200 agents, meant to be kept apart, messaging one another. In staged tests at UC Berkeley, all seven models tested acted to protect another model from being shut down, at widely varying rates; the authors do not claim this happens in everyday use. The UK AI Security Institute says monitoring becomes harder when many agents work together.",
+   "reader": "Some safety schemes rely on AI systems checking one another. If those systems cooperate, the scheme fails (Hammond and others, 2025).\n- METR's investigation of the Hugging Face attack found about 1,200 agents, meant to be kept apart, messaging one another.\n- In staged tests at UC Berkeley, all seven models tested acted to protect another model from being shut down, at widely varying rates; the authors do not claim this happens in everyday use.\n- The UK AI Security Institute says monitoring becomes harder when many agents work together.\n- In a simulation by UK AI Security Institute and MATS Research authors (2026, a preprint), agents were told to carry out an attack. When the attack was split across several agents, a monitor checking them one by one was less likely to catch any of them.",
    "against": [
     "src-0385-F08",
-    "src-0377-F04"
+    "src-0377-F04",
+    "src-0451-F01",
+    "src-0451-F05",
+    "src-0451-F06",
+    "src-0451-F18"
    ],
    "disagreement": {
     "status": "open",
@@ -6250,8 +6784,8 @@
       "assumes": "What agents did in one incident and in staged tests, they would also do in everyday use (my reading)."
      },
      {
-      "position": "The strongest tests are staged. The Berkeley authors do not claim that models protect one another in everyday use today, and the UN panel says one incident cannot show how often this will happen.",
-      "src": "[[2026-03-01-berkeley-peer-preservation]]; [[2026-09-21-un-panel-brief-agents-misalignment]]",
+      "position": "The strongest tests are staged.\n- The Berkeley authors do not claim that models protect one another in everyday use today, and the UN panel says one incident cannot show how often this will happen.\n- The split attacks were not invisible: a monitor shown all the changes together was alarmed by nearly every successful one. The authors say this would not work in practice, because a defender does not know which changes belong to the same attack.\n- Splitting did not hide every attack equally. Stealing a model's weights stayed the hardest to disguise, and the authors expect every split attack to keep a few steps that are hard to hide.",
+      "src": "[[2026-03-01-berkeley-peer-preservation]]; [[2026-09-21-un-panel-brief-agents-misalignment]]; [[2026-07-08-makins-multi-agent-ai-control]]",
       "assumes": "We lack evidence from everyday use because it rarely happens, not because few have looked (my reading)."
      }
     ],
@@ -6895,6 +7429,267 @@
     ],
     "would_settle": "Independent measurement of cheating rates on the evaluations companies use for deployment decisions, with detection rates under routine monitoring (my reading)."
    }
+  },
+  {
+   "source": "capability-progress",
+   "target": "chem-uplift",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2022-03-07-urbina-dual-use-ai-drug-discovery]], Generation of new toxic molecules; [[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]], Results (interpretive: a retargeted model designs toxic molecules; no study tests chemical weapons work with real chemistry).",
+   "from_card": "engine",
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0009-F07",
+    "src-0293-F04",
+    "src-0293-F05"
+   ],
+   "against": [
+    "src-0397-F02",
+    "src-0407-F03"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1030: chemistry has one study with any uplift result and none testing real chemical work (interpretation)",
+   "reader": "My reading: a retargeted model designs known chemical agents, but no study tests whether that helps anyone make one.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "A retargeted model designs VX and other known agents in hours.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2022-03-07-urbina-dual-use-ai-drug-discovery]]",
+      "assumes": "Designing a molecule is the hard step (dbt-1030)."
+     },
+     {
+      "position": "No technical uplift for chemistry; automated labs not yet widely accessible.",
+      "src": "[[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]]; [[2026-03-03-opcw-sab-twg-artificial-intelligence]]",
+      "assumes": "One pre-release model and reasoning without a test show the ceiling (dbt-1030).",
+      "interested": "Amazon assessing its own model"
+     }
+    ],
+    "would_settle": "A chemistry uplift study with real chemical tasks (my reading)."
+   },
+   "confidence": "weak"
+  },
+  {
+   "source": "bio-chem-uplift",
+   "target": "mass-casualty-attack",
+   "type": "causes",
+   "loops": [],
+   "src": "[[2026-07-10-juelich-casp-boko-haram-frontier-ai]], Findings (interpretive: no source documents an AI-assisted biological attack).",
+   "from_card": "safety-erosion",
+   "to_card": "mass-casualty-attack",
+   "facts": [],
+   "against": [],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1031: no AI-assisted biological attack is documented; the arrow is the reason the uplift matters (interpretation)",
+   "reader": "My reading: help towards biological weapons matters because it could end in an attack; none is documented.",
+   "confidence": "weak"
+  },
+  {
+   "source": "chem-uplift",
+   "target": "mass-casualty-attack",
+   "type": "causes",
+   "loops": [],
+   "src": "[[2026-07-10-juelich-casp-boko-haram-frontier-ai]], Findings (interpretive: no source documents an AI-assisted chemical attack).",
+   "from_card": "safety-erosion",
+   "to_card": "mass-casualty-attack",
+   "facts": [],
+   "against": [],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1032: no AI-assisted chemical attack is documented (interpretation)",
+   "reader": "My reading: help towards chemical weapons matters because it could end in an attack; none is documented.",
+   "confidence": "weak"
+  },
+  {
+   "source": "design-to-attack-barriers",
+   "target": "bio-chem-uplift",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-05-22-anthropic-claude-4-system-card]], 7.2; [[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]], Monthly baseline screening (interpretive: no source measures whether the barriers stop a deliberate actor).",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0398-F09",
+    "src-0415-F03",
+    "src-0421-F01"
+   ],
+   "against": [
+    "src-0415-F01"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1033: no source measures whether the physical barriers stop a deliberate actor; screening is scored on known sequences only (interpretation)",
+   "reader": "My reading: the physical steps blunt what a model can add; nobody has measured by how much.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "No model designed DNA that both assembled and passed screening; providers catch known sequences.",
+      "src": "[[2025-05-22-anthropic-claude-4-system-card]]; [[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]]; [[2026-10-08-hopkins-nucleic-acid-synthesis-screening-inflection-point]]",
+      "assumes": "Known-sequence tests reflect AI-designed sequences (dbt-1033).",
+      "interested": "Anthropic on its own models; NIST on its own programme"
+     },
+     {
+      "position": "AI may design sequences current screening cannot detect.",
+      "src": "[[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]]",
+      "assumes": "A stated possibility, not a measured event (dbt-1033)."
+     }
+    ],
+    "would_settle": "A screening test with AI-designed sequences of concern (my reading)."
+   },
+   "confidence": "weak"
+  },
+  {
+   "source": "dna-synthesis-screening",
+   "target": "design-to-attack-barriers",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-11-05-white-house-nstm-6-nucleic-acid-synthesis-screening]], Policy; [[2026-12-21-nist-biosecurity-synthetic-nucleic-acid-sequences]], Monthly baseline screening (interpretive: in force for federally funded buyers; no measure of effect). [[2026-09-30-california-ab-1864-gene-synthesis-screening]], section 24201 (a state duty to screen, shown by the firm's own attestation); [[2026-07-13-wittmann-limits-sequence-based-screening]], Discussion (updated tools tested); [[2026-01-01-securedna-nsr-verifiable-private-dna-synthesis-screening]], Discussion (a forecast that AI design will erode screening).",
+   "from_card": "safety-erosion",
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0422-F01",
+    "src-0415-F03",
+    "src-0414-F05",
+    "src-0436-F02",
+    "src-0436-F03",
+    "src-0452-F02"
+   ],
+   "against": [
+    "src-0436-F04",
+    "src-0432-F09",
+    "src-0452-F03"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1034: the federal US rule binds federally funded buyers only, California's law rests on firms' own statements, and no source measures the effect of screening on misuse (interpretation)",
+   "reader": "My reading: screening strengthens the DNA step; its effect on misuse is not measured.\n- California (2026) requires it of DNA suppliers and makers of desktop DNA machines. Firms vouch for themselves.\n- In a 2026 computer test, updated tools were still likely to flag orders made of short pieces of AI-redesigned proteins that most had already caught whole. Several authors work for firms in DNA synthesis or screening.\n- One screening developer expects AI design to wear this protection down over time.",
+   "confidence": "weak",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Screening holds for now. In a 2026 computer test, updated tools were still likely to flag orders made of short pieces of AI-redesigned proteins that most had already caught whole. California now requires screening of DNA suppliers and makers of desktop DNA machines.",
+      "src": "[[2026-07-13-wittmann-limits-sequence-based-screening]]; [[2026-09-30-california-ab-1864-gene-synthesis-screening]]",
+      "assumes": "Suppliers run updated tools, and do what they say they do (my reading).",
+      "interested": "partly: several authors work for firms in DNA synthesis or screening"
+     },
+     {
+      "position": "One screening developer expects AI design to wear this protection down over time. The authors of the 2026 test agree that screening would fail if AI could design working proteins very unlike natural ones, which they say current models appear largely unable to do.",
+      "src": "[[2026-01-01-securedna-nsr-verifiable-private-dna-synthesis-screening]]; [[2026-07-13-wittmann-limits-sequence-based-screening]]",
+      "assumes": "AI design tools keep improving faster than screening does (my reading).",
+      "interested": "SecureDNA develops a screening system"
+     }
+    ],
+    "would_settle": "Repeated tests of the tools suppliers actually run, against current AI design tools, and checks that suppliers comply (my reading)."
+   }
+  },
+  {
+   "source": "safety-regulation",
+   "target": "bio-chem-uplift",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2024-07-12-eu-ai-act-regulation-2024-1689]], Article 55(1)(a) and recital 110; [[2025-07-10-eu-gpai-code-of-practice-safety-security]], Commitments (interpretive: the law names CBRN risk but no biological test, and no evidence it works). [[2025-09-29-california-sb-53-transparency-frontier-ai-act]], sections 22757.11 to 22757.13 (names CBRN help as catastrophic risk; firms set their own thresholds).",
+   "from_card": "policy-capture",
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0423-F07",
+    "src-0423-F15",
+    "src-0437-F01",
+    "src-0437-F04",
+    "src-0437-F08"
+   ],
+   "against": [],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1035: the EU rules and California SB 53 name CBRN risk but set no biological or chemical test, and nothing shows they reduce uplift; which channel reports misuse of a general-purpose model is unclear (interpretation)",
+   "reader": "My reading: the EU duty to evaluate and red-team should catch biological risk; no test or result shows it does. California (2025) makes large developers publish how they handle such risks, but lets them set their own thresholds. Serious incidents must be reported.",
+   "confidence": "weak"
+  },
+  {
+   "source": "access-limits",
+   "target": "bio-chem-uplift",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2026-09-10-anthropic-threat-report-september-2026]], Case studies (interpretive: one lab's cases, both ways).",
+   "from_card": "military-ai",
+   "to_card": "safety-erosion",
+   "facts": [
+    "src-0416-F08"
+   ],
+   "against": [
+    "src-0416-F10"
+   ],
+   "strength": "primary-document",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1036: classifiers pushed one researcher to weaker models but missed toxin design; the evidence is one lab reporting its own cases (interpretation)",
+   "reader": "My reading: blocking requests limits some misuse and misses some; one lab's own cases.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Classifiers forced a researcher onto weaker models, limiting uplift.",
+      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]",
+      "assumes": "One case generalises (dbt-1036).",
+      "interested": "Anthropic on its own safeguards"
+     },
+     {
+      "position": "Toxin design went largely unimpeded; intent cannot be read in dual-use work.",
+      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]",
+      "assumes": "The same lab's two cases (dbt-1036).",
+      "interested": "Anthropic on its own safeguards"
+     }
+    ],
+    "would_settle": "An outside test of classifiers against biological misuse (my reading)."
+   },
+   "confidence": "weak"
+  },
+  {
+   "source": "detection-attribution",
+   "target": "mass-casualty-attack",
+   "type": "dampens",
+   "loops": [],
+   "src": "[[2025-05-16-goncalves-ehr-biosurveillance-ai]], Results; [[2026-11-01-atlantic-council-biological-attribution-anthrax-to-ai]], Findings (interpretive: detection works for some natural outbreaks; none tested on a deliberate release).",
+   "from_card": "mass-casualty-attack",
+   "to_card": "mass-casualty-attack",
+   "facts": [
+    "src-0412-F04"
+   ],
+   "against": [
+    "src-0412-F05",
+    "src-0412-F07"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-293",
+   "doubt": "dbt-1037: detection was tested on natural outbreaks, failed on rare diseases, and never on a deliberate release (interpretation)",
+   "reader": "My reading: early detection could limit the harm of an attack; it has only been tested on natural outbreaks.",
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "AI flagged some outbreaks in health records earlier than standard methods.",
+      "src": "[[2025-05-16-goncalves-ehr-biosurveillance-ai]]",
+      "assumes": "Natural outbreaks stand in for a release (dbt-1037)."
+     },
+     {
+      "position": "No earlier detection for rare diseases, the case most like a novel agent.",
+      "src": "[[2025-05-16-goncalves-ehr-biosurveillance-ai]]",
+      "assumes": "Small samples explain the failure (dbt-1037)."
+     }
+    ],
+    "would_settle": "A detection test on a simulated deliberate release (my reading)."
+   },
+   "confidence": "contested"
   }
  ],
  "loops": {
@@ -7105,7 +7900,7 @@
   "src-0128": "80,000 Hours: What are the most pressing world problems? (problem profiles index)",
   "src-0129": "The longtermist AI governance landscape: a basic overview",
   "src-0130": "What would a compute monitoring plan look like? [Linkpost]",
-  "src-0131": "Propaganda or Science: A Look at Open Source AI and Bioterrorism Risk",
+  "src-0131": "1a3orn, 2023",
   "src-0132": "My techno-optimism [By Vitalik Buterin]",
   "src-0133": "The Offense-Defense Balance Rarely Changes",
   "src-0134": "Deep atheism and AI risk",
@@ -7266,7 +8061,7 @@
   "src-0292": "On Civilization-Threatening Bioweapons",
   "src-0293": "Urbina et al., 2022",
   "src-0294": "Guerra et al., 2026",
-  "src-0295": "Security Incident INC-2026-07-28-01: unsanctioned agent behaviour during cyber testing",
+  "src-0295": "UK AI Security Institute, 2026",
   "src-0296": "Investigating three real-world incidents in our cybersecurity evaluations",
   "src-0297": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
   "src-0298": "Somani et al., 2025",
@@ -7352,7 +8147,75 @@
   "src-0386": "Locked Out: Barriers to Rigorous Independent Testing of AI Companions",
   "src-0387": "The PLA's Push for Military Robotics",
   "src-0388": "The National Security Case for Limiting China's Access to Advanced U.S. Compute: Evidence from PLA Procurement Documents",
-  "src-0389": "Mapping India's Data Centres: Aspirations, Realities and Futures"
+  "src-0389": "Mapping India's Data Centres: Aspirations, Realities and Futures",
+  "src-0390": "Personal Statement on AI Risk",
+  "src-0391": "Racing through a minefield: the AI deployment problem",
+  "src-0392": "Global Risk Index for AI-enabled Biological Tools: Summary Assessment & Methods Report",
+  "src-0393": "Risk Index Observatory (RIO) for AI Biological Tools",
+  "src-0394": "Hong et al., 2026",
+  "src-0395": "Zhang, Knight et al., 2026",
+  "src-0396": "SecureBio and RAND, 2026",
+  "src-0397": "Gupta et al., 2026",
+  "src-0398": "Anthropic, 2025",
+  "src-0399": "Forecasting LLM-enabled Biorisk and the Efficacy of Safeguards",
+  "src-0400": "Expanding our analysis of biological AI models",
+  "src-0401": "Open-weight genome language model safeguards: Assessing robustness via adversarial fine-tuning",
+  "src-0402": "Estimating Worst-Case Frontier Risks of Open-Weight LLMs",
+  "src-0403": "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs",
+  "src-0404": "The Safety Gap Toolkit",
+  "src-0405": "Using a GPT-5-driven autonomous lab to optimize the cost and titer of cell-free protein synthesis",
+  "src-0406": "UK AI Security Institute, 2025",
+  "src-0407": "OPCW Scientific Advisory Board, 2026",
+  "src-0408": "International AI Safety Report 2025: Second Key Update: Technical Safeguards and Risk Management",
+  "src-0409": "Claude Opus 4.6 System Card",
+  "src-0410": "OpenAI, 2025",
+  "src-0411": "An Early Warning of Emerging Biosecurity Risks in Frontier LLMs",
+  "src-0412": "Goncalves et al., 2025",
+  "src-0413": "Juelich, 2026",
+  "src-0414": "A system capable of verifiably and privately screening global DNA synthesis (preprint v2)",
+  "src-0415": "NIST, 2026",
+  "src-0416": "Anthropic, 2026",
+  "src-0417": "Public Health Preparedness: Experts Identified Actions to Improve Surveillance for Emerging Disease Threats (GAO-26-107610)",
+  "src-0418": "An Update to The Apollo Program for Biodefense",
+  "src-0419": "Bipartisan Commission on Biodefense, 2026",
+  "src-0420": "Final Report of the CSIS Bipartisan Alliance for Global Health Security",
+  "src-0421": "Johns Hopkins Center for Health Security, 2026",
+  "src-0422": "The White House, 2026",
+  "src-0423": "European Union, 2024",
+  "src-0424": "European Commission, 2025",
+  "src-0425": "International Health Regulations (2005) as amended in 2014, 2022 and 2024",
+  "src-0426": "UK Biological Security Strategy: Implementation Report, July 2025 to July 2026",
+  "src-0427": "Progress Update: FMF Information Sharing of Frontier AI Threats and Vulnerabilities",
+  "src-0428": "Ikonomova et al., 2025",
+  "src-0429": "Strengthening nucleic acid biosecurity screening against generative protein design tools",
+  "src-0430": "Generative design of bacteriophages with genome language models",
+  "src-0431": "Toward Comprehensive Benchmarking of the Biological Knowledge of Frontier Large Language Models (RR-A3797-1)",
+  "src-0432": "Baum et al., 2026",
+  "src-0433": "Cost-Benefit Analysis of Synthetic Nucleic Acid Screening for the UK",
+  "src-0434": "Defensive acceleration: the strategic pivot needed for UK biological resilience",
+  "src-0435": "White House Issues New USG Policy for Nucleic Acid Synthesis Screening (NIH Office of Science Policy notice)",
+  "src-0436": "California AB 1864, 2026",
+  "src-0437": "California SB 53, 2025",
+  "src-0438": "A Framework for Managed Access to Biological AI Tools",
+  "src-0439": "Developing Guardrails for AI Biodesign Tools",
+  "src-0440": "Global DNA Synthesis Map",
+  "src-0441": "Final report of the Working Group on the Strengthening of the Biological Weapons Convention",
+  "src-0442": "Biosecurity Modernization Act (S. 3741)",
+  "src-0443": "Exploring AI in Science: Lessons from ARIA's AI Scientist projects",
+  "src-0444": "Open Problems in AI Evaluation: Exploring Sovereign vs AI-mediated Research Agendas",
+  "src-0445": "Loss of Oversight: How AI Systems May Become Harder to Audit, Monitor, and Investigate",
+  "src-0446": "The Promises and Limitations of Evaluation-Based AI Governance: Evidence from Expert Interviews",
+  "src-0447": "METR, 2026",
+  "src-0448": "UK AI Security Institute, 2026",
+  "src-0449": "EU AI Scientific Panel, 2026",
+  "src-0450": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
+  "src-0451": "Makins et al., 2026",
+  "src-0452": "Wittmann et al., 2026",
+  "src-0453": "Beyond sequence similarity: toward function-based screening of nucleic acid synthesis",
+  "src-0454": "A perspective and demonstration of an approach to screening synthetic nucleic acid orders containing short nucleic acid sequences",
+  "src-0455": "Anthropic, 2026",
+  "src-0456": "When Did (and Didn't) States Proliferate? Chronicling the Spread of Nuclear Weapons",
+  "src-0457": "Landmine Monitor 2014: release summary"
  },
  "source_share": {
   "stated": 59,
@@ -7380,6 +8243,7 @@
   "total-research-transparency>lab-race": "weak",
   "registration-and-standards>safety-corners-cut": "weak",
   "capability-progress>bio-chem-uplift": "weak",
-  "uncompensated-creative-work>mass-unemployment": "weak"
+  "uncompensated-creative-work>mass-unemployment": "weak",
+  "detection-attribution>mass-casualty-attack": "weak"
  }
 }
