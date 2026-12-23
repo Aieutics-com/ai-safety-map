@@ -1,5 +1,5 @@
 {
- "version": 11.3,
+ "version": 11.4,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -2144,6 +2144,8 @@
     "5 December 2026: the Data documentation box moved to the Copyright card. What we found is about copyright lawsuits discouraging disclosure of training data, not about documentation slowing the race.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI companies are racing to build powerful AI first, and that pressure can push safety aside.",
+   "near": "cause",
    "members": [
     "lab-race",
     "investors"
@@ -2179,6 +2181,8 @@
     "5 December 2026: the China AI Safety and Development Association moved here from Loss of oversight, beside International coordination. A Carnegie study says it gives China a unified voice in international AI governance talks and shows few signs of taking on domestic safety work. No link is drawn yet.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "Countries treat AI as a contest they have to win, and that pushes them to put it to use.",
+   "near": "cause",
    "members": [
     "state-race",
     "us-government",
@@ -2224,6 +2228,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
    "further": "Further links: AI persuasion, the economy, enfeeblement, electricity demand, demand rebound, cyber attacks, biological uplift, model theft, bias, the digital divide, privacy, copyright, lobbying, unemployment; brakes: training data, latency wall.",
+   "plain": "Money buys computing power, which may make AI better, and better AI could help build the next version.",
+   "near": "cause",
    "members": [
     "investment-and-compute",
     "capability-progress",
@@ -2267,6 +2273,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
    "further": "Further links: constraint-skirting to cut corners, constraint-skirting to deceptive AIs.",
+   "plain": "Companies may skip safety work to keep up with each other.",
+   "near": "cause",
    "members": [
     "bio-chem-uplift",
     "safety-corners-cut",
@@ -2308,6 +2316,8 @@
     "17 December 2026: added a real case, the September 2026 break-in at the Dutch Institute for Vulnerability Disclosure. No rating changed.",
     "17 December 2026: added a second real case, a spying operation against Central Asian governments that ran much of its work through an AI agent. No rating changed."
    ],
+   "plain": "Armies could put AI weapons to use too early, and faster wars could take decisions out of people's hands.",
+   "near": "world",
    "members": [
     "autonomous-weapons",
     "ai-cyberwarfare",
@@ -2343,6 +2353,8 @@
     "5 December 2026: financial instability now has links in and out. Algorithmic monoculture and real-world adoption feed it, and it reaches the economy. All three come from the Bank of England and the Financial Stability Board, and all are stated as possibilities: could, not did.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI could unsettle jobs, the financial system and the tie between taxpayers and governments. Whether it causes mass job losses is contested.",
+   "near": "me",
    "members": [
     "mass-unemployment",
     "tax-representation-link",
@@ -2374,6 +2386,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
    "further": "Further links: deepfakes to bias; post-training gains in persuasion.",
+   "plain": "AI makes convincing messages cheaper, so more people could try to sway what we think. In one study, the most convincing methods tended to be the least accurate.",
+   "near": "people",
    "members": [
     "ai-persuasion",
     "persuasion-over-accuracy",
@@ -2407,6 +2421,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI runs in data centres that use electricity and water, and some communities are pushing back.",
+   "near": "local",
    "members": [
     "datacentre-electricity",
     "efficiency-rebound",
@@ -2445,6 +2461,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
     "17 December 2026: model progress feeding regulatory lag now has a second source, an Australian government review that sees a risk of rules failing to keep pace with AI. It argues this without data. No rating changed."
    ],
+   "plain": "Some AI companies have reasons to fight the rules meant to stop them cutting corners on safety.",
+   "near": "country",
    "members": [
     "lab-lobbying",
     "safety-regulation",
@@ -2474,6 +2492,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
     "23 December 2026: cognitive offloading added. It links wider AI use to this card, and this card to Human disempowerment. Replaces the 5 December note that nothing feeds this card."
    ],
+   "plain": "People may come to lean on AI for company, and to do their thinking for them.",
+   "near": "me",
    "members": [
     "ai-companions",
     "ai-cultural-adoption",
@@ -2503,6 +2523,8 @@
     "5 December 2026: the Chinese government driving state AI adoption is now rated moderate, not strong. Two of its sources are Chinese government plans describing the government's own policy, so they count as interested parties, and strong needs two independent organisations. Concordia AI, the remaining independent source, still supports it.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "Competition, efficiency and the wish for control push governments to use AI.",
+   "near": "local",
    "members": [
     "state-ai-adoption",
     "state-control-of-culture",
@@ -2535,6 +2557,8 @@
     "17 December 2026: model progress widening the oversight gap now also cites an Australian government review, which says AI abilities often outpace the means of human control. It argues this without data. No rating changed.",
     "17 December 2026: self-replication widening the oversight gap now also cites a Fudan University study and METR, with one limit from METR. None of them states the whole link, so it stays marked as my reading and rated weak."
    ],
+   "plain": "People may lose the ability to check what AI is doing and to correct it.",
+   "near": "world",
    "members": [
     "self-replication",
     "oversight-gap"
@@ -2565,6 +2589,8 @@
     "5 December 2026: international coordination dampening flash war now cites a Stockholm International Peace Research Institute report, which proposes confidence-building measures and dialogue to lower the risk of miscalculation and inadvertent nuclear use. It does not test them or discuss fast escalation between AI systems, so the link stays as my reading.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI could make war move so fast that a mistake spirals before anyone can step in.",
+   "near": "world",
    "members": [
     "flash-war",
     "extinction-risk-acceptance"
@@ -2592,6 +2618,8 @@
     "22 December 2026: new card.",
     "23 December 2026: a laboratory study of screening added."
    ],
+   "plain": "AI could help someone trying to make a biological or chemical weapon, though they would still have to get past physical barriers.",
+   "near": "world",
    "members": [
     "mass-casualty-attack"
    ],
@@ -2619,6 +2647,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "People could come to depend on AI and lose their economic influence, even if they keep their wealth.",
+   "near": "country",
    "members": [
     "relative-disempowerment",
     "absolute-disempowerment",
@@ -2646,6 +2676,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "It could get harder to trust what we read and see, and one source argues that could deepen division.",
+   "near": "people",
    "members": [
     "trust-erosion",
     "social-cohesion"
@@ -2672,6 +2704,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "Data centres add to emissions. AI might also help cut them elsewhere.",
+   "near": "world",
    "members": [
     "climate"
    ],
@@ -2699,6 +2733,8 @@
     "5 December 2026: real-world adoption feeding power concentration stays as my reading. The International AI Safety Report says adoption may shift earnings from workers to owners of capital; that is inequality, and the step to extreme concentration of power is ours.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "A few companies, governments or groups could end up with far more power than everyone else.",
+   "near": "country",
    "members": [
     "power-concentration",
     "ai-divide"
@@ -2732,6 +2768,8 @@
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
    "wider_systems": true,
+   "plain": "Governments and the economy depend on people. One paper argues AI could change that, so they rely on people less.",
+   "near": "country",
    "members": [
     "economy",
     "states"
@@ -2758,6 +2796,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI that learns from biased or incomplete data can treat people unfairly.",
+   "near": "me",
    "members": [
     "biased-outputs"
    ],
@@ -2783,6 +2823,8 @@
    "changes": [
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI is often trained on personal information without people knowing or agreeing.",
+   "near": "me",
    "members": [
     "personal-data-exploitation"
    ],
@@ -2809,6 +2851,8 @@
     "5 December 2026: the Data documentation box moved here from the lab race. The evidence found says copyright lawsuits discourage companies from documenting their training data. That is about copyright, not about documentation slowing the race. No link is drawn yet.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
    ],
+   "plain": "AI often learns from creative work without clear permission, and the people who made it are not paid.",
+   "near": "me",
    "members": [
     "uncompensated-creative-work"
    ],
@@ -8334,5 +8378,27 @@
   "capability-progress>bio-chem-uplift": "weak",
   "uncompensated-creative-work>mass-unemployment": "weak",
   "detection-attribution>mass-casualty-attack": "weak"
+ },
+ "loops_plain": {
+  "R3": [
+   "More money, more AI",
+   "Investment makes AI better. My reading is that better AI then gets used more. That shapes the economy, and the economy feeds investment."
+  ],
+  "R4": [
+   "Weaker rules, faster AI",
+   "The more AI is used, the more AI companies may lobby. Lobbying can weaken the rules, weaker rules let companies cut corners, and cutting corners may speed AI up."
+  ],
+  "R7": [
+   "AI builds better AI",
+   "AI helps to improve AI, and better AI may then do more of that work."
+  ],
+  "R9": [
+   "Lost jobs, looser ties",
+   "If AI replaced many workers, governments would rely less on taxpayers. One paper argues this could reach the economy, which feeds more investment in AI."
+  ],
+  "B1": [
+   "Rules push back",
+   "When companies cut corners, rules may follow, and the rules hold the corner-cutting back. This is the one loop that calms things down."
+  ]
  }
 }
