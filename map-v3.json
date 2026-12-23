@@ -1,5 +1,5 @@
 {
- "version": 11.2,
+ "version": 11.3,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -2099,6 +2099,19 @@
    "observed_period": "",
    "geo": "US",
    "kind": "frontier-lab"
+  },
+  "2025-06-10-kosmyna-your-brain-on-chatgpt": {
+   "short": "Kosmyna et al., 2025",
+   "full": "Kosmyna, N. et al. (2025). Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task. MIT Media Lab. arXiv:2506.08872.",
+   "url": "https://arxiv.org/abs/2506.08872",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2025",
+   "published": "2025-06-10",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "academic"
   }
  },
  "tiers": [
@@ -2193,7 +2206,7 @@
    "story": "Epoch AI's research suggests that growth in compute accounts for \"a significant portion\" of AI performance improvements, though with post-training included its relative importance \"becomes less clear\" [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction, footnote 1]. Epoch AI says the constraint likely to bind first is power, followed by chip manufacturing capacity [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction, Bottom line]. METR, an outside evaluator assessing Anthropic, guesses that a majority (perhaps about 80%) of the current (October 2026) acceleration of Anthropic's AI research and development is due to AI, \"given with substantial uncertainty\" [src: [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]], p.5]. It also says it is possible that non-AI factors explain all or most of the recent acceleration [src: [[2026-11-05-metr-independent-assessment-ai-rd-acceleration-anthropic]], p.16].",
    "blurbs": {
     "drives": "From Investors: AI scales more cheaply than human labour, which creates \"powerful incentives for investors to allocate capital toward AI-driven enterprises\" [src: [[2025-01-29-gradual-disempowerment]], 2.4.1 \"Scalability Asymmetries\"]. My reading, not stated by a source: the lab race pushes up investment and compute, and cutting safety corners speeds up model progress.",
-    "passes": "Into Loss of oversight: a systemic-risk taxonomy says the fast pace of AI development \"may outstrip regulatory and legal frameworks\" [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, Rapid development outpacing regulation]. Into Policy capture: the International AI Safety Report says the best systems \"improve significantly month-to-month\" and major legislation \"typically takes years to draft, negotiate, and implement\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 102, §3.1 Category 4, \"AI development outpaces traditional governance cycles\"]. Into Labour shock: the Bank of England says systemic consequences have the potential to emerge, \"for example if common weaknesses in widely used models cause many firms to misestimate certain risks\" [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary].",
+    "passes": "Into Loss of oversight: a systemic-risk taxonomy says the fast pace of AI development \"may outstrip regulatory and legal frameworks\" [src: [[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5, Rapid development outpacing regulation]. Into Policy capture: the International AI Safety Report says the best systems \"improve significantly month-to-month\" and major legislation \"typically takes years to draft, negotiate, and implement\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 102, §3.1 Category 4, \"AI development outpaces traditional governance cycles\"]. Into Labour shock: the Bank of England says systemic consequences have the potential to emerge, \"for example if common weaknesses in widely used models cause many firms to misestimate certain risks\" [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. My reading, not stated by a source: the more people use AI, the more thinking they hand to it, which feeds Cultural reliance.",
     "loops": "R7: the catastrophic-risks overview says automating AI research \"could lead to AI capabilities growing at increasing rates\" [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 \"Automated AI R&D\"]. R3 and R9: AI scales more cheaply than human labour, creating \"powerful incentives for investors\" [src: [[2025-01-29-gradual-disempowerment]], 2.4.1 \"Scalability Asymmetries\"]. My reading, not stated by a source: better models speed up automated AI research, and better models speed up their real-world use.",
     "slows": "Epoch AI says the constraint likely to bind first on scaling is power, \"followed by the capacity to manufacture enough chips\" [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction, Bottom line]. The International Energy Agency says grid constraints \"could delay around 20% of global data centre capacity planned for construction by 2030\" [src: [[2025-04-10-iea-energy-and-ai-energy-security]], Connecting data centres to electricity grids]. Data Center Watch counts $18 billion of US data-centre projects blocked and $46 billion delayed in the face of local opposition over two years [src: [[2025-06-11-data-center-watch-2023-q1-2025]], Executive summary, first bullet]. My reading, not stated by a source: limits on training data, the latency wall (the speed limit on moving data between chips) and a cap on compute for capabilities research would each hold back investment and compute."
    },
@@ -2451,18 +2464,20 @@
    "how": "AI companions and everyday AI tools draw people into relying on AI for company and judgement.",
    "story": "The Gradual Disempowerment paper argues that AI companions supply \"limitless affection, patience, and understanding\", which creates strong incentives to adopt AI in culture even where quality is lower [src: [[2025-01-29-gradual-disempowerment]], 3.4.1]. Heavier AI-tool use was strongly associated with lower self-rated critical-thinking behaviour, though this research is nascent [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90]. Automation bias appears to be a fairly robust effect across research fields [src: [[2012-01-01-goddard-automation-bias-systematic-review]], Discussion].",
    "blurbs": {
-    "drives": "No link from another card feeds this one in the sources read.",
-    "passes": "Into Trust and cohesion: the evidence is mixed. Some studies link heavy companion use to more loneliness; others find chatbots can reduce it [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 92]. OpenAI's own study found high-intensity use (top decile) associated with markers of emotional dependence and lower perceived socialisation [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.3]. It says emotionally charged interactions are largely concentrated among a small subset of users, so impacts may reach few people [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.21]. These studies measure individual loneliness and socialisation, not cohesion. My reading, not stated by a source: heavy use of AI companions weakens social cohesion.",
+    "drives": "In one study, heavier AI-tool use was strongly associated with lower self-rated critical thinking, \"mediated by cognitive offloading\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2]. It is an association, and the report calls the research nascent. My reading, not stated by a source: the more people use AI, the more thinking they hand to it. No source read says what drives the use of AI companions.",
+    "passes": "Into Human disempowerment: people may hand over more and more functions to AI for convenience, and might then have few incentives to gain knowledge and skills [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. This is argued, not measured. Into Trust and cohesion: the evidence is mixed. Some studies link heavy companion use to more loneliness; others find chatbots can reduce it [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 92]. OpenAI's own study found high-intensity use (top decile) associated with markers of emotional dependence and lower perceived socialisation [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.3]. It says emotionally charged interactions are largely concentrated among a small subset of users, so impacts may reach few people [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.21]. These studies measure individual loneliness and socialisation, not cohesion. My reading, not stated by a source: heavy use of AI companions weakens social cohesion.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "No brake in the sources read acts on this card."
    },
    "changes": [
     "5 December 2026: nothing on the map feeds this card yet. A search of research and official reports found that companion use is growing and that general chatbots are used for companionship, but no credible source yet states what drives it.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "23 December 2026: cognitive offloading added. It links wider AI use to this card, and this card to Human disempowerment. Replaces the 5 December note that nothing feeds this card."
    ],
    "members": [
     "ai-companions",
     "ai-cultural-adoption",
+    "cognitive-offloading",
     "automation-bias"
    ],
    "brakes": []
@@ -2596,7 +2611,7 @@
    "how": "Humans may keep wealth but lose relative economic influence, slide into dependence, and could lose economic power outright.",
    "story": "The Gradual Disempowerment paper argues that humans could keep wealth in absolute terms but progressively lose relative economic influence as labour's share of GDP tends toward zero [src: [[2025-01-29-gradual-disempowerment]], 2.4.2]. AI is predicted to widen the gap between capital and labour income [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], Abstract]. Enfeeblement would likely come from a gradual slide into dependence as functions are handed to AI [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
    "blurbs": {
-    "drives": "The economy: in Acemoglu's model, AI raises the capital share of national income by about 0.31 percentage points [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], s.3.6]. An IMF study finds capital income and wealth inequality rise in all scenarios of one UK-calibrated model that assumes maximum adoption [src: [[2024-01-14-imf-gen-ai-and-the-future-of-work]], IV]. Real-world adoption: the overview argues enfeeblement would likely emerge from a gradual slide into dependence as functions are handed to AI, even if the unemployed are provided for [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
+    "drives": "The economy: in Acemoglu's model, AI raises the capital share of national income by about 0.31 percentage points [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], s.3.6]. An IMF study finds capital income and wealth inequality rise in all scenarios of one UK-calibrated model that assumes maximum adoption [src: [[2024-01-14-imf-gen-ai-and-the-future-of-work]], IV]. Real-world adoption: the overview argues enfeeblement would likely emerge from a gradual slide into dependence as functions are handed to AI, even if the unemployed are provided for [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Cultural reliance: the same overview argues that people handing over nearly all intellectual work might then have few incentives to gain knowledge and skills [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "No brake in the sources read acts on this card."
@@ -3756,6 +3771,24 @@
    "reason": "Where persuasion ends.",
    "mit_subdomain": "3.2 Pollution of information ecosystem and loss of consensus reality",
    "mit_basis": "The description covers undermined shared reality and weakened social cohesion. Partial fit: the box is about trust in information after influence operations. Repository text: \"undermining shared reality, weakening social cohesion and political processes\".",
+   "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
+  },
+  {
+   "id": "cognitive-offloading",
+   "label": "Cognitive offloading",
+   "definition": "People hand thinking to AI instead of doing it themselves.",
+   "distinct_from": "Reliance and automation bias: Offloading is handing the thinking over; automation bias is trusting the answer without checking it. Enfeeblement is the lasting dependence that offloading may lead to.",
+   "definition_status": "approved on the 23 Dec 2026 mock-up page (dec-309)",
+   "v2_cluster": "climcoh",
+   "type": "risk",
+   "mit_subdomain_unverified": "5.2 Loss of human agency and autonomy",
+   "iasr": "systemic",
+   "body": "In one study, heavier AI-tool use was strongly associated with lower self-rated critical thinking, \"mediated by cognitive offloading\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2]. It is an association, not a cause.",
+   "card": "cultural-reliance",
+   "role": "member",
+   "reason": "The step between using AI and weaker judgement.",
+   "mit_subdomain": "5.2 Loss of human agency and autonomy",
+   "mit_basis": "The description names humans becoming cognitively enfeebled through delegating to AI. Repository text: \"becoming cognitively enfeebled\".",
    "mit_source": "2024-08-14-slattery-mit-ai-risk-repository"
   },
   {
@@ -7690,6 +7723,62 @@
     "would_settle": "A detection test on a simulated deliberate release (my reading)."
    },
    "confidence": "contested"
+  },
+  {
+   "source": "real-world-adoption",
+   "target": "cognitive-offloading",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2 (interpretive: heavier AI-tool use is associated with weaker critical thinking by way of offloading; not a cause)",
+   "from_card": "engine",
+   "to_card": "cultural-reliance",
+   "facts": [
+    "src-0011-F12"
+   ],
+   "strength": "institutional-report",
+   "basis": "full-text",
+   "decision": "dec-309",
+   "doubt": "dbt-1066: One study of 666 people who rated themselves; an association, and AI use may follow from the habit rather than cause it (interpretation)",
+   "confidence": "weak",
+   "reader": "My reading: the more people use AI, the more thinking they hand to it. In one study, heavier AI use went with weaker self-rated critical thinking, by way of cognitive offloading. That is an association, and the International AI Safety Report calls the research nascent."
+  },
+  {
+   "source": "cognitive-offloading",
+   "target": "automation-bias",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2; [[2025-06-10-kosmyna-your-brain-on-chatgpt]], p. 153 (interpretive: neither tests whether offloading leads people to leave answers unchecked)",
+   "from_card": "cultural-reliance",
+   "to_card": "cultural-reliance",
+   "facts": [
+    "src-0011-F12",
+    "src-0150-F29"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-309",
+   "doubt": "dbt-1067: The studies measure weaker critical thinking and less questioning of answers, not offloading leading to unchecked answers (interpretation)",
+   "confidence": "weak",
+   "reader": "My reading: people who hand over the thinking are less likely to check the answer. One study links offloading to weaker self-rated critical thinking. In another, small one, not yet peer reviewed, participants using a language model were less inclined to question what it said."
+  },
+  {
+   "source": "cognitive-offloading",
+   "target": "enfeeblement",
+   "type": "amplifies",
+   "loops": [],
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "from_card": "cultural-reliance",
+   "to_card": "disempowerment",
+   "facts": [
+    "src-0005-F05",
+    "src-0005-F14"
+   ],
+   "strength": "research",
+   "basis": "full-text",
+   "decision": "dec-309",
+   "doubt": "dbt-1068: Argued by the authors, not measured, and hedged in the source; it describes handing functions to AI without using the term cognitive offloading (assumed impact)",
+   "confidence": "moderate",
+   "reader": "The catastrophic-risks overview says people may hand over more and more functions to AI for convenience, eventually nearly all intellectual work. They might then have few incentives to gain knowledge and skills."
   }
  ],
  "loops": {
@@ -7919,7 +8008,7 @@
   "src-0147": "80,000 Hours: Gradual disempowerment (problem profile)",
   "src-0148": "Stix et al., 2025",
   "src-0149": "The Age of AI in the Life Sciences: Benefits and Biosecurity Considerations (National Academies, 2025)",
-  "src-0150": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "src-0150": "Kosmyna et al., 2025",
   "src-0151": "'AI for societal uplift' as a path to victory",
   "src-0152": "Chen et al., 2025",
   "src-0153": "80,000 Hours: Using AI to enhance societal decision making (problem profile)",
@@ -8218,7 +8307,7 @@
   "src-0457": "Landmine Monitor 2014: release summary"
  },
  "source_share": {
-  "stated": 59,
+  "stated": 60,
   "cap": 0.1,
   "top": [
    {
@@ -8227,7 +8316,7 @@
    },
    {
     "name": "Hendrycks et al., 2023",
-    "n": 6
+    "n": 7
    },
    {
     "name": "Bank of England, 2025",
