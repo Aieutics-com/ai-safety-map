@@ -1,6 +1,6 @@
 # The AI Safety Map — resources.aieutics.com/ai-safety-map
 
-> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races sit at the top. The race between AI labs feeds one compute and capability engine, split into model progress and real-world adoption, which spreads through eight transmission channels into eleven systemic outcomes. The race between states feeds channels and outcomes directly. Reinforcing loops carry effects back up into the engine; no credible source yet shows a loop back to the races. Brakes and levers slow them. Every link and figure cites its source. A link no source supports comes off the map; a link where facts only point the way stays, marked as my reading. Single static page, client-side only.
+> A cited research and sense-making map of how AI risks spread, built by Aieutics. Two races sit at the top. The race between AI labs feeds one compute and capability engine, split into model progress and real-world adoption, which spreads through eight transmission channels into twelve systemic outcomes. The race between states feeds channels and outcomes directly. Reinforcing loops carry effects back up into the engine; no credible source yet shows a loop back to the races. Brakes and levers slow them. Every link and figure cites its source. A link no source supports comes off the map; a link where facts only point the way stays, marked as my reading. Single static page, client-side only.
 
 Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cited works and quoted passages keep their own terms. We ask that it not be used for AI model training; see /robots.txt. Citation is welcome when the citation string below is preserved.
 
@@ -20,7 +20,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - **Root drivers**: Lab race, State race
 - **Engine**: Compute and capability engine
 - **Transmission channels**: Safety erosion, Military AI, Labour shock, Persuasion at scale, Resource draw, Policy capture, State AI adoption, Copyright and creative work
-- **Systemic outcomes**: Cultural reliance, Loss of oversight, Flash war, Mass-casualty attack, Human disempowerment, Trust and cohesion, Climate, Power concentration, Systems misalignment, Discrimination and exclusion, Privacy and personal data
+- **Systemic outcomes**: Cultural reliance, Loss of oversight, Loss of control (no arrow leads to it), Flash war, Mass-casualty attack, Human disempowerment, Trust and cohesion, Climate, Power concentration, Systems misalignment, Discrimination and exclusion, Privacy and personal data
 
 ## Loops and brakes
 
@@ -55,6 +55,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 11.4 (23 December 2026): the Human-centric map becomes the opening view, and each card gains a plain-language line. Cards, links, ratings and sources are unchanged from 11.3.
 - Version 11.5 (23 December 2026): the guided tour starts from the person and has eleven steps with named links. Cards, links, ratings and sources are unchanged.
 - Version 12 (23 December 2026): a new design on every page (orange, black and white, larger text), with meaning carried by shape, size and labels instead of grey, blue and green. The Network opens on the links that loop back. Cards, links, ratings and sources are unchanged.
+- Version 12.4 (24 December 2026): a new outcome card, Loss of control, with no arrow leading to it: researchers argue that losing oversight could lead there, and no study found tests that step. Three new sources. Links and ratings are unchanged.
 - Version 12.3 (24 December 2026): a new page answers "Will AI take over the world?", and the Cascade opens with a plain question that says where the evidence stops. Cards, links, ratings and sources are unchanged.
 - Version 12.2 (24 December 2026): a clearer page title and description, and a picture of the page when the map, Responses or the Ripple Canvas is shared. Cards, links, ratings and sources are unchanged.
 - Version 12.1 (23 December 2026): adds one source, Google's ATLAS 2.0 report (2026) on the use of its own AI products. The Power concentration card now shows how unevenly people in different countries use AI as well as who has the infrastructure, and the dispute over adoption and mass unemployment gains a measure of use at work. Links and ratings are unchanged.
@@ -71,7 +72,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 
 ## Companion: Will AI take over the world?
 
-- [Will AI take over the world?](https://resources.aieutics.com/ai-safety-map/will-ai-take-over-the-world/): a short, sourced answer. Three steps are on the map, each rated moderate. The last step, where people lose control of AI and cannot get it back, has been argued by researchers and not tested in any study found.
+- [Will AI take over the world?](https://resources.aieutics.com/ai-safety-map/will-ai-take-over-the-world/): a short, sourced answer. Three steps are on the map, each rated moderate. The last step, where people lose control of AI and cannot get it back, has a card with no arrow leading to it. It has been argued by researchers and not tested in any study found.
 
 ## Companion: AI Safety | UK Interest Map (Search and YouTube)
 

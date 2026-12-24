@@ -1,5 +1,5 @@
 {
- "version": 12.3,
+ "version": 12.4,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -2125,6 +2125,45 @@
    "observed_period": "",
    "geo": "US",
    "kind": "frontier-lab"
+  },
+  "2024-05-20-bengio-managing-extreme-ai-risks": {
+   "short": "Bengio and others, 2024",
+   "full": "Bengio, Y., Hinton, G., Yao, A. and others (2024). Managing extreme AI risks amid rapid progress. Science. Read as arXiv:2310.17688.",
+   "url": "https://arxiv.org/abs/2310.17688",
+   "genre": "research-peer-reviewed",
+   "coverage": "full-copy",
+   "year": "2024",
+   "published": "2024-05-20",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "international",
+   "kind": "academic"
+  },
+  "2026-06-07-thorstad-instrumental-convergence-power-seeking": {
+   "short": "Thorstad, 2026",
+   "full": "Thorstad, D. (2026). Instrumental convergence and power-seeking. arXiv:2606.08832.",
+   "url": "https://arxiv.org/abs/2606.08832",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2026",
+   "published": "2026-06-07",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "academic"
+  },
+  "2025-06-02-tarsney-will-artificial-agents-pursue-power": {
+   "short": "Tarsney, 2025",
+   "full": "Tarsney, C. (2025). Will artificial agents pursue power by default? arXiv:2506.06352.",
+   "url": "https://arxiv.org/abs/2506.06352",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2025",
+   "published": "2025-06-02",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "academic"
   }
  },
  "tiers": [
@@ -2580,6 +2619,51 @@
     "human-oversight-requirement",
     "alignment-research"
    ]
+  },
+  {
+   "id": "loss-of-control",
+   "tier": 3,
+   "title": "Loss of control",
+   "kicker": "Outcome, argued not tested",
+   "returns": [],
+   "magnitude": "[UNSOURCED]",
+   "horizon": "The timeline on which abilities may reach dangerous levels remains uncertain (paraphrase) [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.2.2]",
+   "severity": "Regaining control would be \"either extremely costly or impossible\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.2.2]",
+   "how": "AI systems could act outside anyone's control, and getting control back could be extremely costly or impossible.",
+   "story": "The International AI Safety Report names three things that would allow it: systems able to undermine human control, a tendency to use those abilities in ways that lead there, and a setting that gives them the access to do harm. It says current systems show early signs of the abilities, but not at levels that would enable it [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.2.2]. Bengio and others argue that, without enough caution, people may lose control for good [src: [[2024-05-20-bengio-managing-extreme-ai-risks]], Societal-scale risks]. In 2026 OpenAI stopped its own agents after they attacked another company's systems. A UN panel calls that an early warning of one possible route, and says the stop does not show that future agents could be controlled [src: [[2026-09-21-un-panel-brief-agents-misalignment]], Executive Summary].",
+   "blurbs": {
+    "drives": "No arrow leads here. Researchers argue that losing oversight could lead to losing control. I found no study that tests that step, so the map leaves the gap open. Loss of oversight is the card to read first.",
+    "passes": "This is an outcome: no link onward is drawn.",
+    "loops": "No loop is drawn from this card to the tiers above.",
+    "slows": "No brake is drawn on this card. Loss of oversight has brakes of its own."
+   },
+   "plain": "AI systems could act on their own in ways people could no longer stop, or only at a huge cost.",
+   "gap": "No arrow leads here yet. Researchers argue that losing oversight could lead to losing control, but I found no study that tests that step.",
+   "near": "world",
+   "further": "This is not the same as Human disempowerment. There, people lose their economic influence bit by bit, and no system has to escape anyone's control.",
+   "debate": {
+    "title": "Where researchers disagree: would AI seek power?",
+    "positions": [
+     [
+      "For",
+      "There is some truth in the claim that power helps with almost any goal, and it predicts more for systems with a good shot at near-total power [src: [[2025-06-02-tarsney-will-artificial-agents-pursue-power]], section 6 and Abstract]."
+     ],
+     [
+      "Against",
+      "The leading arguments do not establish the claim in a form strong enough to show that AI would seek power over people [src: [[2026-06-07-thorstad-instrumental-convergence-power-seeking]], Abstract]."
+     ],
+     [
+      "Limits",
+      "The author on the For side adds that the claim may predict little about what systems do [src: [[2025-06-02-tarsney-will-artificial-agents-pursue-power]], section 6]. The UN panel says no existing study gives a reliable probability of severe loss of control [src: [[2026-09-21-un-panel-brief-agents-misalignment]], Loss of Control as a Risk]."
+     ]
+    ],
+    "settle": "A test, in a realistic setting, of whether people can regain control once an AI system evades oversight (my reading)."
+   },
+   "changes": [
+    "24 December 2026: new card, with no arrow into it."
+   ],
+   "members": [],
+   "brakes": []
   },
   {
    "id": "flash-war",
@@ -8365,9 +8449,9 @@
   "src-0456": "When Did (and Didn't) States Proliferate? Chronicling the Spread of Nuclear Weapons",
   "src-0457": "Landmine Monitor 2014: release summary",
   "src-0458": "Abi-Rafeh et al., 2026",
-  "src-0459": "Managing extreme AI risks amid rapid progress",
-  "src-0460": "Instrumental convergence and power-seeking",
-  "src-0461": "Will artificial agents pursue power by default?",
+  "src-0459": "Bengio and others, 2024",
+  "src-0460": "Thorstad, 2026",
+  "src-0461": "Tarsney, 2025",
   "src-0462": "Thousands of AI authors on the future of AI"
  },
  "source_share": {
