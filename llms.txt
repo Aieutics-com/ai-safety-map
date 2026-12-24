@@ -55,6 +55,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 11.4 (23 December 2026): the Human-centric map becomes the opening view, and each card gains a plain-language line. Cards, links, ratings and sources are unchanged from 11.3.
 - Version 11.5 (23 December 2026): the guided tour starts from the person and has eleven steps with named links. Cards, links, ratings and sources are unchanged.
 - Version 12 (23 December 2026): a new design on every page (orange, black and white, larger text), with meaning carried by shape, size and labels instead of grey, blue and green. The Network opens on the links that loop back. Cards, links, ratings and sources are unchanged.
+- Version 12.3 (24 December 2026): a new page answers "Will AI take over the world?", and the Cascade opens with a plain question that says where the evidence stops. Cards, links, ratings and sources are unchanged.
 - Version 12.2 (24 December 2026): a clearer page title and description, and a picture of the page when the map, Responses or the Ripple Canvas is shared. Cards, links, ratings and sources are unchanged.
 - Version 12.1 (23 December 2026): adds one source, Google's ATLAS 2.0 report (2026) on the use of its own AI products. The Power concentration card now shows how unevenly people in different countries use AI as well as who has the infrastructure, and the dispute over adoption and mass unemployment gains a measure of use at work. Links and ratings are unchanged.
 - Version 11.6 (23 December 2026): corrects the introduction. Only the race between labs feeds the engine; the race between states feeds channels and outcomes directly. Cards, links, ratings and sources are unchanged.
@@ -67,6 +68,10 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 10.6 (14 December 2026): the top bar with the Menu stays in place while scrolling and appears on every page (map, Responses, Ripple Canvas, UK Interest Map); the Menu lists the map views; a tour step on navigation; clearer Strong rating label. The map data is unchanged.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository tags are hidden on the page until each is checked.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
+
+## Companion: Will AI take over the world?
+
+- [Will AI take over the world?](https://resources.aieutics.com/ai-safety-map/will-ai-take-over-the-world/): a short, sourced answer. Three steps are on the map, each rated moderate. The last step, where people lose control of AI and cannot get it back, has been argued by researchers and not tested in any study found.
 
 ## Companion: AI Safety | UK Interest Map (Search and YouTube)
 

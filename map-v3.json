@@ -1,5 +1,5 @@
 {
- "version": 12.2,
+ "version": 12.3,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -8364,7 +8364,11 @@
   "src-0455": "Anthropic, 2026",
   "src-0456": "When Did (and Didn't) States Proliferate? Chronicling the Spread of Nuclear Weapons",
   "src-0457": "Landmine Monitor 2014: release summary",
-  "src-0458": "Abi-Rafeh et al., 2026"
+  "src-0458": "Abi-Rafeh et al., 2026",
+  "src-0459": "Managing extreme AI risks amid rapid progress",
+  "src-0460": "Instrumental convergence and power-seeking",
+  "src-0461": "Will artificial agents pursue power by default?",
+  "src-0462": "Thousands of AI authors on the future of AI"
  },
  "source_share": {
   "stated": 60,
