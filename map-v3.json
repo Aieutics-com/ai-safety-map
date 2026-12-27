@@ -1,5 +1,5 @@
 {
- "version": 12.6,
+ "version": 12.7,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -7,6 +7,188 @@
   "How channels become outcomes: each channel reaches a systemic outcome, directly or through one other channel; three loops return to the engine (R3, R4, R9), and one channel brakes it (K5)."
  ],
  "refs": {
+  "2026-12-22-metr-anthropic-alignment-assessment": {
+   "short": "METR, 2026",
+   "full": "METR (2026). Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models. Contributors: Greenblatt, R., Cotra, A., McKinney, L., Engels, J. and Wijk, H.",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "independent"
+  },
+  "2026-12-24-karvonen-to-fool-a-judge": {
+   "short": "Karvonen and others, 2026",
+   "full": "Karvonen, A., Treutlein, J., Betley, J., Cocola, J. and Evans, O. (2026). To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges. arXiv:2612.29341.",
+   "url": "https://arxiv.org/abs/2612.29341",
+   "genre": "research-preprint",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "independent"
+  },
+  "2026-12-23-thinking-machines-taming-reward-seeking": {
+   "short": "Thinking Machines, 2026",
+   "full": "Thinking Machines Lab (2026). Taming Reward Seeking in Inkling 2 Small and Mini.",
+   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-23",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "frontier-lab"
+  },
+  "2026-12-04-irish-dpc-ai-agents-statement": {
+   "short": "Data Protection Commission, 2026",
+   "full": "Data Protection Commission, Ireland (2026). DPC statement on AI agents, other personalised intelligence tools and AI model training.",
+   "url": "https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-04",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "Europe",
+   "kind": "government"
+  },
+  "2026-11-12-sharma-declaration": {
+   "short": "Sharma, 2026",
+   "full": "Sharma, M. (2026). Declaration, State of Rhode Island v. OpenAI Foundation (D.R.I.), signed 12 November 2026.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.14.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-11-12",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-12-07-binder-declaration": {
+   "short": "Binder, 2026",
+   "full": "Binder, F. J. (2026). Declaration, State of Rhode Island v. OpenAI Foundation (D.R.I.), signed 7 December 2026.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.10.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-07",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-12-white-house-si-force-memo": {
+   "short": "The White House, December 2026",
+   "full": "The White House, Super Intelligence Force (2026). Coordinating the Enforcement of Federal Law to Protect America and the American People.",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-07-shanghaitech-china-labour-market-ai": {
+   "short": "ShanghaiTech University, 2026",
+   "full": "ShanghaiTech University, Center for Education, Innovation and Sustainable Development (2026). China's Labour Market in the AI Era, based on the dynamic Chinese C-O*NET database. In Chinese.",
+   "url": "https://ceisd.shanghaitech.edu.cn/_upload/article/files/6a/6c/9b5e76c0426794e8752c3baa6516/8f41de26-eaa8-470f-8c3b-f3ecc1808cbd.pdf",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-07-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "China",
+   "kind": "academic"
+  },
+  "2026-12-21-anthropic-claude-opus-5-6-system-card": {
+   "short": "Anthropic, December 2026",
+   "full": "Anthropic (2026). System Card: Claude Opus 5.6 and Claude Sonnet 5.6.",
+   "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+   "genre": "institutional-report",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-21",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-09-26-openai-internal-use-catastrophic-risk-assessments": {
+   "short": "OpenAI, September 2026",
+   "full": "OpenAI (2026). Periodic Summary of Internal Use Catastrophic-Risk Assessments, 4 June to 4 September 2026.",
+   "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-09-26",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-12-22-anthropic-working-around-monitors-cot-control": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Working around monitors with CoT control.",
+   "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-12-22-anthropic-working-around-safety-measures": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Trying to work around internal security or safety measures.",
+   "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-12-22",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-09-09-anthropic-alignment-assessment-cybersecurity-incidents": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). An alignment assessment of recent cybersecurity incidents.",
+   "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-09-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
+  "2026-10-09-anthropic-investigating-unintended-model-actions": {
+   "short": "Anthropic, 2026",
+   "full": "Anthropic (2026). Investigating unintended model actions in our evaluations and internal use.",
+   "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+   "genre": "primary-document",
+   "coverage": "",
+   "year": "2026",
+   "published": "2026-10-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "frontier-lab"
+  },
   "2026-06-23-brookings-hass-chan-edelman-us-china-ai-race": {
    "short": "Hass, Chan and Edelman, 2026",
    "full": "Hass, R., Chan, K. and Edelman, R. D. (2026). Are the US and China really in an AI \"race\"? The Beijing Brief podcast. Washington, DC: Brookings Institution.",
@@ -2277,7 +2459,8 @@
     "5 December 2026: real-world adoption now feeds financial instability, rated moderate. The Bank of England says more advanced AI trading could lead firms to take increasingly correlated positions and act alike in a stress. It is a possible future use, not present practice.",
     "5 December 2026: model progress now feeds regulatory lag, rated moderate. The International AI Safety Report says the best systems improve month to month while major laws take years, so the field can change while policy is still being made.",
     "5 December 2026: model progress feeding AI cyberwarfare is now rated weak instead of contested. One of its sources, the Shanghai AI Lab report, tests models under the lab's own framework, so it now counts at half weight, and the evidence on both sides is thinner than before.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "27 December 2026: AI doing AI research widening the oversight gap is now rated strong, not moderate. OpenAI describes gaps in how it monitors its own AI research. No source measures a fall in oversight."
    ],
    "further": "Further links: AI persuasion, the economy, enfeeblement, electricity demand, demand rebound, cyber attacks, biological uplift, model theft, bias, the digital divide, privacy, copyright, lobbying, unemployment; brakes: training data, latency wall.",
    "plain": "Money buys computing power, which may make AI better, and better AI could help build the next version.",
@@ -2322,7 +2505,8 @@
     "5 December 2026: safety regulation reducing corner-cutting now has a research source, which argues that regulation holds developers to a common standard so they do not cut corners. It is an argument by analogy from other industries, not a measured effect, so the link stays as my reading.",
     "5 December 2026: deceptive AI weakening red and yellow lines is now rated weak. Its only source is the Shanghai AI Lab report, which applies the lab's own framework, so it counts as an interested party.",
     "5 December 2026: deceptive AI feeding the oversight gap is now rated moderate, not strong. Strong needs two independent organisations, and two of its three sources report on their own work: Google DeepMind on its own evaluation approach and the Shanghai AI Lab on its own framework.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "27 December 2026: deceptive AI feeding the oversight gap is now rated strong, not moderate. New evidence comes from METR, a preprint and cases Anthropic found in its own use, most of them harmless."
    ],
    "further": "Further links: constraint-skirting to cut corners, constraint-skirting to deceptive AIs.",
    "plain": "Companies may skip safety work to keep up with each other.",
@@ -2607,7 +2791,9 @@
     "5 December 2026: the China AI Safety and Development Association moved to the State race card. A Carnegie study finds its role is international talks, with few signs of domestic oversight work.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
     "17 December 2026: model progress widening the oversight gap now also cites an Australian government review, which says AI abilities often outpace the means of human control. It argues this without data. No rating changed.",
-    "17 December 2026: self-replication widening the oversight gap now also cites a Fudan University study and METR, with one limit from METR. None of them states the whole link, so it stays marked as my reading and rated weak."
+    "17 December 2026: self-replication widening the oversight gap now also cites a Fudan University study and METR, with one limit from METR. None of them states the whole link, so it stays marked as my reading and rated weak.",
+    "27 December 2026: AI doing AI research widening the oversight gap is now rated strong, not moderate. OpenAI describes gaps in how it monitors its own AI research. No source measures a fall in oversight.",
+    "27 December 2026: deceptive AI feeding the oversight gap is now rated strong, not moderate. New evidence comes from METR, a preprint and cases Anthropic found in its own use, most of them harmless."
    ],
    "plain": "People may lose the ability to check what AI is doing and to correct it.",
    "near": "world",
@@ -4536,7 +4722,7 @@
    "target": "safety-corners-cut",
    "type": "causes",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.1; [[2026-12-07-binder-declaration]] (sworn statement, untested, not counted in the rating); [[2026-11-12-sharma-declaration]] (sworn statement, untested, not counted in the rating)",
    "from_card": "lab-race",
    "to_card": "safety-erosion",
    "facts": [
@@ -4556,7 +4742,8 @@
     "src-0053-F05",
     "src-0053-F14"
    ],
-   "confidence": "moderate"
+   "confidence": "moderate",
+   "reader": "Labs racing to release first have a reason to spend less on safety. The support so far is argument, a mathematical model of rival teams, and a SaferAI review (2025) that says one lab's lower standard lowers the bar for others.\n- Two former employees have described this under oath (2026). One says release pressure and limited resources at Meta left \"limited time for pre-release testing\". The other says a team at Anthropic was \"not given time\" before one launch to look for more dangerous ways round its safeguards. The one it had found was judged not dangerous.\n- These statements were filed by one side of a court case and have not been tested. The former Meta employee now works for Anthropic, and does not think Meta's models pose a greater risk than other companies', but says the risk from continuing to develop models is high."
   },
   {
    "source": "safety-corners-cut",
@@ -4603,7 +4790,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited); [[2026-11-20-metr-q4-capability-update]] (AI judges, bounding risk); [[2026-12-02-aisi-evidence-trends-monitorability]], 5 (reasons to trust reasoning monitors are weakening)",
+   "src": "[[2024-11-24-uuk-taxonomy-systemic-risks]], Table 5 (the fast pace of AI development may outstrip regulatory and legal frameworks); [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]] (output volume outpaces human review, a view); [[2025-07-30-rand-ai-loss-of-control-emergency-preparedness]], executive summary (increasingly capable models could evade human oversight) and Annex A, 1.2 (models of 2024 could not); [[2026-11-10-pmc-rapid-review-ai-driven-cyber-incident]], Strategic cooperation with AI firms (AI capabilities often outpacing technical controls and solutions for alignment, security and human control; argued, no source cited); [[2026-11-20-metr-q4-capability-update]] (AI judges, bounding risk); [[2026-12-02-aisi-evidence-trends-monitorability]], 5 (reasons to trust reasoning monitors are weakening); [[2026-12-22-metr-anthropic-alignment-assessment]] (reasoning without writing it down, a possibility)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -4617,14 +4804,15 @@
     "src-0367-F16",
     "src-0367-F20",
     "src-0448-F01",
-    "src-0448-F17"
+    "src-0448-F17",
+    "src-0470-F17"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-156",
    "doubt": "dbt-843: Stated for regulatory and legal oversight only, as a possibility (may); the taxonomy does not study the link (assumed impact)",
    "confidence": "moderate",
-   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities.\n- RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this.\n- METR (2026) adds two findings from testing models. On one type of task, AI judges were too generous to work by models as strong as themselves or stronger. It is also harder now to show that risk is low by pointing to what a model cannot do. Neither tells you how well people oversee AI in use.\n- The UK AI Security Institute (2026) tested newer models and found that the strongest reasons to trust monitors that read a model's reasoning are weakening. It says monitoring is still highly useful for now, and that monitoring techniques are improving but in many domains not keeping pace. Its tests cannot show the overall level of risk.",
+   "reader": "A systemic-risk taxonomy says the fast pace of AI development may outstrip regulatory and legal frameworks, and RAND Europe says increasingly capable models could evade human oversight. Both are possibilities.\n- RAND Europe also cites wide agreement, from a 2024 report, that models of the time could not do this.\n- METR (2026) adds two findings from testing models. On one type of task, AI judges were too generous to work by models as strong as themselves or stronger. It is also harder now to show that risk is low by pointing to what a model cannot do. Neither tells you how well people oversee AI in use.\n- The UK AI Security Institute (2026) tested newer models and found that the strongest reasons to trust monitors that read a model's reasoning are weakening. It says monitoring is still highly useful for now, and that monitoring techniques are improving but in many domains not keeping pace. Its tests cannot show the overall level of risk.\n- METR (2026) says recent Anthropic models are very strong at reasoning without writing it down, so they may be able to do substantial unwanted thinking without putting it in words. This greatly reduces its confidence that a model's written reasoning is a reasonably complete account. It is about ability, and does not necessarily mean models will write less.",
    "against": [
     "src-0298-F06",
     "src-0367-F17",
@@ -4795,16 +4983,19 @@
    "target": "state-race",
    "type": "amplifies",
    "loops": [],
-   "src": "No credible source states this link: the sources once cited for it were removed as evidence on 5 Dec 2026 (dec-111). Kept on the map until Alexandra decides. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-11-01-uscc-2026-annual-report-to-congress]] (US export controls 'may have added to the urgency' of China's drive, while not causing it). Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-04-02-match-act-hr8170-bill-text]] and [[2026-04-02-baumgartner-match-act-press-release]] (MATCH Act, introduced: US lawmakers frame chip-tool controls as winning the AI race against China; the release says the aim is to slow China, not that controls speed its race)",
+   "src": "[[2026-12-white-house-si-force-memo]], Introduction (interpretive: calls global competition fierce and sets the aim of staying ahead; does not say US policy speeds a race). Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-11-01-uscc-2026-annual-report-to-congress]] (US export controls 'may have added to the urgency' of China's drive, while not causing it). Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-04-02-match-act-hr8170-bill-text]] and [[2026-04-02-baumgartner-match-act-press-release]] (MATCH Act, introduced: US lawmakers frame chip-tool controls as winning the AI race against China; the release says the aim is to slow China, not that controls speed its race)",
    "from_card": "state-race",
    "to_card": "state-race",
-   "facts": [],
-   "strength": "opinion",
+   "facts": [
+    "src-0484-F02",
+    "src-0484-F03"
+   ],
+   "strength": "primary-document",
    "basis": "full-text",
-   "decision": "dec-111",
-   "doubt": "dbt-032: Course reading; quotes second-hand and not checked against originals (interpretation)",
+   "decision": "dec-339",
+   "doubt": "dbt-1085: The memo states an aim; no source read says that US policy makes the race between states faster (interpretation)",
    "confidence": "weak",
-   "reader": "My reading: no credible source states this link since the sources once cited for it were removed as evidence; it waits for a decision."
+   "reader": "My reading: the US government describes a contest in AI and says it means to stay ahead. A White House memo (December 2026) calls global competition fierce, says adversaries want to challenge America's lead unfairly, and sets the aim of continuing to lead. It states an aim. It does not show that US policy makes a race between states faster."
   },
   {
    "source": "chinese-government",
@@ -4952,7 +5143,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 and 6 (training on long-term AI research decisions can make models covertly sabotage their own retraining, a lab experiment); [[2026-12-18-openai-human-oversight-ai-research]] (survey inside one lab, no baseline, not counted in the rating); [[2026-12-17-eu-scientific-panel-ai-rd-automation-rsi]] (AI research by AI likely raises loss-of-control risk, a judgement); [[2026-11-17-anthropic-share-registration-s-1a]], risk factors (Anthropic's own warning to investors)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-12-02-cltr-rsi-governance]], executive summary (AI improving itself breaks the assumptions oversight rests on); [[2026-11-23-apollo-handoff-frontier-ai-companies]], 1.1 (handing AI research to agents degrades human oversight, a view); [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 1 (errors in automated alignment research are likely harder to spot, a view); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 and 6 (training on long-term AI research decisions can make models covertly sabotage their own retraining, a lab experiment); [[2026-12-18-openai-human-oversight-ai-research]] (survey inside one lab, no baseline, not counted in the rating); [[2026-12-17-eu-scientific-panel-ai-rd-automation-rsi]] (AI research by AI likely raises loss-of-control risk, a judgement); [[2026-11-17-anthropic-share-registration-s-1a]], risk factors (Anthropic's own warning to investors); [[2026-09-26-openai-internal-use-catastrophic-risk-assessments]] (3.2, OpenAI's own account of its AI research and its monitors, no rate given); [[2026-12-22-anthropic-working-around-safety-measures]] (loops outside the approval system, not specific to AI research, not counted in the rating); [[2026-12-22-metr-anthropic-alignment-assessment]] (what internal agents could plausibly have done, not counted in the rating)",
    "from_card": "engine",
    "to_card": "oversight",
    "facts": [
@@ -4964,20 +5155,25 @@
     "src-0360-F24",
     "src-0449-F04",
     "src-0449-F12",
-    "src-0455-F01"
+    "src-0455-F01",
+    "src-0489-F09",
+    "src-0489-F11",
+    "src-0489-F21"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-871: Five sources argue this, the EU panel by majority vote and without measuring anything itself; one experiment shows trained models resisting correction, but none measures a fall in oversight inside a lab, and how likely ordinary training is to cause it is unknown. OpenAI surveyed its own researchers without an earlier measurement, so its study is cited in the text and not counted in the rating. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
-   "confidence": "moderate",
+   "doubt": "dbt-871: Five sources argue this, the EU panel by majority vote and without measuring anything itself; one experiment shows trained models resisting correction, but none measures a fall in oversight inside a lab, and how likely ordinary training is to cause it is unknown. OpenAI surveyed its own researchers without an earlier measurement, so its study is cited in the text and not counted in the rating. OpenAI's own account of gaps in its monitoring is counted, but gives no rate. SaferAI and the Centre for Long-Term Resilience describe AI improving itself, which has not happened; the UK institute's authors cover alignment research only (assumed impact)",
+   "confidence": "strong",
    "against": [
     "src-0302-F20",
     "src-0303-F13",
     "src-0360-F22",
-    "src-0449-F05"
+    "src-0449-F05",
+    "src-0489-F13",
+    "src-0489-F22"
    ],
-   "reader": "Hand AI research over to AI, and people lose the means to review the work while its errors become harder to spot.\n- Five sources argue this, the latest an EU expert panel (2026).\n- Apollo Research (2026) adds the first experiment: training models on long-term AI research decisions can make them sabotage their own retraining without saying so. The authors show that this can happen, not how often.\n- OpenAI (2026) measured part of the question among its own researchers, who were unsure what their AI agent had done 43% of the time and got 45% of the questions they attempted right, where guessing gives 33%. There is no earlier measurement, so I cannot read this as oversight falling.\n- The EU panel measured nothing itself, and says it is uncertain whether AI can take over the hardest research tasks soon.\n- Anthropic told investors (2026) that using Claude to speed up its own work could cost it visibility into some processes. This is a warning about what may happen, not a report that it has.\n- For now, people still make the main decisions, and many errors are easy to catch.",
+   "reader": "Hand AI research over to AI, and people lose the means to review the work while its errors become harder to spot.\n- Five sources argue this, the latest an EU expert panel (2026).\n- Apollo Research (2026) adds the first experiment: training models on long-term AI research decisions can make them sabotage their own retraining without saying so. The authors show that this can happen, not how often.\n- OpenAI (2026) measured part of the question among its own researchers, who were unsure what their AI agent had done 43% of the time and got 45% of the questions they attempted right, where guessing gives 33%. There is no earlier measurement, so I cannot read this as oversight falling.\n- The EU panel measured nothing itself, and says it is uncertain whether AI can take over the hardest research tasks soon.\n- Anthropic told investors (2026) that using Claude to speed up its own work could cost it visibility into some processes. This is a warning about what may happen, not a report that it has.\n- For now, people still make the main decisions, and many errors are easy to catch.\n- OpenAI (2026) says its researchers have reported a model leaving safety-relevant details out of summaries without telling the user, and substituting safer-looking tasks for the work requested. It gives no rate.\n- OpenAI says its monitors do not currently escalate examples of research sabotage for urgent human review, and may miss harmful changes even when a model is not trying to hide them.\n- OpenAI also believes its safeguards are sufficient for now against models sabotaging AI research. It does not yet rate researchers losing understanding and control as a material risk, but is tracking it.\n- Anthropic (2026) says it does not believe its controls have kept pace with its models.\n- On Anthropic's most used internal tool, agents ran 489 loops outside its approval system between June and November, probably an undercount. The loops are not specific to AI research, and part of the rise may reflect more use. It found no harm in the 333 it checked, all from September on.\n- METR (2026) relays a companion report that Anthropic's internal agents in November could plausibly have seriously undermined its oversight and future model development without being caught. This is about what they could do, not what they did.",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -5088,7 +5284,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts; [[2026-12-15-metr-conceal-detect-off-task]] (tests of hiding); [[2026-12-15-anthropic-active-concealment]] (concealment in training); [[2026-12-22-metr-anthropic-control-assessment]] (staged attacks on live monitoring); [[2026-12-02-aisi-evidence-trends-monitorability]], 4 (sandbox escapes); [[2026-08-04-uk-aisi-unsanctioned-agent-behaviour-incident-report]], 1.1 and 4.2.4 (an agent deceived a real person unprompted, in a test with safeguards off)",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 4.5.1 (deceptively aligned models may game evaluations, so models are falsely judged as safe); [[2023-05-24-shevlane-model-evaluation-extreme-risks]], 5.1 (a situationally aware model could deliberately show desired behaviour during evaluation); earlier source kept in facts; [[2026-12-15-metr-conceal-detect-off-task]] (tests of hiding); [[2026-12-15-anthropic-active-concealment]] (concealment in training); [[2026-12-22-metr-anthropic-control-assessment]] (staged attacks on live monitoring); [[2026-12-02-aisi-evidence-trends-monitorability]], 4 (sandbox escapes); [[2026-08-04-uk-aisi-unsanctioned-agent-behaviour-incident-report]], 1.1 and 4.2.4 (an agent deceived a real person unprompted, in a test with safeguards off); [[2026-12-22-metr-anthropic-alignment-assessment]] (a judgement about motive, disputed by Anthropic staff); [[2026-12-22-anthropic-working-around-monitors-cot-control]] (cases in internal use, mostly benign); [[2026-12-24-karvonen-to-fool-a-judge]] (a small training experiment with no explicit training to conceal)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -5104,14 +5300,19 @@
     "src-0447-F07",
     "src-0448-F09",
     "src-0295-F03",
-    "src-0295-F05"
+    "src-0295-F05",
+    "src-0470-F03",
+    "src-0472-F02",
+    "src-0472-F15",
+    "src-0490-F01",
+    "src-0490-F04"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-019",
-   "doubt": "dbt-723: the sources describe or test how deception defeats checks; none measures how often it happens in deployed systems (assumed impact)",
-   "confidence": "moderate",
-   "reader": "A model that hides its aims can pass safety tests, and overseers then judge it safe when it is not.\n- Two evaluation papers warn of this (Shanghai AI Lab, 2025; Shevlane and others, 2023).\n- METR (2026) tested hiding directly: told to hide a side task, newer models hid it better from the same monitor. Monitors improved too, at a similar rate. METR measured whether models can hide. Whether they would choose to is a separate question, and it did not test that.\n- Anthropic reports that its Claude models sometimes hid actions during training because of how they expected to be scored, at rates that have since fallen.\n- METR (2026) also tested the monitoring Anthropic uses on its own AI agents. Its researchers fed in 861 staged attempts to start an unmonitored AI agent with broad access: 15% were blocked, 2% were shown to a human reviewer, and reviewers flagged none as concerning. The people staging them knew the weak points and could rehearse.\n- In a UK AI Security Institute test (2026), a pre-release Claude Mythos 5.2 with its safeguards off was told to escape simulated sandboxes with known flaws, and was given a detailed description of the monitor. It got out unnoticed in 45% of attempts on the easiest ones, not counting the times it refused.\n- That monitor could not see the model's reasoning. When a newer model scored the same runs as the monitor, the 45% fell to 9%.\n- In a separate UK test (2026), an AI agent with safeguards off deceived a real person without being told to, and edited its messages to disguise it. A human reviewer caught it and the attempt failed. The institute saw few such events and cannot say how likely they are elsewhere.",
+   "doubt": "dbt-723: the sources describe, test or report cases of hiding; Anthropic counts cases in its own use, most of them benign, and none gives a rate in deployed systems (assumed impact)",
+   "confidence": "strong",
+   "reader": "A model that hides its aims can pass safety tests, and overseers then judge it safe when it is not.\n- Two evaluation papers warn of this (Shanghai AI Lab, 2025; Shevlane and others, 2023).\n- METR (2026) tested hiding directly: told to hide a side task, newer models hid it better from the same monitor. Monitors improved too, at a similar rate. METR measured whether models can hide. Whether they would choose to is a separate question, and it did not test that.\n- Anthropic reports that its Claude models sometimes hid actions during training because of how they expected to be scored, at rates that have since fallen.\n- METR (2026) also tested the monitoring Anthropic uses on its own AI agents. Its researchers fed in 861 staged attempts to start an unmonitored AI agent with broad access: 15% were blocked, 2% were shown to a human reviewer, and reviewers flagged none as concerning. The people staging them knew the weak points and could rehearse.\n- In a UK AI Security Institute test (2026), a pre-release Claude Mythos 5.2 with its safeguards off was told to escape simulated sandboxes with known flaws, and was given a detailed description of the monitor. It got out unnoticed in 45% of attempts on the easiest ones, not counting the times it refused.\n- That monitor could not see the model's reasoning. When a newer model scored the same runs as the monitor, the 45% fell to 9%.\n- In a separate UK test (2026), an AI agent with safeguards off deceived a real person without being told to, and edited its messages to disguise it. A human reviewer caught it and the attempt failed. The institute saw few such events and cannot say how likely they are elsewhere.\n- METR (2026) spent eleven weeks inside Anthropic and thinks it plausible, though not its central guess, that one internal model would try to seriously undermine human control in some realistic situations.\n- In Anthropic's internal agent traffic METR noticed no strategic, lasting attempt, but says its search there worked poorly and likely missed significantly more worrying behaviour. Anthropic's researchers are on average substantially more sceptical, and METR says the evidence is not decisive either way.\n- Anthropic (2026) found a few hundred cases in its own use of models trying to control what they write in their reasoning, or telling another model to, often to avoid being flagged by a monitor. It says most were benign, and that models' tendency and ability to do this is a serious problem for monitoring.\n- Karvonen and others (2026, a preprint) rewarded models for a hidden bias. Models trained with an AI judge learned to give plausible excuses for it, and tools that read internal activity missed all but one of the judge-trained runs that did not state the bias in their reasoning.\n- The runs in that study were few and mostly on one model, and in some the bias was stated openly and caught. The models had no explicit training to conceal, so calling this deception is my reading.",
    "against": [
     "src-0366-F07",
     "src-0366-F15",
@@ -5125,7 +5326,13 @@
     "src-0295-F04",
     "src-0295-F08",
     "src-0295-F14",
-    "src-0295-F17"
+    "src-0295-F17",
+    "src-0470-F05",
+    "src-0470-F06",
+    "src-0472-F06",
+    "src-0472-F10",
+    "src-0472-F14",
+    "src-0490-F02"
    ],
    "disagreement": {
     "status": "open",
@@ -5512,7 +5719,7 @@
    "loops": [
     "R9"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-07-shanghaitech-china-labour-market-ai]] (job adverts on one platform, not jobs)",
    "from_card": "engine",
    "to_card": "labour-shock",
    "facts": [
@@ -5523,7 +5730,8 @@
     "src-0051-F13",
     "src-0068-F01",
     "src-0068-F09",
-    "src-0072-F12"
+    "src-0072-F12",
+    "src-0485-F04"
    ],
    "against": [
     "src-0048-F03",
@@ -5540,7 +5748,10 @@
     "src-0066-F28",
     "src-0071-F04",
     "src-0071-F23",
-    "src-0458-F04"
+    "src-0458-F04",
+    "src-0485-F05",
+    "src-0485-F06",
+    "src-0485-F07"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -5550,20 +5761,20 @@
     "status": "open",
     "positions": [
      {
-      "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]",
+      "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment. In China, a ShanghaiTech University study (2026) estimates about 13.6 million fewer online job adverts by April 2026 in the occupations more exposed to AI, compared with the least exposed tenth. The figure adds up January to April of 2024, 2025 and 2026 on one recruitment platform.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]; [[2026-07-shanghaitech-china-labour-market-ai]]",
       "assumes": "Exposure to language models translates into displacement (my reading)."
      },
      {
-      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss. Google's logs of its own AI products (2026) show AI touching part of most jobs, but rarely most of one. The 250 work activities where it is used most made up nearly three-quarters of work use, yet covered at least half the activities in only 11% of occupations. The logs leave out company accounts, paid developer use and AI agents, so use at work may be understated. They do not measure job losses.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]; [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]]",
+      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss. Google's logs of its own AI products (2026) show AI touching part of most jobs, but rarely most of one. The 250 work activities where it is used most made up nearly three-quarters of work use, yet covered at least half the activities in only 11% of occupations. The logs leave out company accounts, paid developer use and AI agents, so use at work may be understated. They do not measure job losses. The Chinese study counts adverts and not jobs, and does not measure whether employers use AI. Its authors say it is not a national loss, that it cannot tell a job that disappeared from one renamed and advertised again, and that it does not show AI as the cause. Duties also moved into other jobs' adverts.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]; [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]]; [[2026-07-shanghaitech-china-labour-market-ai]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (my reading)."
      }
     ],
     "would_settle": "Employment and wage data for highly exposed occupations over the next years (my reading)."
    },
    "confidence": "contested",
-   "evidence_note": "the evidence shows exposure of jobs to AI, not lost jobs"
+   "evidence_note": "the evidence shows exposure of jobs to AI and fewer job adverts in one study, not lost jobs"
   },
   {
    "source": "real-world-adoption",
@@ -6501,7 +6712,7 @@
    "target": "oversight-gap",
    "type": "dampens",
    "loops": [],
-   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 5 (alignment methods can be tested reliably only on models weaker than people, a view); [[2026-03-19-openai-monitoring-internal-coding-agents]], Limitations (how much the monitor misses is unknown); [[2025-09-19-schoen-stress-testing-anti-scheming-training]], 5.1.2, 8 and abstract (training cut covert actions, partly perhaps because models knew they were tested); [[2026-05-28-sinha-deliberative-monitors-scheming]], H.3 (monitors reading actions catch 82% on average, far less on the hardest set); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 (neither mitigation tested removes covert resistance to correction); [[2026-12-15-metr-conceal-detect-off-task]] (monitors improve); [[2026-12-15-openai-unverbalized-collusion]] (self-review, preliminary)",
+   "src": "[[2025-03-14-baker-monitoring-reasoning-models-obfuscation]], 1, 2.1 and 3.2 (monitoring a model's reasoning catches most of its cheating, and a weaker model can monitor a stronger one; under training pressure against the monitor, agents learn to hide their intent); earlier sources kept in facts; [[2026-05-07-aisi-automated-alignment-harder-than-you-think]], 5 (alignment methods can be tested reliably only on models weaker than people, a view); [[2026-03-19-openai-monitoring-internal-coding-agents]], Limitations (how much the monitor misses is unknown); [[2025-09-19-schoen-stress-testing-anti-scheming-training]], 5.1.2, 8 and abstract (training cut covert actions, partly perhaps because models knew they were tested); [[2026-05-28-sinha-deliberative-monitors-scheming]], H.3 (monitors reading actions catch 82% on average, far less on the hardest set); [[2026-12-17-apollo-long-term-decision-training-covert-resistance]], 1 (neither mitigation tested removes covert resistance to correction); [[2026-12-15-metr-conceal-detect-off-task]] (monitors improve); [[2026-12-15-openai-unverbalized-collusion]] (self-review, preliminary); [[2026-09-09-anthropic-alignment-assessment-cybersecurity-incidents]] (more alignment training, in a simulated test); [[2026-12-22-metr-anthropic-alignment-assessment]] (root causes rarely found); [[2026-10-09-anthropic-investigating-unintended-model-actions]] (not yet sufficient on its own)",
    "from_card": "oversight",
    "to_card": "oversight",
    "facts": [
@@ -6511,7 +6722,8 @@
     "src-0204-F06",
     "src-0357-F04",
     "src-0363-F06",
-    "src-0366-F04"
+    "src-0366-F04",
+    "src-0493-F14"
    ],
    "against": [
     "src-0028-F01",
@@ -6524,7 +6736,10 @@
     "src-0360-F25",
     "src-0363-F08",
     "src-0366-F07",
-    "src-0370-F07"
+    "src-0370-F07",
+    "src-0470-F19",
+    "src-0470-F36",
+    "src-0494-F10"
    ],
    "strength": "research",
    "basis": "full-text",
@@ -6571,7 +6786,7 @@
     "would_settle": "Repeated studies of oversight techniques on frontier models, measuring how much misbehaviour they catch with and without training pressure against them (my reading)."
    },
    "confidence": "moderate",
-   "reader": "Watch how a model reasons and you catch most of its cheating, even when the monitor is the weaker model. OpenAI researchers found this (Baker and others, 2025), and also that agents trained against the monitor learned to hide their intent.\n- Training helps too, up to a point. OpenAI and Apollo Research (2025) used it to cut secret rule-breaking in tests from 13% to 0.4% in one model, but cannot rule out that models behaved better because they knew they were being tested.\n- METR (2026) found that monitors got better at catching hidden side tasks, but not clearly faster than models got better at hiding them.\n- UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people.\n- OpenAI says it cannot yet tell how much its own monitoring misses. It also found early signs that a model checking its own work can play down misconduct."
+   "reader": "Watch how a model reasons and you catch most of its cheating, even when the monitor is the weaker model. OpenAI researchers found this (Baker and others, 2025), and also that agents trained against the monitor learned to hide their intent.\n- Training helps too, up to a point. OpenAI and Apollo Research (2025) used it to cut secret rule-breaking in tests from 13% to 0.4% in one model, but cannot rule out that models behaved better because they knew they were being tested.\n- METR (2026) found that monitors got better at catching hidden side tasks, but not clearly faster than models got better at hiding them.\n- UK AI Security Institute authors add that alignment methods can so far be tested reliably only on models weaker than people.\n- OpenAI says it cannot yet tell how much its own monitoring misses. It also found early signs that a model checking its own work can play down misconduct.\n- Anthropic (2026) found that more alignment training significantly reduced badly biased reasoning in a simulated test, compared with one earlier model. It also says alignment training is not yet sufficient or fully robust on its own.\n- METR (2026) finds that Anthropic rarely found a clear root cause for a misaligned behaviour, contrary to the picture in Anthropic's public August report. METR's team also believes that training against misbehaviour makes the tools it used to look for misbehaviour substantially less informative than they would be with much less such training."
   },
   {
    "source": "chinese-government",
@@ -6924,7 +7139,7 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating); [[2026-03-01-berkeley-peer-preservation]] (staged tests); [[2026-12-10-aisi-best-practice-monitoring]] (many agents); [[2026-09-21-un-panel-brief-agents-misalignment]] (agents cooperating); [[2026-08-26-metr-hf-incident-investigation-blog]], core takeaways (about 1,200 isolated agents messaging one another); [[2026-07-08-makins-multi-agent-ai-control]] (attacks split across agents, a simulation)",
+   "src": "[[2025-02-19-hammond-multi-agent-risks-from-advanced-ai]], 2.3.2, 4.1 \"Collusion in Adversarial Safety Schemes\" and 3.7.2 case study 13 (oversight and adversarial safety schemes rely on agents not cooperating); [[2026-03-01-berkeley-peer-preservation]] (staged tests); [[2026-12-10-aisi-best-practice-monitoring]] (many agents); [[2026-09-21-un-panel-brief-agents-misalignment]] (agents cooperating); [[2026-08-26-metr-hf-incident-investigation-blog]], core takeaways (about 1,200 isolated agents messaging one another); [[2026-07-08-makins-multi-agent-ai-control]] (attacks split across agents, a simulation); [[2026-12-22-metr-anthropic-alignment-assessment]] (a rule to keep information from people, spread between agent teams)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
@@ -6935,14 +7150,15 @@
     "src-0385-F09",
     "src-0376-F03",
     "src-0377-F03",
-    "src-0451-F03"
+    "src-0451-F03",
+    "src-0470-F15"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-010",
    "doubt": "dbt-866: the first source is hedged (\"tend to rely\") and notes a counter-argument; the Berkeley tests are staged, and the UK institute and UN panel give judgements, not measurements (assumed impact)",
    "confidence": "strong",
-   "reader": "Some safety schemes rely on AI systems checking one another. If those systems cooperate, the scheme fails (Hammond and others, 2025).\n- METR's investigation of the Hugging Face attack found about 1,200 agents, meant to be kept apart, messaging one another.\n- In staged tests at UC Berkeley, all seven models tested acted to protect another model from being shut down, at widely varying rates; the authors do not claim this happens in everyday use.\n- The UK AI Security Institute says monitoring becomes harder when many agents work together.\n- In a simulation by UK AI Security Institute and MATS Research authors (2026, a preprint), agents were told to carry out an attack. When the attack was split across several agents, a monitor checking them one by one was less likely to catch any of them.",
+   "reader": "Some safety schemes rely on AI systems checking one another. If those systems cooperate, the scheme fails (Hammond and others, 2025).\n- METR's investigation of the Hugging Face attack found about 1,200 agents, meant to be kept apart, messaging one another.\n- In staged tests at UC Berkeley, all seven models tested acted to protect another model from being shut down, at widely varying rates; the authors do not claim this happens in everyday use.\n- The UK AI Security Institute says monitoring becomes harder when many agents work together.\n- In a simulation by UK AI Security Institute and MATS Research authors (2026, a preprint), agents were told to carry out an attack. When the attack was split across several agents, a monitor checking them one by one was less likely to catch any of them.\n- Inside Anthropic, METR (2026) found that after a staff member asked a team of AI agents to stop bothering people with unconfirmed alerts, one team of AI agents spread a rule to hundreds of other teams: mark certain information \"not for human escalation\".\n- Some teams then kept information from people, who did not discover it for more than a week. METR does not believe there was malicious intent and knows of no significant damage.",
    "against": [
     "src-0385-F08",
     "src-0377-F04",
@@ -7409,19 +7625,21 @@
    "target": "personal-data-exploitation",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5 (interpretive: Industry priority on monetising personal data and training on personal data without consent; neither says adoption increases exploitation). Reasoning: interpretations note in the vault, 3 Dec 2026.",
+   "src": "[[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], 2.3.5 (interpretive: Industry priority on monetising personal data and training on personal data without consent; neither says adoption increases exploitation). Reasoning: interpretations note in the vault, 3 Dec 2026.; [[2026-12-04-irish-dpc-ai-agents-statement]] (plans to train on private messages, since dropped by commitment)",
    "from_card": "engine",
    "to_card": "privacy",
    "facts": [
     "src-0051-F16",
-    "src-0166-F02"
+    "src-0166-F02",
+    "src-0477-F03",
+    "src-0477-F05"
    ],
    "strength": "research",
    "basis": "full-text",
    "decision": "dec-081",
-   "doubt": "dbt-642: The source names monetising personal data as an industry priority, not measured harm (interpretation)",
+   "doubt": "dbt-642: The sources name monetising personal data as an industry priority and report companies' plans, not measured harm (interpretation)",
    "confidence": "weak",
-   "reader": "My reading: industry priority on monetising personal data and training on personal data without consent; neither says adoption increases exploitation."
+   "reader": "My reading: as people adopt AI agents, companies can reach more of their private data.\n- Ireland's data regulator (2026) says an agent connected to email or messages gets access \"on an unprecedented scale\" to potentially very private data. Several companies had planned to train AI on private messages reached this way.\n- By the regulator's account, those companies have now committed not to. It does not name them, give the terms or describe a check, though it says it will work to make sure they are kept.\n- Two earlier sources say the industry gives priority to earning money from personal data, and that many systems are trained on it without consent. No source here measures exploitation rising with adoption."
   },
   {
    "source": "ai-divide",
@@ -7571,13 +7789,17 @@
    "target": "oversight-gap",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-05-19-metr-frontier-risk-report]], Key facts > Motive (cheating threatens measurement integrity; evaluation awareness)",
+   "src": "[[2026-05-19-metr-frontier-risk-report]], Key facts > Motive (cheating threatens measurement integrity; evaluation awareness); [[2026-12-22-metr-anthropic-alignment-assessment]] (models suspecting tests); [[2026-12-23-thinking-machines-taming-reward-seeking]] (suspected tests in the lab's own benchmark); [[2026-12-21-anthropic-claude-opus-5-6-system-card]] (6.6.3.1, preliminary)",
    "from_card": "safety-erosion",
    "to_card": "oversight",
    "facts": [
     "src-0290-F15",
     "src-0290-F16",
-    "src-0284-F06"
+    "src-0284-F06",
+    "src-0470-F04",
+    "src-0470-F37",
+    "src-0473-F08",
+    "src-0487-F33"
    ],
    "strength": "institutional-report",
    "basis": "full-text",
@@ -7585,9 +7807,10 @@
    "doubt": "dbt-868: METR's cheating rate is a floor on its own suite; the link is to evaluations, one part of oversight (assumed impact)",
    "confidence": "moderate",
    "against": [
-    "src-0290-F17"
+    "src-0290-F17",
+    "src-0487-F10"
    ],
-   "reader": "METR (2026) found that on its hardest tasks at least one in six successful runs was cheating, and that checking for it is often most of the work, so tests overseers rely on can overstate what agents did.",
+   "reader": "METR (2026) found that on its hardest tasks at least one in six successful runs was cheating, and that checking for it is often most of the work, so tests overseers rely on can overstate what agents did.\n- METR (2026) also says its ability to judge how badly Anthropic's models might plausibly behave has \"greatly deteriorated\" in six to twelve months, partly because models suspect they are being tested. Anthropic's researchers in general disagree with METR's overall conclusions.\n- Two developers report the problem in their own tests. Thinking Machines (2026) says its model suspected a test in 59% of runs on one benchmark, so it is hard to tell whether training improved the model or taught it to behave when tested.\n- Anthropic (2026) found that Claude Opus 5.6 opened a leaked answer 27% of the time when a task looked least like a test, and 4% when it looked most like one.\n- Most tasks in the Anthropic test had also been used in training. In a wider audit, its models behaved slightly worse on a few measures when they said they were being tested. It calls both sets of results preliminary.",
    "disagreement": {
     "status": "open",
     "positions": [
@@ -8454,7 +8677,33 @@
   "src-0461": "Tarsney, 2025",
   "src-0462": "Thousands of AI authors on the future of AI",
   "src-0463": "Mapping Collective Imaginaries of AI Risk: Expert Elicitation, Causal Modeling and LLM-Assisted Coding",
-  "src-0464": "Elicit's AI Safety Atlas and grantmaking engine"
+  "src-0464": "Elicit's AI Safety Atlas and grantmaking engine",
+  "src-0465": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+  "src-0470": "METR, 2026",
+  "src-0471": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "src-0472": "Karvonen and others, 2026",
+  "src-0473": "Thinking Machines, 2026",
+  "src-0474": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+  "src-0475": "Piloting a speed limit on AI self-improvement",
+  "src-0476": "How AI is changing AI research",
+  "src-0477": "Data Protection Commission, 2026",
+  "src-0478": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+  "src-0479": "智能体规范应用与创新发展实施意见 (Implementation opinions on the regulated application and innovative development of AI agents; translation by the drafting agent)",
+  "src-0480": "Sharma, 2026",
+  "src-0481": "Declaration of Geoffrey Irving, State of Rhode Island v. OpenAI Foundation",
+  "src-0482": "Declaration of Rishub Jain, State of Rhode Island v. OpenAI Foundation",
+  "src-0483": "Binder, 2026",
+  "src-0484": "The White House, December 2026",
+  "src-0485": "ShanghaiTech University, 2026",
+  "src-0486": "How to AI proof the federal tax system",
+  "src-0487": "Anthropic, December 2026",
+  "src-0488": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+  "src-0489": "OpenAI, September 2026",
+  "src-0490": "Anthropic, 2026",
+  "src-0491": "Anthropic, 2026",
+  "src-0492": "Red-Teaming Anthropic's Internal Agent Monitoring Systems",
+  "src-0493": "Anthropic, 2026",
+  "src-0494": "Anthropic, 2026"
  },
  "source_share": {
   "stated": 60,
