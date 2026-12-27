@@ -1,5 +1,5 @@
 {
- "version": 12.5,
+ "version": 12.6,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -8452,7 +8452,9 @@
   "src-0459": "Bengio and others, 2024",
   "src-0460": "Thorstad, 2026",
   "src-0461": "Tarsney, 2025",
-  "src-0462": "Thousands of AI authors on the future of AI"
+  "src-0462": "Thousands of AI authors on the future of AI",
+  "src-0463": "Mapping Collective Imaginaries of AI Risk: Expert Elicitation, Causal Modeling and LLM-Assisted Coding",
+  "src-0464": "Elicit's AI Safety Atlas and grantmaking engine"
  },
  "source_share": {
   "stated": 60,
