@@ -1,5 +1,5 @@
 {
- "version": 12.9,
+ "version": 13,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -188,6 +188,58 @@
    "observed_period": "",
    "geo": "US",
    "kind": "frontier-lab"
+  },
+  "2026-07-13-rismanchian-faster-completion-less-learning": {
+   "short": "Rismanchian and others, 2026",
+   "full": "Rismanchian, S., Uzun, H., Matayoshi, J., Cosyn, E. and Kurd-Misto, E. (2026). Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build. arXiv:2605.21629.",
+   "url": "https://arxiv.org/abs/2605.21629",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2026",
+   "published": "2026-07-13",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "company"
+  },
+  "2026-12-03-cheng-llms-as-oracles": {
+   "short": "Cheng and others, 2026",
+   "full": "Cheng, M., Ibrahim, L., Liu, G., Lam, M. S., Padmakumar, V., Madibekov, N., Yang, D. and Jurafsky, D. (2026). LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions. arXiv:2609.14849.",
+   "url": "https://arxiv.org/abs/2609.14849",
+   "genre": "research-preprint",
+   "coverage": "full-copy",
+   "year": "2026",
+   "published": "2026-12-03",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "academic"
+  },
+  "2026-10-07-sehgal-ai-assisted-submissions-online-research": {
+   "short": "Sehgal and others, 2026",
+   "full": "Sehgal, N. K. R., Tonneau, M., Folk, D., Ungar, L. and Guntuku, S. C. (2026). AI-Assisted Submissions in Online Research Are Rare and Highly Concentrated but Routinely Approved. arXiv:2610.09279.",
+   "url": "https://arxiv.org/abs/2610.09279",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-10-07",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "mixed",
+   "kind": "academic"
+  },
+  "2026-04-20-rand-formal-model-ai-erodes-human-agency": {
+   "short": "Moon and Boudreaux, 2026",
+   "full": "Moon, A. and Boudreaux, B. (2026). A Formal Model of How AI Erodes Human Agency. RAND Corporation, RRA4817-1.",
+   "url": "https://www.rand.org/pubs/research_reports/RRA4817-1.html",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-04-20",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "think-tank"
   },
   "2026-06-23-brookings-hass-chan-edelman-us-china-ai-race": {
    "short": "Hass, Chan and Edelman, 2026",
@@ -2719,14 +2771,15 @@
    "story": "The Gradual Disempowerment paper argues that AI companions supply \"limitless affection, patience, and understanding\", which creates strong incentives to adopt AI in culture even where quality is lower [src: [[2025-01-29-gradual-disempowerment]], 3.4.1]. Heavier AI-tool use was strongly associated with lower self-rated critical-thinking behaviour, though this research is nascent [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90]. Automation bias appears to be a fairly robust effect across research fields [src: [[2012-01-01-goddard-automation-bias-systematic-review]], Discussion].",
    "blurbs": {
     "drives": "In one study, heavier AI-tool use was strongly associated with lower self-rated critical thinking, \"mediated by cognitive offloading\" [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2]. It is an association, and the report calls the research nascent. My reading, not stated by a source: the more people use AI, the more thinking they hand to it. No source read says what drives the use of AI companions.",
-    "passes": "Into Human disempowerment: people may hand over more and more functions to AI for convenience, and might then have few incentives to gain knowledge and skills [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. This is argued, not measured. Into Trust and cohesion: the evidence is mixed. Some studies link heavy companion use to more loneliness; others find chatbots can reduce it [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 92]. OpenAI's own study found high-intensity use (top decile) associated with markers of emotional dependence and lower perceived socialisation [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.3]. It says emotionally charged interactions are largely concentrated among a small subset of users, so impacts may reach few people [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.21]. These studies measure individual loneliness and socialisation, not cohesion. My reading, not stated by a source: heavy use of AI companions weakens social cohesion.",
+    "passes": "Into Human disempowerment: people may hand over more and more functions to AI for convenience, and might then have few incentives to gain knowledge and skills [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. One study of an online maths platform points the same way, but it did not see who used AI and its result is borderline [src: [[2026-07-13-rismanchian-faster-completion-less-learning]], 2.4 and Appendix H]. Into Trust and cohesion: the evidence is mixed. Some studies link heavy companion use to more loneliness; others find chatbots can reduce it [src: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 92]. OpenAI's own study found high-intensity use (top decile) associated with markers of emotional dependence and lower perceived socialisation [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.3]. It says emotionally charged interactions are largely concentrated among a small subset of users, so impacts may reach few people [src: [[2025-03-21-openai-affective-use-emotional-wellbeing]], p.21]. These studies measure individual loneliness and socialisation, not cohesion. My reading, not stated by a source: heavy use of AI companions weakens social cohesion.",
     "loops": "No loop in the sources read returns from this card to the tiers above.",
     "slows": "No brake in the sources read acts on this card."
    },
    "changes": [
     "5 December 2026: nothing on the map feeds this card yet. A search of research and official reports found that companion use is growing and that general chatbots are used for companionship, but no credible source yet states what drives it.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
-    "23 December 2026: cognitive offloading added. It links wider AI use to this card, and this card to Human disempowerment. Replaces the 5 December note that nothing feeds this card."
+    "23 December 2026: cognitive offloading added. It links wider AI use to this card, and this card to Human disempowerment. Replaces the 5 December note that nothing feeds this card.",
+    "29 December 2026: first measured result on handing thinking to AI and losing skill, from an online maths platform. Two studies added on how often people hand thinking to AI; they point in different directions. No rating changed."
    ],
    "plain": "People may come to lean on AI for company, and to do their thinking for them.",
    "near": "me",
@@ -2919,8 +2972,8 @@
    "magnitude": "[UNSOURCED]",
    "horizon": "[UNSOURCED]",
    "severity": "Absolute disempowerment could follow if AI outcompetes humans for land, energy and raw materials, the economy stops maintaining supply chains humans need, and humans can no longer take part in economic decisions (paraphrase) [src: [[2025-01-29-gradual-disempowerment]], 2.4.3]",
-   "how": "Humans may keep wealth but lose relative economic influence, slide into dependence, and could lose economic power outright.",
-   "story": "The Gradual Disempowerment paper argues that humans could keep wealth in absolute terms but progressively lose relative economic influence as labour's share of GDP tends toward zero [src: [[2025-01-29-gradual-disempowerment]], 2.4.2]. AI is predicted to widen the gap between capital and labour income [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], Abstract]. Enfeeblement would likely come from a gradual slide into dependence as functions are handed to AI [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
+   "how": "Humans may keep wealth but lose relative economic influence, slide into dependence, and could lose economic power outright. People could also lose their say in shared decisions. A RAND report (2026) shows in a mathematical model how AI could cause that, for example by controlling which options people get to choose from. We found no study that observed it.",
+   "story": "The Gradual Disempowerment paper argues that humans could keep wealth in absolute terms but progressively lose relative economic influence as labour's share of GDP tends toward zero [src: [[2025-01-29-gradual-disempowerment]], 2.4.2]. AI is predicted to widen the gap between capital and labour income [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], Abstract]. Enfeeblement would likely come from a gradual slide into dependence as functions are handed to AI [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. A RAND report models how people could lose their say in shared decisions; nothing in it was measured in the world [src: [[2026-04-20-rand-formal-model-ai-erodes-human-agency]], pp. 3 and 22].",
    "blurbs": {
     "drives": "The economy: in Acemoglu's model, AI raises the capital share of national income by about 0.31 percentage points [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], s.3.6]. An IMF study finds capital income and wealth inequality rise in all scenarios of one UK-calibrated model that assumes maximum adoption [src: [[2024-01-14-imf-gen-ai-and-the-future-of-work]], IV]. Real-world adoption: the overview argues enfeeblement would likely emerge from a gradual slide into dependence as functions are handed to AI, even if the unemployed are provided for [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]. Cultural reliance: the same overview argues that people handing over nearly all intellectual work might then have few incentives to gain knowledge and skills [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2].",
     "passes": "This is an outcome: in the sources read, nothing flows onward from it.",
@@ -2928,7 +2981,8 @@
     "slows": "No brake in the sources read acts on this card."
    },
    "changes": [
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "29 December 2026: people losing their say in shared decisions added, from a RAND report. It is a mathematical model; no study found observed it."
    ],
    "plain": "People could come to depend on AI and lose their economic influence, even if they keep their wealth.",
    "near": "country",
@@ -8095,18 +8149,40 @@
    "target": "cognitive-offloading",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2 (interpretive: heavier AI-tool use is associated with weaker critical thinking by way of offloading; not a cause)",
+   "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], p. 90, §2.3.2 (interpretive: heavier AI-tool use is associated with weaker critical thinking by way of offloading; not a cause); [[2026-12-03-cheng-llms-as-oracles]], 4.2.3 (interpretive: requests for AI to judge or decide rose among personal messages on subjective matters, not among all messages); [[2026-10-07-sehgal-ai-assisted-submissions-online-research]], Results (AI help in 1% of paid survey submissions, no rise)",
    "from_card": "engine",
    "to_card": "cultural-reliance",
    "facts": [
-    "src-0011-F12"
+    "src-0011-F12",
+    "src-0500-F06"
    ],
-   "strength": "institutional-report",
+   "strength": "research",
    "basis": "full-text",
-   "decision": "dec-309",
-   "doubt": "dbt-1066: One study of 666 people who rated themselves; an association, and AI use may follow from the habit rather than cause it (interpretation)",
+   "decision": "dec-343",
+   "doubt": "dbt-1066: An association among 666 people who rated themselves, and a rise in one kind of message from 52 people; neither shows that using AI more causes people to hand it more thinking (interpretation)",
    "confidence": "weak",
-   "reader": "My reading: the more people use AI, the more thinking they hand to it. In one study, heavier AI use went with weaker self-rated critical thinking, by way of cognitive offloading. That is an association, and the International AI Safety Report calls the research nascent."
+   "reader": "My reading: the more people use AI, the more thinking they hand to it. In one study, heavier AI use went with weaker self-rated critical thinking, by way of cognitive offloading. That is an association, and the International AI Safety Report calls the research nascent. A study of 52 people's ChatGPT histories (2026) found that, among their personal messages on subjective matters, requests for AI to judge, decide or word something rose over time. The share of all messages stayed flat. In paid survey work, another study (2026) found AI help in only 1% of submissions, with no rise over three years.",
+   "against": [
+    "src-0500-F07",
+    "src-0518-F05",
+    "src-0518-F06"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "Two studies point this way.\n- The International AI Safety Report describes a study of 666 people. Those who used AI tools more rated their own critical thinking lower, and the study links this to handing thinking to AI. It shows a connection, not a cause.\n- Researchers followed the ChatGPT histories of 52 people in the United States. In messages about personal matters of opinion, people asked AI to judge, decide or word something more often as time went on.",
+      "src": "[[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], §2.3.2; [[2026-12-03-cheng-llms-as-oracles]], 4.2.3",
+      "assumes": "Asking AI to judge or decide means handing over the thinking (my reading)."
+     },
+     {
+      "position": "The rise is narrow, and one kind of work shows none.\n- Counting everything the 52 people sent to ChatGPT, those requests did not clearly rise.\n- Another study followed 408 weekly ChatGPT users who are paid to answer online surveys. ChatGPT helped with 1% of the answers they sent in, and that share did not rise in more than three years.",
+      "src": "[[2026-12-03-cheng-llms-as-oracles]], 4.2.3; [[2026-10-07-sehgal-ai-assisted-submissions-online-research]], Results",
+      "assumes": "What people do in paid surveys says something about how they use AI elsewhere (my reading)."
+     }
+    ],
+    "would_settle": "Following the same people over time, with a measure of how much thinking they do themselves and how much they hand to AI (my reading)."
+   }
   },
   {
    "source": "cognitive-offloading",
@@ -8132,19 +8208,41 @@
    "target": "enfeeblement",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-07-13-rismanchian-faster-completion-less-learning]], 2.4 and Appendix H",
    "from_card": "cultural-reliance",
    "to_card": "disempowerment",
    "facts": [
     "src-0005-F05",
-    "src-0005-F14"
+    "src-0005-F14",
+    "src-0501-F09"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-309",
-   "doubt": "dbt-1068: Argued by the authors, not measured, and hedged in the source; it describes handing functions to AI without using the term cognitive offloading (assumed impact)",
+   "decision": "dec-343",
+   "doubt": "dbt-1068: Argued in one paper, and hedged there. Measured in one study of an online maths platform, which inferred AI use from faster answers and whose result is borderline (assumed impact)",
    "confidence": "moderate",
-   "reader": "The catastrophic-risks overview says people may hand over more and more functions to AI for convenience, eventually nearly all intellectual work. They might then have few incentives to gain knowledge and skills."
+   "reader": "The catastrophic-risks overview says people may hand over more and more functions to AI for convenience, eventually nearly all intellectual work. They might then have few incentives to gain knowledge and skills. One study of an online maths platform (2026) points the same way. After ChatGPT arrived, the odds of a right answer in supervised tests fell by about 25% for problems that can be pasted into a chatbot, compared with problems that cannot. The study did not see who used AI, and the result is borderline.",
+   "against": [
+    "src-0501-F03",
+    "src-0501-F10"
+   ],
+   "disagreement": {
+    "status": "open",
+    "positions": [
+     {
+      "position": "One paper argues it, and one study points the same way.\n- The argument: people may hand over more and more tasks to AI, and might then have few reasons to gain knowledge and skills.\n- The study: it compared supervised college maths placement tests from before and after ChatGPT arrived. Afterwards, results got worse on word problems, which can be pasted into a chatbot, compared with problems built on graphs. The odds of a right answer fell by about 25%. The authors think students had relied on AI while practising and learned less.",
+      "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-07-13-rismanchian-faster-completion-less-learning]], 2.4",
+      "assumes": "The fall comes from students handing work to AI, and a weaker test result points towards lasting dependence (my reading).",
+      "interested": "four of the five authors of the maths study work for McGraw Hill, which owns the platform they studied"
+     },
+     {
+      "position": "The maths study leaves three gaps.\n- It could not see who used AI. The authors inferred it because students finished word problems faster than before.\n- The practice times and the test results come from different groups of students, so it cannot show that one student used AI and later did worse.\n- The result is borderline. The authors tested it in two ways, and by one of them the fall could be chance.",
+      "src": "[[2026-07-13-rismanchian-faster-completion-less-learning]], 5, Appendix H",
+      "assumes": "A borderline result needs repeating before it counts for much (my reading)."
+     }
+    ],
+    "would_settle": "Studies that record who uses AI and test the same people without it, before and after (my reading)."
+   }
   }
  ],
  "loops": {
@@ -8707,7 +8805,33 @@
   "src-0495": "Ode to a Wedding, with Write Wedding: Zvi Mowshowitz on OpenAI's EIM-1 agents",
   "src-0496": "An update on OpenAI's approach to safety cases",
   "src-0497": "Control Room: OpenAI's system to track and stop model workloads",
-  "src-0498": "Internal Model 2: reinforcement learning safety case (redacted)"
+  "src-0498": "Internal Model 2: reinforcement learning safety case (redacted)",
+  "src-0499": "Measuring AI-Induced Disempowerment: A Framework and Proposed Metrics",
+  "src-0500": "Cheng and others, 2026",
+  "src-0501": "Rismanchian and others, 2026",
+  "src-0502": "Who's in Charge? Disempowerment Patterns in Real-World LLM Usage",
+  "src-0503": "Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial",
+  "src-0504": "Moon and Boudreaux, 2026",
+  "src-0505": "Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study",
+  "src-0506": "Human–AI Collaboration at Scale: Task Criticality, Agency, and Friction across 250,000 Conversations",
+  "src-0507": "Anthropic Economic Index report: Economic primitives",
+  "src-0508": "AI: the growing UK pushback. Research briefing and initial findings",
+  "src-0509": "Online Nation: Report 2026",
+  "src-0510": "Understanding Risk and Dependency in AI Chatbot Use from User Discourse",
+  "src-0511": "The Illusion of Agreement with ChatGPT: Sycophancy and Beyond",
+  "src-0512": "The AI Genie Phenomenon and Three Types of AI Chatbot Addiction: Escapist Roleplays, Pseudosocial Companions, and Epistemic Rabbit Holes",
+  "src-0513": "“An Endless Stream of AI Slop”: How Developers Discuss the Burden of AI-Assisted Software Development",
+  "src-0514": "From Search to GenAI Queries: Global Trends in Physics Information-Seeking Across Topics and Regions",
+  "src-0515": "The Impact of LLM Adoption on Online User Behavior",
+  "src-0516": "What half a million people want from AI (Your thoughts on AI: analysis and about pages)",
+  "src-0517": "A Responsive Present, a Shared Past, a Social Other: Teens’ Overreliance on Companion AI Chatbots",
+  "src-0518": "Sehgal and others, 2026",
+  "src-0519": "Bowling with ChatGPT: On the Evolving User Interactions with Conversational AI Systems",
+  "src-0520": "Gradual Disempowerment Observatory",
+  "src-0521": "ACS Research Program",
+  "src-0522": "Loss of Human Agency in the Age of Advanced AI: an agent-based model (SPAR project)",
+  "src-0523": "Spectral Signatures of Gradual Disempowerment",
+  "src-0524": "ChatGPT Is Not Replacing Google: It's Expanding Search"
  },
  "source_share": {
   "stated": 60,
@@ -8719,7 +8843,7 @@
    },
    {
     "name": "Hendrycks et al., 2023",
-    "n": 7
+    "n": 6
    },
    {
     "name": "Bank of England, 2025",
