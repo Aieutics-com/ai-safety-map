@@ -1,5 +1,5 @@
 {
- "version": 13.2,
+ "version": 13.3,
  "scoring": "dec-198",
  "bridges": [
   "How the races reach the engine: my reading is that the lab race drives compute spending through investors. A paper on gradual disempowerment says AI's scalability would likely give investors powerful incentives to back AI firms that scale better than human-dependent ones. No credible source shows the state race doing the same; no loop returns to either race.",
@@ -240,6 +240,110 @@
    "observed_period": "",
    "geo": "US",
    "kind": "think-tank"
+  },
+  "2026-12-02-securebio-gpt-6-2-astra-assessment": {
+   "short": "SecureBio, 2026",
+   "full": "SecureBio (2026). Pre-Release Assessment of OpenAI's GPT-6.2 Astra.",
+   "url": "https://securebio.org/resources/gpt-6-2-astra-assessment.pdf",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-11-25",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "civil-society"
+  },
+  "2026-12-14-securebio-review-anthropic-august-2026-risk-report": {
+   "short": "Jia and others, 2026",
+   "full": "Jia, A. S., Marshall, E. M., Götting, J. and Mueller, B. (2026). SecureBio's Review of Anthropic's August 2026 Chemical and Biological Risk Report. SecureBio.",
+   "url": "https://securebio.org/resources/anthropic_aug_2026_risk_review.pdf",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-14",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "civil-society"
+  },
+  "2026-07-16-marshall-biotier-refusal-benchmark": {
+   "short": "Marshall and others, 2026",
+   "full": "Marshall, E. M., Medeiros, P., Peneder, P., Mak, N., Kaffey, J., Rovenolt, F., Walker, M., Donoughe, S. and Götting, J. (2026). BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation. arXiv:2607.14479.",
+   "url": "https://arxiv.org/abs/2607.14479",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-07-16",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "civil-society"
+  },
+  "2026-04-24-tucker-ai-early-career-hiring": {
+   "short": "Tucker, 2026",
+   "full": "Tucker, L. C. (2026). You're (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators. US Census Bureau, Center for Economic Studies, CES-WP-26-27.",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-04-24",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-11-09-cline-kaymak-job-finding-unemployment-age-of-ai": {
+   "short": "Cline and Kaymak, 2026",
+   "full": "Cline, A. and Kaymak, B. (2026). Job Finding and Unemployment in the Age of AI. Economic Commentary, Federal Reserve Bank of Cleveland.",
+   "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-11-09",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-09-01-nyfed-businesses-ai-transform-work-not-cut-jobs": {
+   "short": "Abel and others, 2026",
+   "full": "Abel, J. R., Deitz, R., Emanuel, N. and Montalbano, N. (2026). Businesses Are Using AI to Transform Work, Not Cut Jobs. Liberty Street Economics, Federal Reserve Bank of New York.",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/",
+   "genre": "institutional-report",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-09-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "government"
+  },
+  "2026-12-01-paleka-ai-agents-enable-mass-profiling": {
+   "short": "Paleka and others, 2026",
+   "full": "Paleka, D., Lermen, S., Galun, G. and Tramèr, F. (2026). AI Agents Enable Mass Profiling. arXiv:2612.02638.",
+   "url": "https://arxiv.org/abs/2612.02638",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-01",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "unknown",
+   "kind": "academic"
+  },
+  "2026-12-03-liu-invisible-clerk-ai-court-opinions": {
+   "short": "Liu and others, 2026",
+   "full": "Liu, P., Liao, M., Saebo, M. and Henderson, P. (2026). The Invisible Clerk: Are AI Tools Quietly Shaping Court Opinions? Polaris Lab, Princeton University.",
+   "url": "https://www.polarislab.org/blog/invisible-clerk/",
+   "genre": "research-preprint",
+   "coverage": "full-text",
+   "year": "2026",
+   "published": "2026-12-03",
+   "published_basis": "document date",
+   "observed_period": "",
+   "geo": "US",
+   "kind": "academic"
   },
   "2026-06-23-brookings-hass-chan-edelman-us-china-ai-race": {
    "short": "Hass, Chan and Edelman, 2026",
@@ -2489,7 +2593,7 @@
     "R9",
     "K6"
    ],
-   "magnitude": "Training compute growing about 4x per year; 2e29 FLOP runs likely feasible [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Large technology companies' capital spending exceeded USD 400 billion in 2025 [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"The AI and energy nexus continues to evolve rapidly\"]. AI now speeds progress about 1.7x over historical rates, about 5 months ahead of the AI 2027 scenario (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]",
+   "magnitude": "Training compute growing about 4x per year; 2e29 FLOP runs likely feasible [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Large technology companies' capital spending exceeded USD 400 billion in 2025 [src: [[2026-04-16-iea-key-questions-on-energy-and-ai-executive-summary]], \"The AI and energy nexus continues to evolve rapidly\"]. AI now speeds progress about 1.7x over historical rates, about 5 months ahead of the AI 2027 scenario (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]. In a New York Fed survey (2026), 61% of service firms in its region use AI, up from 25% in 2024. In the typical firm that uses AI, 17% of workers use it [src: [[2026-09-01-nyfed-businesses-ai-transform-work-not-cut-jobs]], AI Adoption Has Become Much More Widespread in the Workplace]",
    "horizon": "Compute scaling by 2030 [src: [[2024-08-20-can-ai-scaling-continue-through-2030]], Introduction]. Superhuman AI researcher likely in 2027, assuming no deliberate slowdown (AI Futures Project view) [src: [[2026-11-10-q3-5-timelines-update-intelligence-explosion-2027]], opening section]. AI research fully automated within about 15 years at over 80% confidence; 90% range for automating coding mid-2027 to about 2050 (AI Futures Project view) [src: [[2026-07-09-ai-2040-plan-a-assumptions]], Forecasts Summary]",
    "severity": "The catastrophic-risks overview says automating AI research could lead to AI capabilities growing at increasing rates, faster than the capacity to manage and regulate them (paraphrase) [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2 \"Automated AI R&D\"]",
    "how": "Investment buys compute, which may speed model progress, and automating AI research could speed it further; how quickly models are then put to use is a separate step.",
@@ -2512,7 +2616,8 @@
     "5 December 2026: model progress now feeds regulatory lag, rated moderate. The International AI Safety Report says the best systems improve month to month while major laws take years, so the field can change while policy is still being made.",
     "5 December 2026: model progress feeding AI cyberwarfare is now rated weak instead of contested. One of its sources, the Shanghai AI Lab report, tests models under the lab's own framework, so it now counts at half weight, and the evidence on both sides is thinner than before.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
-    "27 December 2026: AI doing AI research widening the oversight gap is now rated strong, not moderate. OpenAI describes gaps in how it monitors its own AI research. No source measures a fall in oversight."
+    "27 December 2026: AI doing AI research widening the oversight gap is now rated strong, not moderate. OpenAI describes gaps in how it monitors its own AI research. No source measures a fall in oversight.",
+    "31 December 2026: added how many firms in the New York Fed survey use AI, and how many of their workers do. No rating changed."
    ],
    "further": "Further links: AI persuasion, the economy, enfeeblement, electricity demand, demand rebound, cyber attacks, biological uplift, model theft, bias, the digital divide, privacy, copyright, lobbying, unemployment; brakes: training data, latency wall.",
    "plain": "Money buys computing power, which may make AI better, and better AI could help build the next version.",
@@ -2558,7 +2663,8 @@
     "5 December 2026: deceptive AI weakening red and yellow lines is now rated weak. Its only source is the Shanghai AI Lab report, which applies the lab's own framework, so it counts as an interested party.",
     "5 December 2026: deceptive AI feeding the oversight gap is now rated moderate, not strong. Strong needs two independent organisations, and two of its three sources report on their own work: Google DeepMind on its own evaluation approach and the Shanghai AI Lab on its own framework.",
     "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
-    "27 December 2026: deceptive AI feeding the oversight gap is now rated strong, not moderate. New evidence comes from METR, a preprint and cases Anthropic found in its own use, most of them harmless."
+    "27 December 2026: deceptive AI feeding the oversight gap is now rated strong, not moderate. New evidence comes from METR, a preprint and cases Anthropic found in its own use, most of them harmless.",
+    "31 December 2026: three SecureBio reports added to two links into AI help towards biological weapons, for and against. OpenAI paid for one of them. No rating changed."
    ],
    "further": "Further links: constraint-skirting to cut corners, constraint-skirting to deceptive AIs.",
    "plain": "Companies may skip safety work to keep up with each other.",
@@ -2631,7 +2737,7 @@
    "how": "The card holds three strains: possible mass unemployment (contested), a weaker tie between taxpayers and the state, and financial instability.",
    "story": "If automation leaves citizens dependent on state support instead of paying taxes, it weakens the historical tie between taxation and representation (argued, not measured) [src: [[2025-01-29-gradual-disempowerment]], 5.2 (both paragraphs)]. Common weaknesses in widely used models could lead many firms to misprice credit [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. Whether adoption brings mass unemployment is contested: almost 40% of global employment is exposed to AI [src: [[2024-01-14-imf-gen-ai-and-the-future-of-work]], Executive Summary], but the ILO stresses its estimates reflect exposure, not actual impact on jobs [src: [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]], 10 Revised global employment estimates].",
    "blurbs": {
-    "drives": "Homogenised data and models \"could amplify market stress\" [src: [[2025-10-10-fsb-monitoring-adoption-ai-financial-sector]], Footnote 29]. Future AI trading could make firms take correlated positions in a stress [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. Firms not adopting AIs would likely be out-competed and, if labour is replaced, this could bring mass unemployment [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]; no source shows job loss, and the ILO's 2023 analysis did not generate alarming estimates of net job loss [src: [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]], Conclusion]. My reading, not stated by a source: wider use of AI leads to mass unemployment.",
+    "drives": "Homogenised data and models \"could amplify market stress\" [src: [[2025-10-10-fsb-monitoring-adoption-ai-financial-sector]], Footnote 29]. Future AI trading could make firms take correlated positions in a stress [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. Firms not adopting AIs would likely be out-competed and, if labour is replaced, this could bring mass unemployment [src: [[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2]; no source shows mass job loss, and the ILO's 2023 analysis did not generate alarming estimates of net job loss [src: [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]], Conclusion]. My reading, not stated by a source: wider use of AI leads to mass unemployment.",
     "passes": "Into Systems misalignment: market instability can affect funding for the real economy; no measured case from AI is cited [src: [[2025-04-09-bank-of-england-financial-stability-in-focus-ai]], Executive summary]. If AI generates much of output and tax revenue, the state relies less on citizens, and \"we might begin to lose one of the major drivers of civic participation and democracy\" [src: [[2025-01-29-gradual-disempowerment]], 4.2.1]. This is argued from history and economics, with no new data [src: [[2025-01-29-gradual-disempowerment]], 4.2.1].",
     "loops": "R9: mass unemployment weakens states' reliance on taxpayers if citizens depend on state support [src: [[2025-01-29-gradual-disempowerment]], 5.2 (both paragraphs)], and a state that relies less on citizens follows [src: [[2025-01-29-gradual-disempowerment]], 4.2.1]. The loop is then drawn through the economy and investment back to capability; two of its links are my reading, including adoption to unemployment.",
     "slows": "No brake in the sources read acts on this card."
@@ -2639,7 +2745,8 @@
    "changes": [
     "8 December 2026: the size and horizon now come from Acemoglu's peer-reviewed estimate that about 4.6% of tasks are affected within ten years. The forecasts of white-collar automation before 2028 were views from one forecasting group and could not be the only support.",
     "5 December 2026: financial instability now has links in and out. Algorithmic monoculture and real-world adoption feed it, and it reaches the economy. All three come from the Bank of England and the Financial Stability Board, and all are stated as possibilities: could, not did.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "31 December 2026: real-world adoption feeding mass unemployment gains three US sources on hiring and unemployment. They point both ways, so it stays contested."
    ],
    "plain": "AI could unsettle jobs, the financial system and the tie between taxpayers and governments. Whether it causes mass job losses is contested.",
    "near": "me",
@@ -2797,7 +2904,7 @@
    "title": "State AI adoption",
    "kicker": "Channel",
    "returns": [],
-   "magnitude": "[UNSOURCED]",
+   "magnitude": "About 1% to 3% of longer US court opinions filed from January to September 2026 contain text that a detector flags as AI, depending on the type of court. A flag does not prove that a judge used AI, and the detector's maker gave the authors a grant [src: [[2026-12-03-liu-invisible-clerk-ai-court-opinions]], Executive Summary; Recommendations for Courts; Appendix A]",
    "horizon": "[UNSOURCED]",
    "severity": "States that regulate AI-driven culture would gain \"unprecedented power over how citizens understand and interact with the world\" [src: [[2025-01-29-gradual-disempowerment]], 5.2]",
    "how": "Competition, efficiency and control push states to put AI to work.",
@@ -2810,7 +2917,8 @@
    },
    "changes": [
     "5 December 2026: the Chinese government driving state AI adoption is now rated moderate, not strong. Two of its sources are Chinese government plans describing the government's own policy, so they count as interested parties, and strong needs two independent organisations. Concordia AI, the remaining independent source, still supports it.",
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "31 December 2026: added the first measured figure on this card, the share of US court opinions that a detector flags as AI. No rating changed."
    ],
    "plain": "Competition, efficiency and the wish for control push governments to use AI.",
    "near": "local",
@@ -3151,7 +3259,7 @@
    "horizon": "[UNSOURCED]",
    "severity": "Reliance on foreign data centres increases the risks of unauthorised foreign access, surveillance and national security threats (paraphrase) [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]], Ch. 3 Compute]",
    "how": "Many AI systems are trained on public data containing personal information, without the knowledge or consent of the people it concerns.",
-   "story": "Many systems are trained on public data containing personal information without the knowledge or consent of the people it concerns [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], §2.3.5]. Countries relying on foreign data centres put their citizens' data under foreign laws, raising the risk of foreign access and surveillance [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]], Ch. 3 Compute].",
+   "story": "Many systems are trained on public data containing personal information without the knowledge or consent of the people it concerns [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], §2.3.5]. Countries relying on foreign data centres put their citizens' data under foreign laws, raising the risk of foreign access and surveillance [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]], Ch. 3 Compute]. AI agents can build a detailed file on a person for far less than professional investigators. In one preprint (2026), an agent matched investigators' score for 16 dollars, against 284. The comparison rests on 7 volunteers, and the study does not show anyone being harmed [src: [[2026-12-01-paleka-ai-agents-enable-mass-profiling]], Section 6].",
    "blurbs": {
     "drives": "The World Bank says foreign data-centre reliance raises the risk of foreign access [src: [[2025-01-01-world-bank-digital-progress-and-trends-report]], Ch. 3 Compute]. One economist's view (a judgement resting on his own earlier papers) is that the tech industry's priorities appear to include monetising personal data [src: [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]], s.4]. Separately, the International AI Safety Report says many systems are trained on publicly available data containing personal information without consent [src: [[2025-01-29-international-ai-safety-report-2025-copyright-privacy-sections]], §2.3.5]. Neither says adoption increases exploitation. My reading, not stated by a source: wider use of AI increases the exploitation of personal data.",
     "passes": "Into Power concentration: Acemoglu, Autor and Johnson reason, intuitively, that if managers can use surveillance to enforce compliance, they have less need to motivate workers through generosity or goodwill [src: [[2026-02-01-acemoglu-autor-johnson-building-pro-worker-ai]], 7.1]. No source says data exploitation concentrates power. My reading, not stated by a source: exploiting personal data concentrates power.",
@@ -3159,7 +3267,8 @@
     "slows": "No brake in the sources read acts on this card."
    },
    "changes": [
-    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source."
+    "8 December 2026: card text rewritten from the facts read, each sentence checked against its source.",
+    "31 December 2026: added a study of AI agents that build files on people from open sources. No link was added, because the study shows low cost, not harm."
    ],
    "plain": "AI is often trained on personal information without people knowing or agreeing.",
    "near": "me",
@@ -5773,7 +5882,7 @@
    "loops": [
     "R9"
    ],
-   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-07-shanghaitech-china-labour-market-ai]] (job adverts on one platform, not jobs)",
+   "src": "[[2023-10-09-an-overview-of-catastrophic-ai-risks]], 3.2.2; [[2026-07-shanghaitech-china-labour-market-ai]] (job adverts on one platform, not jobs); [[2026-11-09-cline-kaymak-job-finding-unemployment-age-of-ai]], Introduction (exposed occupations, not measured AI use); [[2026-04-24-tucker-ai-early-career-hiring]], 4 and 6; [[2026-09-01-nyfed-businesses-ai-transform-work-not-cut-jobs]], Retraining Remains Common, Layoffs Limited (firms in one US region)",
    "from_card": "engine",
    "to_card": "labour-shock",
    "facts": [
@@ -5785,7 +5894,14 @@
     "src-0068-F01",
     "src-0068-F09",
     "src-0072-F12",
-    "src-0485-F04"
+    "src-0485-F04",
+    "src-0529-F02",
+    "src-0529-F04",
+    "src-0529-F10",
+    "src-0528-F03",
+    "src-0528-F04",
+    "src-0528-F20",
+    "src-0530-F07"
    ],
    "against": [
     "src-0048-F03",
@@ -5805,30 +5921,42 @@
     "src-0458-F04",
     "src-0485-F05",
     "src-0485-F06",
-    "src-0485-F07"
+    "src-0485-F07",
+    "src-0529-F05",
+    "src-0529-F11",
+    "src-0529-F13",
+    "src-0528-F08",
+    "src-0528-F10",
+    "src-0528-F11",
+    "src-0528-F15",
+    "src-0528-F17",
+    "src-0528-F21",
+    "src-0530-F06",
+    "src-0530-F08",
+    "src-0530-F14"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-019",
-   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (a fact); technical feasibility does not guarantee outcomes (a fact); authors mostly OpenAI staff (interpretation); dbt-234: ILO and IMF exposure indices measure potential, not job loss; IMF and ILO authors say so themselves (interpretation)",
+   "decision": "dec-349",
+   "doubt": "dbt-018: Written for a wide audience with stories; most mechanisms rest on argument and cases from other industries (by analogy, dec-006) (assumed impact); dbt-128: Exposure does not separate augmentation from displacement (a fact); technical feasibility does not guarantee outcomes (a fact); authors mostly OpenAI staff (interpretation); dbt-234: ILO and IMF exposure indices measure potential, not job loss; IMF and ILO authors say so themselves (interpretation); dbt-1183: AI's part is inferred from timing and from how exposed an industry is (interpretation); dbt-1186: the study compares groups of occupations and does not rule out other causes (interpretation); dbt-1190: the survey counts firms, not jobs (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment. In China, a ShanghaiTech University study (2026) estimates about 13.6 million fewer online job adverts by April 2026 in the occupations more exposed to AI, compared with the least exposed tenth. The figure adds up January to April of 2024, 2025 and 2026 on one recruitment platform.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]; [[2026-07-shanghaitech-china-labour-market-ai]]",
+      "position": "About 80% of US workers could see a tenth of their tasks affected by language models. Firms that do not adopt fall behind. The IMF finds 40% of jobs worldwide exposed; one essay sees no economic law against permanent mass unemployment. In China, a ShanghaiTech University study (2026) estimates about 13.6 million fewer online job adverts by April 2026 in the occupations more exposed to AI, compared with the least exposed tenth. The figure adds up January to April of 2024, 2025 and 2026 on one recruitment platform. Three US sources (2026) add figures on hiring and unemployment. In the jobs most exposed to AI, unemployment among workers aged 23 to 54 rose about 1 percentage point more than in the least exposed, and about 2 points more for ages 23 to 30. The authors think AI may be making these jobs harder to get into.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2023-10-09-an-overview-of-catastrophic-ai-risks]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2024-01-14-imf-gen-ai-and-the-future-of-work]]; [[2025-05-23-tim-h-learning-from-horse-employment-history]]; [[2026-07-shanghaitech-china-labour-market-ai]]; [[2026-11-09-cline-kaymak-job-finding-unemployment-age-of-ai]]; [[2026-04-24-tucker-ai-early-career-hiring]]; [[2026-09-01-nyfed-businesses-ai-transform-work-not-cut-jobs]]",
       "assumes": "Exposure to language models translates into displacement (my reading)."
      },
      {
-      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss. Google's logs of its own AI products (2026) show AI touching part of most jobs, but rarely most of one. The 250 work activities where it is used most made up nearly three-quarters of work use, yet covered at least half the activities in only 11% of occupations. The logs leave out company accounts, paid developer use and AI agents, so use at work may be understated. They do not measure job losses. The Chinese study counts adverts and not jobs, and does not measure whether employers use AI. Its authors say it is not a national loss, that it cannot tell a job that disappeared from one renamed and advertised again, and that it does not show AI as the cause. Duties also moved into other jobs' adverts.",
-      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]; [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]]; [[2026-07-shanghaitech-china-labour-market-ai]]",
+      "position": "Exposure does not tell helping work from replacing it, and spread is slow. One firm's tool cut staff turnover. The International Labour Organization (2023, 2025) expects helping, not replacing, and finds no alarming net job loss. Google's logs of its own AI products (2026) show AI touching part of most jobs, but rarely most of one. The 250 work activities where it is used most made up nearly three-quarters of work use, yet covered at least half the activities in only 11% of occupations. The logs leave out company accounts, paid developer use and AI agents, so use at work may be understated. They do not measure job losses. The Chinese study counts adverts and not jobs, and does not measure whether employers use AI. Its authors say it is not a national loss, that it cannot tell a job that disappeared from one renamed and advertised again, and that it does not show AI as the cause. Duties also moved into other jobs' adverts. The three US sources do not show mass job loss. The Cleveland Fed finds no consistent rise in people losing jobs. A Census Bureau paper finds a sharp fall in young people's hiring when ChatGPT came out, but says their position was already weakening. Few firms in a New York Fed survey report layoffs because of AI.",
+      "src": "[[2023-03-17-eloundou-gpts-are-gpts]]; [[2025-01-01-acemoglu-the-simple-macroeconomics-of-ai]]; [[2023-04-24-brynjolfsson-li-raymond-generative-ai-at-work]]; [[2023-08-21-ilo-generative-ai-and-jobs-global-analysis]]; [[2025-05-20-ilo-generative-ai-and-jobs-refined-global-index]]; [[2026-12-14-google-atlas-2-0-useful-ubiquitous-uneven]]; [[2026-07-shanghaitech-china-labour-market-ai]]; [[2026-11-09-cline-kaymak-job-finding-unemployment-age-of-ai]]; [[2026-04-24-tucker-ai-early-career-hiring]]; [[2026-09-01-nyfed-businesses-ai-transform-work-not-cut-jobs]]",
       "assumes": "Early, single-firm and task-level evidence says something about the wider labour market (my reading)."
      }
     ],
     "would_settle": "Employment and wage data for highly exposed occupations over the next years (my reading)."
    },
    "confidence": "contested",
-   "evidence_note": "the evidence shows exposure of jobs to AI and fewer job adverts in one study, not lost jobs"
+   "evidence_note": "the evidence shows exposure of jobs to AI, fewer job adverts in one study and higher unemployment in the most exposed US jobs, not mass job loss"
   },
   {
    "source": "real-world-adoption",
@@ -7087,7 +7215,7 @@
    "target": "bio-chem-uplift",
    "type": "amplifies",
    "loops": [],
-   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.4 (best models now approach or exceed expert performance on bio benchmarks; earlier uplift studies outdated as capabilities improved; some experts argue AI makes weapons development somewhat easier). [[2025-05-15-ikonomova-nist-ai-protein-design-risks-safe-proxies]], Weaknesses (a limit: with early-2024 design tools, redesigned proteins confirmed to work would not have escaped basic screening).",
+   "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]], 5 Summary of Key Findings (interpretive: Cannot rule out frontier models in yellow zone for bio risk; no statement that progress increases uplift (and several against facts)). Reasoning: interpretations note in the vault, 3 Dec 2026. Read 4 Dec 2026, not cited because it touches this link without stating it: [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]], 2.1.4 (best models now approach or exceed expert performance on bio benchmarks; earlier uplift studies outdated as capabilities improved; some experts argue AI makes weapons development somewhat easier). [[2025-05-15-ikonomova-nist-ai-protein-design-risks-safe-proxies]], Weaknesses (a limit: with early-2024 design tools, redesigned proteins confirmed to work would not have escaped basic screening); [[2026-12-14-securebio-review-anthropic-august-2026-risk-report]], Executive summary and 3.2.2.1; [[2026-12-02-securebio-gpt-6-2-astra-assessment]], 8 Conclusions (a limit)",
    "from_card": "engine",
    "to_card": "safety-erosion",
    "facts": [
@@ -7098,7 +7226,8 @@
     "src-0294-F17",
     "src-0395-F01",
     "src-0398-F02",
-    "src-0406-F02"
+    "src-0406-F02",
+    "src-0526-F05"
    ],
    "against": [
     "src-0050-F01",
@@ -7115,24 +7244,25 @@
     "src-0397-F02",
     "src-0410-F09",
     "src-0413-F06",
-    "src-0428-F06"
+    "src-0428-F06",
+    "src-0525-F03"
    ],
    "strength": "research",
    "basis": "full-text",
-   "decision": "dec-293",
-   "doubt": "dbt-130: uplift shows on computer tasks, written plans and model-graded questions, not in the one physical lab trial; every study on both sides is small or limited (interpretation)",
+   "decision": "dec-349",
+   "doubt": "dbt-130: uplift shows on computer tasks, written plans and model-graded questions, not in the one physical lab trial; every study on both sides is small or limited (interpretation); dbt-1172: \"may aid less experienced users\" is the judgement of two experts on an early version, so it is not counted (interpretation)",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "Models give novices uplift on biological tasks done on paper or on a computer.",
-      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]]; [[2025-05-22-anthropic-claude-4-system-card]]; [[2025-12-18-uk-aisi-frontier-ai-trends-report]]",
+      "position": "Models give novices uplift on biological tasks done on paper or on a computer. SecureBio (2026) describes an Anthropic exercise in which two of three general teams working with a model beat all three specialist teams. Anthropic says it is too small to settle the question. In SecureBio's tests of an OpenAI model, which OpenAI paid for, two experts thought an early version with its outer filter off may help less experienced users.",
+      "src": "[[2025-07-22-shanghai-ai-lab-frontier-ai-risk-management-framework-in-practice]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-01-zhang-knight-llm-novice-uplift-in-silico]]; [[2025-05-22-anthropic-claude-4-system-card]]; [[2025-12-18-uk-aisi-frontier-ai-trends-report]]; [[2026-12-14-securebio-review-anthropic-august-2026-risk-report]]; [[2026-12-02-securebio-gpt-6-2-astra-assessment]]",
       "assumes": "Computer and written tasks stand in for lab work (dbt-130).",
       "interested": "Anthropic reporting a trial on its own model"
      },
      {
-      "position": "In a physical lab, novices with a model did no better; planning studies found no significant difference.",
-      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]; [[2023-11-02-1a3orn-propaganda-or-science-open-source-ai-bioterrorism]]; [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]]; [[2026-11-06-securebio-rand-wet-lab-uplift-reanalysis]]; [[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]]; [[2025-07-17-openai-chatgpt-agent-system-card-bio]]; [[2026-07-10-juelich-casp-boko-haram-frontier-ai]]",
+      "position": "In a physical lab, novices with a model did no better; planning studies found no significant difference. SecureBio's tests of the OpenAI model, which OpenAI paid for, show no step-change from earlier models.",
+      "src": "[[2024-01-25-rand-operational-risks-of-ai-in-large-scale-biological-attacks]]; [[2023-11-02-1a3orn-propaganda-or-science-open-source-ai-bioterrorism]]; [[2026-02-03-international-ai-safety-report-2026-cohesion-sections]]; [[2026-08-18-rand-defense-in-depth-biosecurity]]; [[2026-02-18-hong-mid-2025-llm-novice-wet-lab-rct]]; [[2026-11-06-securebio-rand-wet-lab-uplift-reanalysis]]; [[2026-07-01-gupta-threshold-exceedance-cbrn-uplift]]; [[2025-07-17-openai-chatgpt-agent-system-card-bio]]; [[2026-07-10-juelich-casp-boko-haram-frontier-ai]]; [[2026-12-02-securebio-gpt-6-2-astra-assessment]]",
       "assumes": "Mid-2025 models and an underpowered trial (about 36% power) show the present ceiling (dbt-130)."
      }
     ],
@@ -8072,37 +8202,43 @@
    "target": "bio-chem-uplift",
    "type": "dampens",
    "loops": [],
-   "src": "[[2026-09-10-anthropic-threat-report-september-2026]], Case studies (interpretive: one lab's cases, both ways).",
+   "src": "[[2026-09-10-anthropic-threat-report-september-2026]], Case studies (interpretive: one lab's cases, both ways); [[2026-12-14-securebio-review-anthropic-august-2026-risk-report]], Executive summary, Safeguard design (interpretive: a judgement, not a measured effect); [[2026-12-02-securebio-gpt-6-2-astra-assessment]], 4.2; [[2026-07-16-marshall-biotier-refusal-benchmark]], 4.2 and 5.2 (a limit)",
    "from_card": "military-ai",
    "to_card": "safety-erosion",
    "facts": [
-    "src-0416-F08"
+    "src-0416-F08",
+    "src-0526-F06",
+    "src-0525-F06"
    ],
    "against": [
-    "src-0416-F10"
+    "src-0416-F10",
+    "src-0526-F07",
+    "src-0525-F12",
+    "src-0527-F08",
+    "src-0527-F17"
    ],
-   "strength": "primary-document",
+   "strength": "institutional-report",
    "basis": "full-text",
-   "decision": "dec-293",
-   "doubt": "dbt-1036: classifiers pushed one researcher to weaker models but missed toxin design; the evidence is one lab reporting its own cases (interpretation)",
-   "reader": "My reading: blocking requests limits some misuse and misses some; one lab's own cases.",
+   "decision": "dec-349",
+   "doubt": "dbt-1036: classifiers pushed one researcher to weaker models but missed toxin design; the evidence is one lab reporting its own cases (interpretation); dbt-1178: Anthropic redacted parts of SecureBio's review (interpretation); dbt-1180: nobody was observed moving from a strict model to a lax one (assumed impact)",
+   "reader": "My reading: blocking requests limits some misuse and misses some. The evidence is one lab's own cases and one outside evaluator's judgement and tests.",
    "disagreement": {
     "status": "open",
     "positions": [
      {
-      "position": "Classifiers forced a researcher onto weaker models, limiting uplift.",
-      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]",
-      "assumes": "One case generalises (dbt-1036).",
-      "interested": "Anthropic on its own safeguards"
+      "position": "Classifiers forced a researcher onto weaker models, limiting uplift. SecureBio, an outside evaluator (2026), judges that Anthropic's safeguards substantially reduce the risk from less capable attackers, but not from the most advanced. Anthropic cut parts of that review. In SecureBio's tests of an OpenAI model, which OpenAI paid for, the full safeguards refused every request on one dangerous task.",
+      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]; [[2026-12-14-securebio-review-anthropic-august-2026-risk-report]]; [[2026-12-02-securebio-gpt-6-2-astra-assessment]]",
+      "assumes": "One lab's case generalises, and an expert judgement and one test stand for a real effect (dbt-1036).",
+      "interested": "Anthropic on its own safeguards; OpenAI paid for the tests of its model"
      },
      {
-      "position": "Toxin design went largely unimpeded; intent cannot be read in dual-use work.",
-      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]",
-      "assumes": "The same lab's two cases (dbt-1036).",
+      "position": "Toxin design went largely unimpeded; intent cannot be read in dual-use work. SecureBio's OpenAI tests found one topic the outer filter missed. SecureBio also tested 52 models. The share of dangerous biology questions they refused ran from 6% to 96%, so strict limits on one model protect less while others stay open.",
+      "src": "[[2026-09-10-anthropic-threat-report-september-2026]]; [[2026-12-14-securebio-review-anthropic-august-2026-risk-report]]; [[2026-12-02-securebio-gpt-6-2-astra-assessment]]; [[2026-07-16-marshall-biotier-refusal-benchmark]]",
+      "assumes": "People refused by a strict model would move to a lax one; nobody was observed doing it (dbt-1180).",
       "interested": "Anthropic on its own safeguards"
      }
     ],
-    "would_settle": "An outside test of classifiers against biological misuse (my reading)."
+    "would_settle": "More outside tests of classifiers against biological misuse (my reading)."
    },
    "confidence": "weak"
   },
@@ -8831,7 +8967,17 @@
   "src-0521": "ACS Research Program",
   "src-0522": "Loss of Human Agency in the Age of Advanced AI: an agent-based model (SPAR project)",
   "src-0523": "Spectral Signatures of Gradual Disempowerment",
-  "src-0524": "ChatGPT Is Not Replacing Google: It's Expanding Search"
+  "src-0524": "ChatGPT Is Not Replacing Google: It's Expanding Search",
+  "src-0525": "SecureBio, 2026",
+  "src-0526": "Jia and others, 2026",
+  "src-0527": "Marshall and others, 2026",
+  "src-0528": "Tucker, 2026",
+  "src-0529": "Cline and Kaymak, 2026",
+  "src-0530": "Abel and others, 2026",
+  "src-0531": "Why do experts miss AI's errors? Evidence from a randomized labeling experiment",
+  "src-0532": "Paleka and others, 2026",
+  "src-0533": "Liu and others, 2026",
+  "src-0534": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses"
  },
  "source_share": {
   "stated": 60,
