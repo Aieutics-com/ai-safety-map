@@ -55,6 +55,7 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 11.4 (23 December 2026): the Human-centric map becomes the opening view, and each card gains a plain-language line. Cards, links, ratings and sources are unchanged from 11.3.
 - Version 11.5 (23 December 2026): the guided tour starts from the person and has eleven steps with named links. Cards, links, ratings and sources are unchanged.
 - Version 12 (23 December 2026): a new design on every page (orange, black and white, larger text), with meaning carried by shape, size and labels instead of grey, blue and green. The Network opens on the links that loop back. Cards, links, ratings and sources are unchanged.
+- Version 13.2 (31 December 2026): people can now listen to the map. Each card has a Listen button, and a Listen page plays all 23 clips in order, each with a transcript. The voices are AI-generated. Cards, links, ratings and sources are unchanged.
 - Version 13 (31 December 2026): Responses catches up with the map. It gains the Loss of control and Mass-casualty attack cards and nine organisations (91 shown, 300 grants), and everything collected for it except papers was read again for Loss of control. The Human disempowerment card adds how people could lose their say in shared decisions, from a RAND model that nobody has observed in practice. Two links about handing thinking to AI gain new studies and are now marked disputed, each with its own page. Four new sources. The number of cards and links, and every rating, are unchanged.
 - Version 12.9 (29 December 2026): the Ripple Canvas and its guide invite AI safety founders to book a 30-minute call with Alexandra Najdanovic. Cards, links, ratings and sources are unchanged.
 - Version 12.8 (28 December 2026): opened tabs on the map and on Responses are now counted with GoatCounter, without cookies. Cards, links, ratings and sources are unchanged.
@@ -75,6 +76,10 @@ Content is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0
 - Version 10.6 (14 December 2026): the top bar with the Menu stays in place while scrolling and appears on every page (map, Responses, Ripple Canvas, UK Interest Map); the Menu lists the map views; a tour step on navigation; clearer Strong rating label. The map data is unchanged.
 - Severity lines paraphrase the source unless in quotation marks. MIT AI Risk Repository tags are hidden on the page until each is checked.
 - The page loads its data from map-v3.json (cards, nodes, links, loops, references with genre).
+
+## Companion: Listen to the map
+
+- [Listen to the map](https://resources.aieutics.com/ai-safety-map/listen/): each card as a conversation of about two minutes in plain English, with a transcript. A Host asks what the card is, what drives it, what it affects, where people disagree and what would settle it. Both voices are AI-generated (Google Gemini). The scripts add no evidence of their own: cite the card, not the clip.
 
 ## Companion: Will AI take over the world?
 

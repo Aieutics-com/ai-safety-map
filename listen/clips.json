@@ -1,0 +1,94 @@
+{
+"lab-race": [
+"audio/01_lab-race.mp3",
+102.1
+],
+"state-race": [
+"audio/02_state-race.mp3",
+113.1
+],
+"engine": [
+"audio/03_engine.mp3",
+112.4
+],
+"resource-draw": [
+"audio/04_resource-draw.mp3",
+117.0
+],
+"climate": [
+"audio/05_climate.mp3",
+100.2
+],
+"safety-erosion": [
+"audio/06_safety-erosion.mp3",
+117.4
+],
+"policy-capture": [
+"audio/07_policy-capture.mp3",
+93.7
+],
+"military-ai": [
+"audio/08_military-ai.mp3",
+108.3
+],
+"flash-war": [
+"audio/09_flash-war.mp3",
+94.9
+],
+"mass-casualty-attack": [
+"audio/10_mass-casualty-attack.mp3",
+95.0
+],
+"oversight": [
+"audio/11_oversight.mp3",
+101.1
+],
+"loss-of-control": [
+"audio/12_loss-of-control.mp3",
+92.0
+],
+"copyright": [
+"audio/13_copyright.mp3",
+95.7
+],
+"labour-shock": [
+"audio/14_labour-shock.mp3",
+110.4
+],
+"state-adoption": [
+"audio/15_state-adoption.mp3",
+99.4
+],
+"misalignment": [
+"audio/16_misalignment.mp3",
+101.7
+],
+"persuasion": [
+"audio/17_persuasion.mp3",
+113.5
+],
+"cultural-reliance": [
+"audio/18_cultural-reliance.mp3",
+97.8
+],
+"cohesion": [
+"audio/19_cohesion.mp3",
+96.6
+],
+"privacy": [
+"audio/20_privacy.mp3",
+102.8
+],
+"power-concentration": [
+"audio/21_power-concentration.mp3",
+107.7
+],
+"discrimination": [
+"audio/22_discrimination.mp3",
+93.8
+],
+"disempowerment": [
+"audio/23_disempowerment.mp3",
+95.8
+]
+}
